@@ -1,53 +1,53 @@
 {
-  "date": "Nov 27, 2026",
+  "date": "Nov 28, 2026",
   "cards": [
     {
       "category": "DISCOVERY",
-      "topic": "Hidden shift · memory fabrics",
-      "title": "Memory needs a network",
-      "question": "When does remote memory beat local capacity?",
-      "selfCheck": "CXL can reduce stranded memory; test latency and utilization gains.",
-      "prompt": "Extend Nov 26 memory-tiering thesis: remote memory only pays if utilization savings exceed latency and fabric cost. Nov 13 SC26 announcement is technical evidence, not orders. https://www.marvell.com/company/newsroom/marvell-connectivity-ai-infrastructure-supercomputing-2026.html"
+      "topic": "Hidden shift · row-scale links",
+      "title": "Copper meets its distance limit",
+      "question": "What connects racks beyond copper reach?",
+      "selfCheck": "Parallel optical lanes target 50m; test power and reliability in real racks.",
+      "prompt": "Extend Nov 27 Marvell thesis. Oct 12 Credo design targets 12W per end and up to 50m, not independently verified field performance. Compare copper, conventional optics and micro-emitter links. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Beneficiary · MRVL",
-      "title": "Marvell sells the connection",
-      "question": "Can MRVL earn more as memory moves?",
-      "selfCheck": "Switches and CXL controllers add content; test paid deployments.",
-      "prompt": "Candidate beneficiary, not proven overlooked. Compare Marvell with Astera and optical suppliers; copper and optics may substitute rather than add. https://www.marvell.com/company/newsroom/marvell-connectivity-ai-infrastructure-supercomputing-2026.html https://investor.marvell.com/news-events/press-releases/detail/1039/marvell-bolsters-connectivity-portfolio-with-new-3-2t-protocol-aware-retimer-and-second-generation-1-6t-aec-dsp"
+      "topic": "Beneficiary · CRDO",
+      "title": "Credo sells uptime",
+      "question": "Can fewer link failures earn a premium?",
+      "selfCheck": "Less downtime can justify premium cables; test customer adoption and repeat orders.",
+      "prompt": "Candidate beneficiary, not proven overlooked. Sep 15 1.6T transceiver launch and Oct 12 ALC roadmap extend copper franchise. Nov 17 Marvell patent settlement has confidential terms; do not infer royalties or exclusivity. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1.6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/ https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Reaches-Settlement-in-Patent-Dispute/default.aspx"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Sleeper · Sep 20 milestone",
-      "title": "2nm optics need a buyer",
-      "question": "When does a faster demo become revenue?",
-      "selfCheck": "Sep 20: 400G/lane demo; seek qualification and volume dates.",
-      "prompt": "September demonstration preceded November 13 SC26 announcement. No fresh commercial proof in last seven days established. Over next 2–6 months seek customer qualification and production commitments. https://www.marvell.com/company/newsroom/marvell-industry-first-2nm-optical-technology-ai-data-center-infrastructure-ecoc-2026.html https://www.marvell.com/company/newsroom/marvell-connectivity-ai-infrastructure-supercomputing-2026.html"
+      "topic": "Sleeper · Oct 12 roadmap",
+      "title": "A 2027 cable has a clock",
+      "question": "When does the optical cable become a sale?",
+      "selfCheck": "Oct 12: 2027 shipping target; seek qualification and first paid orders.",
+      "prompt": "Original milestone Oct 12, not new proof. No new commercial confirmation established in last seven days; 30-day evidence includes Nov 17 settlement, 90-day evidence includes Sep 15 launch. Seek qualification milestones within 2–6 months, not guaranteed revenue. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Reaches-Settlement-in-Patent-Dispute/default.aspx https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1.6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Expectation gap · content per bit",
-      "title": "Twice the speed, twice the sales?",
-      "question": "Can bandwidth rise faster than supplier revenue?",
-      "selfCheck": "Faster links can cut port counts; test revenue per delivered terabit.",
-      "prompt": "Illustrative: doubling link speed while halving ports leaves total bandwidth unchanged; revenue grows only if content per port more than doubles or total bandwidth expands. Current consensus and valuation unverified; no mispricing claim. https://www.marvell.com/company/newsroom/marvell-industry-first-2nm-optical-technology-ai-data-center-infrastructure-ecoc-2026.html"
+      "topic": "Expectation gap · reliability",
+      "title": "Price the avoided downtime",
+      "question": "Can uptime gains support cable margins?",
+      "selfCheck": "Premium must cost less than avoided GPU downtime; test realized prices and margins.",
+      "prompt": "Hypothesis: estimates may omit reliability premium, or already price it in. Current consensus, revisions and valuation unverified. Model incremental gross profit net of displaced AECs, qualification costs and competing optics. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Setup · MRVL",
-      "title": "MRVL: wait for Dec 1",
-      "question": "What would turn demos into an earnings bridge?",
-      "selfCheck": "WAIT: seek volume dates, data-center mix and margin; reject delays.",
-      "prompt": "Dec 1 earnings confirmed Nov 6. Compare guidance with verified consensus and normalized free cash flow valuation before considering entry. Invalidate incremental fabric thesis if qualification slips or substitution offsets content gains over next two reports. Educational, not personalized advice. https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results https://www.marvell.com/company/newsroom/marvell-connectivity-ai-infrastructure-supercomputing-2026.html"
+      "topic": "Setup · CRDO",
+      "title": "CRDO: wait for qualification",
+      "question": "What would upgrade the thesis on Dec 1?",
+      "selfCheck": "WAIT: seek optical orders and margin; reject slipping qualification or weak economics.",
+      "prompt": "Dec 1 results confirmed Nov 11. Compare with verified consensus and normalized FCF yield before entry; reject thesis if no qualification progress over next two reports or customer economics fail. Educational framework, not personalized advice. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx"
     },
     {
       "category": "EDUCATIONAL",
-      "topic": "Investor edge · substitution",
-      "title": "Count net content, not features",
-      "question": "How can a technical upgrade shrink a market?",
-      "selfCheck": "Subtract displaced components; test total supplier dollars per rack.",
-      "prompt": "Compare active copper, pluggable optics and co-packaged optics by reach, power and cost. A new feature is not additive revenue if it replaces an existing sale. https://investor.marvell.com/news-events/press-releases/detail/1039/marvell-bolsters-connectivity-portfolio-with-new-3-2t-protocol-aware-retimer-and-second-generation-1-6t-aec-dsp https://www.marvell.com/company/newsroom/marvell-industry-first-2nm-optical-technology-ai-data-center-infrastructure-ecoc-2026.html"
+      "topic": "Investor edge · availability",
+      "title": "Count useful GPU-hours",
+      "question": "Why can a cheap link cost more?",
+      "selfCheck": "Link cost plus downtime cost beats sticker price; test failure rates and recovery time.",
+      "prompt": "Illustrative: 100 GPUs at $2/hour idle for one hour cost $200 in lost compute rental value; not actual pricing. Compare redundancy, failure frequency and recovery duration against cable premium. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx"
     }
   ]
 }
