@@ -1,22 +1,22 @@
 {
-  "date": "Nov 27, 2026",
-  "selectionReason": "Black Friday shortened 3.5-hour equity session and reported premarket AI rebound: normalize volume for session length and compare peers before inferring company-specific demand. https://www.investopedia.com/is-the-stock-market-open-on-thanksgiving-here-s-the-holiday-trading-schedule-12259175 https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/",
+  "date": "Nov 28, 2026",
+  "selectionReason": "Nov 27 AI-led rebound after volatile week: Nasdaq rose 2.31% Friday; distinguish business milestones from price swings. https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Compare a company with its competitors",
-      "question": "Why research peers instead of one ticker in isolation?",
-      "selfCheck": "A peer comparison reveals whether the change is company-specific, sector-wide, or a market effect. Choose peers with genuinely similar economics.",
-      "prompt": "Explain the investing lesson 'Compare a company with its competitors', with a practical example, limits and what evidence would falsify it."
+      "topic": "Thesis",
+      "title": "The thesis must survive daily gyrations",
+      "question": "What makes a thesis stronger than a daily price move?",
+      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
+      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Volume",
-      "title": "Volume has more than one shape",
-      "question": "Why can high and low trading volume mean different things?",
-      "selfCheck": "Look for U-shaped or stable activity, liquidity changes, and the comparison baseline. Raw volume without context is ambiguous.",
-      "prompt": "Explain the investing lesson 'Volume has more than one shape', with a practical example, limits and what evidence would falsify it."
+      "topic": "Market",
+      "title": "Avoid making every trade a quick buck",
+      "question": "How do you avoid converting long-term research into impulse trading?",
+      "selfCheck": "Write the intended holding period and thesis checkpoints before entry; don't let day-to-day noise dictate decisions.",
+      "prompt": "Explain the investing lesson 'Avoid making every trade a quick buck', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
