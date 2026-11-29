@@ -1,53 +1,53 @@
 {
-  "date": "Nov 28, 2026",
+  "date": "Nov 29, 2026",
   "cards": [
     {
       "category": "DISCOVERY",
-      "topic": "Hidden shift · row-scale links",
-      "title": "Copper meets its distance limit",
-      "question": "What connects racks beyond copper reach?",
-      "selfCheck": "Parallel optical lanes target 50m; test power and reliability in real racks.",
-      "prompt": "Extend Nov 27 Marvell thesis. Oct 12 Credo design targets 12W per end and up to 50m, not independently verified field performance. Compare copper, conventional optics and micro-emitter links. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx"
+      "topic": "Hidden shift · EDA",
+      "title": "AI writes; EDA verifies",
+      "question": "Does faster chip design increase verification demand?",
+      "selfCheck": "More candidate circuits need signoff; test paid verification usage per project.",
+      "prompt": "Extend Keysight validation thesis upstream. AI-generated RTL still needs equivalence and physical checks. No fresh commercial proof established in past seven days. https://openai.com/index/advancing-chip-design-with-our-models/"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Beneficiary · CRDO",
-      "title": "Credo sells uptime",
-      "question": "Can fewer link failures earn a premium?",
-      "selfCheck": "Less downtime can justify premium cables; test customer adoption and repeat orders.",
-      "prompt": "Candidate beneficiary, not proven overlooked. Sep 15 1.6T transceiver launch and Oct 12 ALC roadmap extend copper franchise. Nov 17 Marvell patent settlement has confidential terms; do not infer royalties or exclusivity. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1.6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/ https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Reaches-Settlement-in-Patent-Dispute/default.aspx"
+      "topic": "Beneficiary · SNPS",
+      "title": "Synopsys sells the checks",
+      "question": "Can SNPS monetize more design iterations?",
+      "selfCheck": "Verification and simulation span chiplets; test organic bookings and paid AI adoption.",
+      "prompt": "Candidate, not proven overlooked. Q3 Design Automation revenue $2.003B includes Ansys; do not equate growth with organic AI demand. https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Third-Quarter-Fiscal-Year-2026/"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Sleeper · Oct 12 roadmap",
-      "title": "A 2027 cable has a clock",
-      "question": "When does the optical cable become a sale?",
-      "selfCheck": "Oct 12: 2027 shipping target; seek qualification and first paid orders.",
-      "prompt": "Original milestone Oct 12, not new proof. No new commercial confirmation established in last seven days; 30-day evidence includes Nov 17 settlement, 90-day evidence includes Sep 15 launch. Seek qualification milestones within 2–6 months, not guaranteed revenue. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Reaches-Settlement-in-Patent-Dispute/default.aspx https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1.6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/"
+      "topic": "Sleeper · Sep 23",
+      "title": "Chiplets need joint signoff",
+      "question": "When does certified design flow become revenue?",
+      "selfCheck": "Sep 23 TSMC collaboration links power, heat and optics; seek paid production projects.",
+      "prompt": "90-day milestone: TSMC A14 certification and CoWoS multi-die power co-design. November OpenAI AMD work used Synopsys verification tools, not evidence of incremental license revenue. https://investor.synopsys.com/news/news-details/2026/Synopsys-and-TSMC-Partner-to-Accelerate-AI-Systems-Innovation-with-Agentic-AI-and-Advanced-Design/ https://openai.com/index/advancing-chip-design-with-our-models/"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Expectation gap · reliability",
-      "title": "Price the avoided downtime",
-      "question": "Can uptime gains support cable margins?",
-      "selfCheck": "Premium must cost less than avoided GPU downtime; test realized prices and margins.",
-      "prompt": "Hypothesis: estimates may omit reliability premium, or already price it in. Current consensus, revisions and valuation unverified. Model incremental gross profit net of displaced AECs, qualification costs and competing optics. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx"
+      "topic": "Expectation gap · monetization",
+      "title": "Faster design can cut seats",
+      "question": "Does automation grow or shrink software spend?",
+      "selfCheck": "FY26 EPS guide $15.07 adjusted; test FY27 growth net of seat compression.",
+      "prompt": "August 26 management guidance, not analyst consensus. Current valuation and revisions unverified. Compare usage pricing and incremental compute costs with seat losses; separate Ansys integration. https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Third-Quarter-Fiscal-Year-2026/"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Setup · CRDO",
-      "title": "CRDO: wait for qualification",
-      "question": "What would upgrade the thesis on Dec 1?",
-      "selfCheck": "WAIT: seek optical orders and margin; reject slipping qualification or weak economics.",
-      "prompt": "Dec 1 results confirmed Nov 11. Compare with verified consensus and normalized FCF yield before entry; reject thesis if no qualification progress over next two reports or customer economics fail. Educational framework, not personalized advice. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx"
+      "topic": "Setup · SNPS",
+      "title": "SNPS: wait for paid usage",
+      "question": "What would change the thesis on Dec 8?",
+      "selfCheck": "WAIT: seek organic EDA growth and paid AI uptake; reject stalled monetization.",
+      "prompt": "Dec 8 earnings confirmed Nov 5 (30-day window). Compare normalized FCF yield after stock compensation and integration costs with peers before entry. Reject if next two reports show weaker organic demand and no offsetting usage revenue. Educational only. https://investor.synopsys.com/news/news-details/2026/Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Third-Quarter-Fiscal-Year-2026/"
     },
     {
       "category": "EDUCATIONAL",
-      "topic": "Investor edge · availability",
-      "title": "Count useful GPU-hours",
-      "question": "Why can a cheap link cost more?",
-      "selfCheck": "Link cost plus downtime cost beats sticker price; test failure rates and recovery time.",
-      "prompt": "Illustrative: 100 GPUs at $2/hour idle for one hour cost $200 in lost compute rental value; not actual pricing. Compare redundancy, failure frequency and recovery duration against cable premium. https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx"
+      "topic": "Investor edge · productivity",
+      "title": "Count spend per design",
+      "question": "When does productivity help the tool vendor?",
+      "selfCheck": "Half the hours can mean less seat revenue; test projects × spend per project.",
+      "prompt": "Illustration: 2x projects at 0.6x spend per project yields 1.2x revenue, not a forecast. Distinguish customer savings from supplier capture. https://openai.com/index/advancing-chip-design-with-our-models/"
     }
   ]
 }
