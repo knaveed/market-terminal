@@ -1,45 +1,45 @@
 {
-  "date": "Nov 28, 2026 · Week 3 / Day 6 · Upward communication and influence",
+  "date": "Nov 29, 2026 · Week 3 / Day 7 · Upward communication and influence",
   "cards": [
     {
       "category": "COMMUNICATE",
-      "topic": "Week 3 / Day 6 · Executive pushback",
-      "title": "Answer the pressure",
-      "question": "A VP asks why PCIe release cannot proceed when typical channels pass but worst-case margin fails. Give a 25-second response.",
-      "selfCheck": "Lead with customer exposure, distinguish measured failure from uncertain prevalence, and recommend a bounded hold. Ask for a decision on the validation window.",
-      "prompt": "Role-play a VP pressing for release. Challenge my 25-second response and coach a concise, evidence-based recommendation."
-    },
-    {
-      "category": "INFLUENCE",
-      "topic": "Week 3 / Day 6 · Competing incentives",
-      "title": "Negotiate the outcome",
-      "question": "Layout wants to freeze routing; validation wants more crosstalk margin. How do you negotiate without owning either team?",
-      "selfCheck": "Surface both constraints and agree on a system-level acceptance metric. Offer a bounded routing change and a fallback with named owners.",
-      "prompt": "Role-play layout and validation leads. Help me negotiate a shared crosstalk acceptance criterion and concrete commitments."
+      "topic": "Week 3 / Day 7 · Executive synthesis",
+      "title": "Brief the decision, not the debug",
+      "question": "PCIe worst-case margin fails while typical units pass. Give a 20-second director brief with a decision request.",
+      "selfCheck": "State customer exposure, measured evidence, unknown prevalence and your recommendation. Name the decision deadline.",
+      "prompt": "Act as my director. Score my 20-second PCIe brief on risk, evidence, recommendation and ask; then help me tighten it."
     },
     {
       "category": "CALIBRATE",
-      "topic": "Week 3 / Day 6 · Evidence under pressure",
-      "title": "Do not sell certainty",
-      "question": "A director asks for a guaranteed root-cause date for an EM/TDR mismatch. What commitment can you credibly make?",
-      "selfCheck": "Commit to a discriminating test and decision checkpoint, not a guaranteed diagnosis. Explain which outcomes would change the release recommendation.",
-      "prompt": "Challenge me as a director demanding certainty. Coach my response to preserve trust while communicating test limits."
+      "topic": "Week 3 / Day 7 · Credibility review",
+      "title": "Separate fact from forecast",
+      "question": "EM and TDR disagree near a launch. Leadership wants a confidence estimate for release. What can you defend?",
+      "selfCheck": "Separate measurement facts, model assumptions and unresolved causes. Identify a discriminating test and the result that would change your call.",
+      "prompt": "Review my EM/TDR confidence statement. Challenge unsupported certainty and help me define a test-driven decision checkpoint."
+    },
+    {
+      "category": "INFLUENCE",
+      "topic": "Week 3 / Day 7 · Stakeholder synthesis",
+      "title": "Make the agreement testable",
+      "question": "Layout accepts a crosstalk ECO verbally, but validation has no retest slot. How do you turn support into closure?",
+      "selfCheck": "Agree on a shared acceptance metric, named owners and dates for ECO and retest. Surface the resource conflict before the gate.",
+      "prompt": "Role-play layout and validation leads. Evaluate my negotiation and help me secure explicit commitments without authority."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 3 / Day 6 · Resource negotiation",
-      "title": "Trade capacity explicitly",
-      "question": "A PDN resonance investigation needs the same specialist as a lower-risk extraction task. How do you win capacity without bypassing the other lead?",
-      "selfCheck": "Compare decision deadlines and system exposure, propose a time-boxed reassignment, and agree on displaced work. Escalate the remaining resource choice, not the person.",
-      "prompt": "Simulate a negotiation with the specialist's manager. Critique my resource ask, tradeoff and recovery plan."
+      "topic": "Week 3 / Day 7 · Resource tradeoff review",
+      "title": "Move the constraint",
+      "question": "A PDN resonance test waits on a shared fixture while low-risk work consumes lab time. What leadership decision do you request?",
+      "selfCheck": "Quantify gate exposure and propose a bounded capacity swap with displaced work named. Assign an owner to remove the fixture bottleneck.",
+      "prompt": "Act as a lab manager and program lead. Challenge my capacity tradeoff and help me propose a measurable bottleneck fix."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 3 / Day 6 · Spiral review",
-      "title": "Hold the line, keep allies",
-      "question": "Program wants a waiver for marginal PCIe and unresolved PDN risk. Deliver a 45-second brief that preserves alignment and signoff integrity.",
-      "selfCheck": "Separate verified facts from hypotheses, state unmet gate criteria and recommend a path with owners and checkpoints. Invite dissent and document who can accept residual risk.",
-      "prompt": "Role-play program, SI and PI leads. Score my brief on early risk, decision framing, calibrated uncertainty, influence and accountable signoff."
+      "topic": "Week 3 / Day 7 · Weeks 1–3 synthesis",
+      "title": "Run the release room",
+      "question": "PCIe margin fails, PDN evidence is incomplete and program wants release. Give a 60-second brief and negotiate the next gate.",
+      "selfCheck": "Lead with risk, separate facts from hypotheses and recommend hold or conditional release against explicit criteria. Secure owners, checkpoints and authorized residual-risk acceptance.",
+      "prompt": "Simulate a skeptical VP and SI/PI stakeholders. Score my brief 0–2 each on early risk, decision framing, uncertainty, alignment and ownership; coach my weakest skill."
     }
   ]
 }
