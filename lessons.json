@@ -1,22 +1,22 @@
 {
-  "date": "Nov 28, 2026",
-  "selectionReason": "Nov 27 AI-led rebound after volatile week: Nasdaq rose 2.31% Friday; distinguish business milestones from price swings. https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
+  "date": "Nov 29, 2026",
+  "selectionReason": "Nov 27 broad AI rebound followed steep losses; separate dated business evidence from price and test expectations ahead of earnings. https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Thesis",
-      "title": "The thesis must survive daily gyrations",
-      "question": "What makes a thesis stronger than a daily price move?",
-      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
-      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Annotate price and volume with the news",
+      "question": "How do you separate a catalyst from noise?",
+      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
+      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Market",
-      "title": "Avoid making every trade a quick buck",
-      "question": "How do you avoid converting long-term research into impulse trading?",
-      "selfCheck": "Write the intended holding period and thesis checkpoints before entry; don't let day-to-day noise dictate decisions.",
-      "prompt": "Explain the investing lesson 'Avoid making every trade a quick buck', with a practical example, limits and what evidence would falsify it."
+      "topic": "Valuation",
+      "title": "Watch the gap between promise and profits",
+      "question": "What if a growth company does not deliver expected earnings?",
+      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
+      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
