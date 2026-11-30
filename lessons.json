@@ -1,22 +1,22 @@
 {
-  "date": "Nov 29, 2026",
-  "selectionReason": "Nov 27 broad AI rebound followed steep losses; separate dated business evidence from price and test expectations ahead of earnings. https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/",
+  "date": "Nov 30, 2026",
+  "selectionReason": "Nov 30 AI shares recovering after volatile November; distinguish a new strategy and historical execution from price rebound. https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
   "cards": [
     {
       "category": "LESSON",
       "topic": "Research",
-      "title": "Annotate price and volume with the news",
-      "question": "How do you separate a catalyst from noise?",
-      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
-      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
+      "title": "Company history is a clue, not a verdict",
+      "question": "What can prior product and market cycles tell you?",
+      "selfCheck": "Study previous cycles, competitors and management execution, but test whether today's conditions differ materially.",
+      "prompt": "Explain the investing lesson 'Company history is a clue, not a verdict', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Valuation",
-      "title": "Watch the gap between promise and profits",
-      "question": "What if a growth company does not deliver expected earnings?",
-      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
-      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
+      "topic": "Opportunity",
+      "title": "A new strategy can reset the investment case",
+      "question": "When is a company's new direction worth following?",
+      "selfCheck": "Look for a genuinely new product, business model or customer market, then track adoption and financial proof rather than the announcement alone.",
+      "prompt": "Explain how to validate a company's new strategy before consensus recognizes it."
     }
   ]
 }
