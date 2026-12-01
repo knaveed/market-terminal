@@ -1,45 +1,45 @@
 {
-  "date": "Nov 29, 2026 · Week 3 / Day 7 · Upward communication and influence",
+  "date": "Dec 1, 2026 · Week 4 / Day 1 · Process and bottleneck management",
   "cards": [
     {
-      "category": "COMMUNICATE",
-      "topic": "Week 3 / Day 7 · Executive synthesis",
-      "title": "Brief the decision, not the debug",
-      "question": "PCIe worst-case margin fails while typical units pass. Give a 20-second director brief with a decision request.",
-      "selfCheck": "State customer exposure, measured evidence, unknown prevalence and your recommendation. Name the decision deadline.",
-      "prompt": "Act as my director. Score my 20-second PCIe brief on risk, evidence, recommendation and ask; then help me tighten it."
-    },
-    {
-      "category": "CALIBRATE",
-      "topic": "Week 3 / Day 7 · Credibility review",
-      "title": "Separate fact from forecast",
-      "question": "EM and TDR disagree near a launch. Leadership wants a confidence estimate for release. What can you defend?",
-      "selfCheck": "Separate measurement facts, model assumptions and unresolved causes. Identify a discriminating test and the result that would change your call.",
-      "prompt": "Review my EM/TDR confidence statement. Challenge unsupported certainty and help me define a test-driven decision checkpoint."
-    },
-    {
-      "category": "INFLUENCE",
-      "topic": "Week 3 / Day 7 · Stakeholder synthesis",
-      "title": "Make the agreement testable",
-      "question": "Layout accepts a crosstalk ECO verbally, but validation has no retest slot. How do you turn support into closure?",
-      "selfCheck": "Agree on a shared acceptance metric, named owners and dates for ECO and retest. Surface the resource conflict before the gate.",
-      "prompt": "Role-play layout and validation leads. Evaluate my negotiation and help me secure explicit commitments without authority."
+      "category": "OWN",
+      "topic": "Week 4 / Day 1 · Constraint mapping",
+      "title": "Follow the waiting work",
+      "question": "PCIe extraction waits three days but runs in two hours. What evidence identifies the real constraint?",
+      "selfCheck": "Separate queue, execution and rework time. Check which delay actually moves the release gate.",
+      "prompt": "Coach me through a PCIe value-stream map and challenge my bottleneck hypothesis."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 3 / Day 7 · Resource tradeoff review",
-      "title": "Move the constraint",
-      "question": "A PDN resonance test waits on a shared fixture while low-risk work consumes lab time. What leadership decision do you request?",
-      "selfCheck": "Quantify gate exposure and propose a bounded capacity swap with displaced work named. Assign an owner to remove the fixture bottleneck.",
-      "prompt": "Act as a lab manager and program lead. Challenge my capacity tradeoff and help me propose a measurable bottleneck fix."
+      "topic": "Week 4 / Day 1 · Queue discipline",
+      "title": "Finish the gate blocker",
+      "question": "Three PDN studies compete for one bench; only one blocks regulator selection. How do you reorder the queue?",
+      "selfCheck": "Rank by decision deadline and system exposure. Agree on displaced work and a named owner.",
+      "prompt": "Role-play the lab lead and negotiate a risk-based queue and work-in-progress limit."
+    },
+    {
+      "category": "ALIGN",
+      "topic": "Week 4 / Day 1 · Handoff quality",
+      "title": "Reject incomplete inputs early",
+      "question": "EM/TDR correlation repeatedly stalls on missing fixture data. How do you prevent another loop?",
+      "selfCheck": "Agree on minimum input criteria and a receiving owner. Measure first-pass acceptance on a pilot.",
+      "prompt": "Help me design a five-item EM/TDR handoff checklist and negotiate adoption."
+    },
+    {
+      "category": "COMMUNICATE",
+      "topic": "Week 4 / Day 1 · Process measurement",
+      "title": "Measure before promising speed",
+      "question": "Crosstalk reviews miss layout freeze. A director requests a two-day turnaround guarantee. How do you respond?",
+      "selfCheck": "Separate observed lead times from suspected causes. Offer a bounded pilot with lead-time and rework metrics.",
+      "prompt": "Act as my director and critique my 30-second process improvement proposal."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 3 / Day 7 · Weeks 1–3 synthesis",
-      "title": "Run the release room",
-      "question": "PCIe margin fails, PDN evidence is incomplete and program wants release. Give a 60-second brief and negotiate the next gate.",
-      "selfCheck": "Lead with risk, separate facts from hypotheses and recommend hold or conditional release against explicit criteria. Secure owners, checkpoints and authorized residual-risk acceptance.",
-      "prompt": "Simulate a skeptical VP and SI/PI stakeholders. Score my brief 0–2 each on early risk, decision framing, uncertainty, alignment and ownership; coach my weakest skill."
+      "topic": "Week 4 / Day 1 · Weeks 1–3 spiral review",
+      "title": "Unblock the gate, not the standard",
+      "question": "PCIe retest and PDN validation need the same bench before release. Give a decision brief and recovery plan.",
+      "selfCheck": "Name the gate risk, evidence gap, capacity tradeoff and owners. Preserve signoff criteria and set a checkpoint.",
+      "prompt": "Simulate a release review and score my risk framing, uncertainty, alignment and constraint removal."
     }
   ]
 }
