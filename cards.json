@@ -1,53 +1,53 @@
 {
-  "date": "Nov 30, 2026",
+  "date": "Dec 1, 2026",
   "cards": [
     {
       "category": "DISCOVERY",
-      "topic": "Hidden shift · packaging",
-      "title": "The bond becomes the bottleneck",
-      "question": "Why move beyond solder bumps?",
-      "selfCheck": "Direct bonding enables denser links; test production yield and throughput.",
-      "prompt": "Extend memory and chiplet theses. Hybrid bonding can improve interconnect density but requires precision and clean surfaces. No fresh seven-day commercial proof established. https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-and-besi-expand-strategic-partnership-advance/"
+      "topic": "Hidden shift · memory reuse",
+      "title": "Old DRAM gets a second life",
+      "question": "Can retired server memory serve AI inference?",
+      "selfCheck": "CXL can reuse DDR4 capacity; test cost per token at matched latency.",
+      "prompt": "Extend Nov 26 memory and Nov 27 connectivity theses. Recycled DDR4 is a capacity tier, not a replacement for HBM bandwidth. https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Beneficiary · BESI",
-      "title": "Besi sells the placement",
-      "question": "Who gets paid before the chip ships?",
-      "selfCheck": "Hybrid-bonding orders already exceed twice 2025; test tool deliveries.",
-      "prompt": "BESI Amsterdam / BESIY OTC. October 22 orders €342.6m versus revenue €283.4m. Candidate beneficiary, not proven overlooked; adoption already public. https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-q3-2026-results/"
+      "topic": "Beneficiary · MRVL / PENG",
+      "title": "Sell the bridge, not the bytes",
+      "question": "Who earns when old memory is reused?",
+      "selfCheck": "Marvell controllers and Penguin cards add value without new DRAM; test paid units.",
+      "prompt": "Candidate beneficiaries, not proven overlooked. Check controller attach, card pricing, gross profit and cannibalization. https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Sleeper · Oct 22",
-      "title": "Orders wait for factory space",
-      "question": "When do booked tools become sales?",
-      "selfCheck": "Oct 22: customers aligned deliveries with H1 2027; test acceptance dates.",
-      "prompt": "October 1 Applied partnership expanded; October 27 announced intended stake increase to ~20%, not customer revenue. No independent new shipment proof in last seven days; 30-day window lacks verified new milestone. https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-q3-2026-results/ https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-and-besi-expand-strategic-partnership-advance/ https://www.besi.com/investor-relations/press-releases/details/applied-materials-to-increase-its-strategic-investment-in-be-semiconductor-industries/"
+      "topic": "Sleeper · Nov 16",
+      "title": "Two memory clocks",
+      "question": "Which memory tier reaches customers first?",
+      "selfCheck": "CXL qualification targeted by year-end; optical server samples H2 2027.",
+      "prompt": "Nov 13 architecture showcase preceded Nov 16 partnership. No new seven-day commercial proof established; 30-day evidence is collaboration, not orders. Prior 90-day thesis: memory and optical connectivity; no new September milestone independently checked. https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Expectation gap · timing",
-      "title": "Orders beat; sales guide misses",
-      "question": "Is the gap timing or weaker demand?",
-      "selfCheck": "Oct 22 orders €342.6m vs €298m expected; Q4 guide €283.4m vs €291.5m.",
-      "prompt": "Historical Visible Alpha consensus reported by Reuters, not current estimates. Q4 guide ±5%; delayed recognition could lift H1 2027 if orders hold. Current valuation and revisions unverified. https://www.reuters.com/business/besis-quarterly-orders-beat-expectations-ai-data-centre-demand-stays-strong-2026-10-22/"
+      "topic": "Expectation gap · MRVL",
+      "title": "A beat may hide the mix",
+      "question": "Is memory expansion in the earnings bridge?",
+      "selfCheck": "Zacks: $3.16B sales, $1.10 EPS; test whether new memory adds FY28 profit.",
+      "prompt": "Dec 1 pre-report Zacks consensus and roughly 25x forward earnings. A beat from custom silicon alone does not validate CXL. Revisions not independently verified. https://www.tradingview.com/news/zacks:19190c7a1094b:0-marvell-vs-credo-technology-is-either-ai-stock-a-buy-as-earnings-approach/"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Setup · BESI",
-      "title": "WAIT for tool acceptance",
-      "question": "What would upgrade the thesis?",
-      "selfCheck": "Next Q4 report: test H1 delivery dates and 63–65% margin guide; reject cancellations.",
-      "prompt": "Educational WAIT framework: compare normalized FCF yield with equipment peers before entry; no takeover premium assumed. Invalidate timing thesis if H1 deliveries slip again or orders cancel; test over 2–6 months. https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-q3-2026-results/ https://www.besi.com/investor-relations/press-releases/details/applied-materials-to-increase-its-strategic-investment-in-be-semiconductor-industries/"
+      "topic": "Setup · MRVL",
+      "title": "WAIT for paid capacity",
+      "question": "What would upgrade today's thesis?",
+      "selfCheck": "Dec 1 call: seek year-end qualification and paid orders; reject delays or poor latency.",
+      "prompt": "Educational WAIT: at reported 25x forward EPS, a 20% EPS shortfall implies 31.25x at unchanged price. Require normalized cash-flow support; separate merger dilution and existing demand. Test over 2–6 months. https://www.tradingview.com/news/zacks:19190c7a1094b:0-marvell-vs-credo-technology-is-either-ai-stock-a-buy-as-earnings-approach/ https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
     },
     {
       "category": "EDUCATIONAL",
-      "topic": "Investor edge · bookings",
-      "title": "Three clocks, one tool",
-      "question": "Why can orders rise while sales stall?",
-      "selfCheck": "Track booking, delivery and acceptance separately; test backlog conversion.",
-      "prompt": "Q3 book-to-bill 342.6/283.4=1.21. Not a revenue forecast; distinguish customer readiness from demand destruction and cash collection. https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-q3-2026-results/"
+      "topic": "Investor edge · substitution",
+      "title": "Scarcity creates substitutes",
+      "question": "Can a shortage benefit a different supplier?",
+      "selfCheck": "Compare reused memory plus controller cost with new DRAM; test equal service levels.",
+      "prompt": "Include power, latency, software and utilization. A shortage may create controller demand while displacing new memory sales; measure net value captured. https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
     }
   ]
 }
