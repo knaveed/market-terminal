@@ -1,53 +1,53 @@
 {
-  "date": "Dec 1, 2026",
+  "date": "Dec 2, 2026",
   "cards": [
     {
       "category": "DISCOVERY",
-      "topic": "Hidden shift · memory reuse",
-      "title": "Old DRAM gets a second life",
-      "question": "Can retired server memory serve AI inference?",
-      "selfCheck": "CXL can reuse DDR4 capacity; test cost per token at matched latency.",
-      "prompt": "Extend Nov 26 memory and Nov 27 connectivity theses. Recycled DDR4 is a capacity tier, not a replacement for HBM bandwidth. https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
+      "topic": "Hidden shift · scale-up",
+      "title": "Ethernet enters the rack",
+      "question": "Could Ethernet displace dedicated UALink switches?",
+      "selfCheck": "Dec 1: Marvell reports customer preference for Ethernet; test actual scale-up design wins.",
+      "prompt": "New 7-day counterevidence to protocol-specific switch demand. Distinguish scale-up from scale-out; compare latency, congestion and interoperability. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Beneficiary · MRVL / PENG",
-      "title": "Sell the bridge, not the bytes",
-      "question": "Who earns when old memory is reused?",
-      "selfCheck": "Marvell controllers and Penguin cards add value without new DRAM; test paid units.",
-      "prompt": "Candidate beneficiaries, not proven overlooked. Check controller attach, card pricing, gross profit and cannibalization. https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
+      "topic": "Beneficiary · AVGO",
+      "title": "Broadcom's protocol option",
+      "question": "Who benefits if Ethernet wins inside racks?",
+      "selfCheck": "AVGO is a candidate via Ethernet silicon; test incremental scale-up shipments, not existing network sales.",
+      "prompt": "Hypothesis, not proven underappreciation. Compare Broadcom and Marvell design wins and net content per accelerator; no verified new AVGO orders. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Sleeper · Nov 16",
-      "title": "Two memory clocks",
-      "question": "Which memory tier reaches customers first?",
-      "selfCheck": "CXL qualification targeted by year-end; optical server samples H2 2027.",
-      "prompt": "Nov 13 architecture showcase preceded Nov 16 partnership. No new seven-day commercial proof established; 30-day evidence is collaboration, not orders. Prior 90-day thesis: memory and optical connectivity; no new September milestone independently checked. https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
+      "topic": "Sleeper · Dec 1",
+      "title": "A switch market can vanish",
+      "question": "Is Marvell's UALink warning industry-wide?",
+      "selfCheck": "Management sees no dedicated UALink switch market; seek independent customer confirmation.",
+      "prompt": "Dec 1 statement is new evidence, not settled industry fact. Revisit Nov 27 Marvell connectivity and Dec 1 CXL thesis: CXL qualification remains unverified. 30/90-day protocol-specific commercial history not independently established. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Expectation gap · MRVL",
-      "title": "A beat may hide the mix",
-      "question": "Is memory expansion in the earnings bridge?",
-      "selfCheck": "Zacks: $3.16B sales, $1.10 EPS; test whether new memory adds FY28 profit.",
-      "prompt": "Dec 1 pre-report Zacks consensus and roughly 25x forward earnings. A beat from custom silicon alone does not validate CXL. Revisions not independently verified. https://www.tradingview.com/news/zacks:19190c7a1094b:0-marvell-vs-credo-technology-is-either-ai-stock-a-buy-as-earnings-approach/"
+      "topic": "Expectation gap · CRDO",
+      "title": "Sales rise, margins slip",
+      "question": "Can faster sales offset lower gross margin?",
+      "selfCheck": "Q3 guide: $650M at 66% adjusted GM vs $540.2M at 67.6%; test operating costs.",
+      "prompt": "Dec 1 results beat $531.8M consensus and $1.29 EPS with $540.2M and $1.36. Guided gross profit about $429M vs $365M, not an EPS forecast. Optical qualification still unverified. https://www.barrons.com/articles/credo-technology-earnings-stock-price-2e6dad40"
     },
     {
       "category": "INVESTMENT",
       "topic": "Setup · MRVL",
-      "title": "WAIT for paid capacity",
-      "question": "What would upgrade today's thesis?",
-      "selfCheck": "Dec 1 call: seek year-end qualification and paid orders; reject delays or poor latency.",
-      "prompt": "Educational WAIT: at reported 25x forward EPS, a 20% EPS shortfall implies 31.25x at unchanged price. Require normalized cash-flow support; separate merger dilution and existing demand. Test over 2–6 months. https://www.tradingview.com/news/zacks:19190c7a1094b:0-marvell-vs-credo-technology-is-either-ai-stock-a-buy-as-earnings-approach/ https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
+      "title": "WAIT for per-share proof",
+      "question": "Does higher revenue survive merger dilution?",
+      "selfCheck": "FY28 sales target >$22B vs $20B; require per-share cash-flow growth and CXL orders.",
+      "prompt": "Educational WAIT, not personalized advice. Q4 guide $3.9B vs $3.75B consensus. Rebuild standalone and merger-adjusted EPS/FCF valuation; no verified current revisions or multiple. Test next report in 2–6 months; invalidate if dilution overwhelms incremental cash flow or CXL qualification slips. https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
     },
     {
       "category": "EDUCATIONAL",
-      "topic": "Investor edge · substitution",
-      "title": "Scarcity creates substitutes",
-      "question": "Can a shortage benefit a different supplier?",
-      "selfCheck": "Compare reused memory plus controller cost with new DRAM; test equal service levels.",
-      "prompt": "Include power, latency, software and utilization. A shortage may create controller demand while displacing new memory sales; measure net value captured. https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
+      "topic": "Investor edge · standards",
+      "title": "A standard is not a sale",
+      "question": "How do you detect a losing protocol early?",
+      "selfCheck": "Track customer architecture choices, qualification and paid units; reject roadmap-only revenue.",
+      "prompt": "Compare competing standards at equal workload performance and total cost. A supplier claim is a lead, not proof; seek independent customer evidence over 2–8 weeks. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2"
     }
   ]
 }
