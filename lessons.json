@@ -1,22 +1,22 @@
 {
-  "date": "Dec 2, 2026",
-  "selectionReason": "Dec 2 networking selloff following Dec 1 earnings: investigate Ethernet adoption and distinguish revenue growth from margin and per-share economics. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2 https://www.barrons.com/articles/credo-technology-earnings-stock-price-2e6dad40",
+  "date": "Dec 3, 2026",
+  "selectionReason": "Dec 2 networking selloff despite strong reported growth: cross-check management claims and distinguish price volatility from thesis failure. https://www.fool.com/investing/2026/12/02/3-ai-chip-stocks-just-flashed-the-same-warning-heres-what-investors-should-do/",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Look for the next technology inflection",
-      "question": "What can make a company relevant before consensus notices?",
-      "selfCheck": "Track emerging products, industry transitions and adoption milestones. Ask which companies can capture real revenue from the shift.",
-      "prompt": "Explain the investing lesson 'Look for the next technology inflection', with a practical example, limits and what evidence would falsify it."
+      "topic": "Thesis",
+      "title": "The thesis must survive daily gyrations",
+      "question": "What makes a thesis stronger than a daily price move?",
+      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
+      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Valuation",
-      "title": "Watch the gap between promise and profits",
-      "question": "What if a growth company does not deliver expected earnings?",
-      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
-      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Use multiple independent research channels",
+      "question": "How can you reduce single-source bias?",
+      "selfCheck": "Cross-check primary company materials, credible analysis, and industry discussion. Keep facts separate from speculation.",
+      "prompt": "Explain the investing lesson 'Use multiple independent research channels', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
