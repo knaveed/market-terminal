@@ -1,53 +1,53 @@
 {
-  "date": "Dec 2, 2026",
+  "date": "Dec 3, 2026",
   "cards": [
     {
       "category": "DISCOVERY",
-      "topic": "Hidden shift · scale-up",
-      "title": "Ethernet enters the rack",
-      "question": "Could Ethernet displace dedicated UALink switches?",
-      "selfCheck": "Dec 1: Marvell reports customer preference for Ethernet; test actual scale-up design wins.",
-      "prompt": "New 7-day counterevidence to protocol-specific switch demand. Distinguish scale-up from scale-out; compare latency, congestion and interoperability. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2"
+      "topic": "Hidden shift · scale-across",
+      "title": "AI clusters cross campuses",
+      "question": "Why does AI need coherent optics between sites?",
+      "selfCheck": "Distributed clusters need long-reach bandwidth; test paid 1.6T ZR/ZR+ shipments.",
+      "prompt": "Dec 2 filed call: management expects scale-across bandwidth >10x today's front-end DCI. Distinguish latency-sensitive intra-rack traffic from inter-site traffic. Test utilization and actual deployment economics. https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Beneficiary · AVGO",
-      "title": "Broadcom's protocol option",
-      "question": "Who benefits if Ethernet wins inside racks?",
-      "selfCheck": "AVGO is a candidate via Ethernet silicon; test incremental scale-up shipments, not existing network sales.",
-      "prompt": "Hypothesis, not proven underappreciation. Compare Broadcom and Marvell design wins and net content per accelerator; no verified new AVGO orders. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2"
+      "topic": "Beneficiary · MRVL",
+      "title": "The other optical ramp",
+      "question": "Which Marvell business is already monetizing distance?",
+      "selfCheck": "Scale-across nears $1B annualized sales; test sustained quarterly revenue, not demos.",
+      "prompt": "Dec 1 call filed Dec 2: management says scale-across is ahead of prior FY28 timing. Nov 27 thesis focused on faster links; this is a distinct distance-driven revenue bridge. Underappreciation unproven. https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm"
     },
     {
       "category": "DISCOVERY",
       "topic": "Sleeper · Dec 1",
-      "title": "A switch market can vanish",
-      "question": "Is Marvell's UALink warning industry-wide?",
-      "selfCheck": "Management sees no dedicated UALink switch market; seek independent customer confirmation.",
-      "prompt": "Dec 1 statement is new evidence, not settled industry fact. Revisit Nov 27 Marvell connectivity and Dec 1 CXL thesis: CXL qualification remains unverified. 30/90-day protocol-specific commercial history not independently established. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2"
+      "title": "Optics move toward the chip",
+      "question": "When does near-chip optics become paid volume?",
+      "selfCheck": "Management targets $1B scale-up optical run rate by FY28 end from zero this year; test qualifications.",
+      "prompt": "Original Dec 1 statement, filed Dec 2. Annualized exit rate is not full-year revenue. September 400G/lane demonstration is technical evidence, not proof of scale-up sales; November architecture work is earlier context. Seek independent customer production milestones in 2–6 months. https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Expectation gap · CRDO",
-      "title": "Sales rise, margins slip",
-      "question": "Can faster sales offset lower gross margin?",
-      "selfCheck": "Q3 guide: $650M at 66% adjusted GM vs $540.2M at 67.6%; test operating costs.",
-      "prompt": "Dec 1 results beat $531.8M consensus and $1.29 EPS with $540.2M and $1.36. Guided gross profit about $429M vs $365M, not an EPS forecast. Optical qualification still unverified. https://www.barrons.com/articles/credo-technology-earnings-stock-price-2e6dad40"
+      "topic": "Expectation gap · MRVL",
+      "title": "Run rate is not revenue",
+      "question": "How much profit is hidden in the ramp timing?",
+      "selfCheck": "A linear ramp from zero to $1B annualized implies roughly $500M annual sales; test quarterly cadence.",
+      "prompt": "Illustrative math, not consensus or forecast. Q4 sales guide $3.9B vs $3.75B analyst estimate; FY28 outlook >$22B already public. Do not add optical target twice. Current revisions and multiple unverified. https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/ https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm"
     },
     {
       "category": "INVESTMENT",
       "topic": "Setup · MRVL",
-      "title": "WAIT for per-share proof",
-      "question": "Does higher revenue survive merger dilution?",
-      "selfCheck": "FY28 sales target >$22B vs $20B; require per-share cash-flow growth and CXL orders.",
-      "prompt": "Educational WAIT, not personalized advice. Q4 guide $3.9B vs $3.75B consensus. Rebuild standalone and merger-adjusted EPS/FCF valuation; no verified current revisions or multiple. Test next report in 2–6 months; invalidate if dilution overwhelms incremental cash flow or CXL qualification slips. https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
+      "title": "WATCH the optical mix",
+      "question": "What evidence would justify a higher earnings case?",
+      "selfCheck": "Next report: test scale-across sales and scale-up qualifications; reject repeated delays or weak margins.",
+      "prompt": "Educational WATCH. Compare standalone normalized FCF yield with peers and merger-adjusted per-share FCF; avoid paying for unqualified volume. Dec 9 Broadcom report is a cross-check, not direct proof. Invalidate if customer deployment slips repeatedly or optical growth fails to generate incremental cash. https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm"
     },
     {
       "category": "EDUCATIONAL",
-      "topic": "Investor edge · standards",
-      "title": "A standard is not a sale",
-      "question": "How do you detect a losing protocol early?",
-      "selfCheck": "Track customer architecture choices, qualification and paid units; reject roadmap-only revenue.",
-      "prompt": "Compare competing standards at equal workload performance and total cost. A supplier claim is a lead, not proof; seek independent customer evidence over 2–8 weeks. https://www.barrons.com/articles/astera-labs-stock-coherent-applied-optoelectronics-marvell-5ce184e2"
+      "topic": "Investor edge · ramp math",
+      "title": "Date the exit rate",
+      "question": "How do you avoid overstating a new product ramp?",
+      "selfCheck": "Convert exit run rate into quarterly sales; check recognized revenue against the ramp each report.",
+      "prompt": "A $1B annualized exit rate equals $250M quarterly pace, not $1B booked revenue. Separate production start, ramp slope and exit rate; compare actual quarters with the model. https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm"
     }
   ]
 }
