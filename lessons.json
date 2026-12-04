@@ -1,22 +1,22 @@
 {
-  "date": "Dec 3, 2026",
-  "selectionReason": "Dec 2 networking selloff despite strong reported growth: cross-check management claims and distinguish price volatility from thesis failure. https://www.fool.com/investing/2026/12/02/3-ai-chip-stocks-just-flashed-the-same-warning-heres-what-investors-should-do/",
+  "date": "Dec 4, 2026",
+  "selectionReason": "Dec 3 chipmaker rebound and Nasdaq 100 gain of 0.89% amid mixed major indexes: distinguish dated business catalysts from broad moves and test growth expectations rather than infer value from a rally. https://www.tradingview.com/news/barchart%3A2df017332094b%3A0-stocks-recover-from-bitcoin-selloff-as-cybersecurity-stocks-and-chipmakers-rally/",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Thesis",
-      "title": "The thesis must survive daily gyrations",
-      "question": "What makes a thesis stronger than a daily price move?",
-      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
-      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Annotate price and volume with the news",
+      "question": "How do you separate a catalyst from noise?",
+      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
+      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Use multiple independent research channels",
-      "question": "How can you reduce single-source bias?",
-      "selfCheck": "Cross-check primary company materials, credible analysis, and industry discussion. Keep facts separate from speculation.",
-      "prompt": "Explain the investing lesson 'Use multiple independent research channels', with a practical example, limits and what evidence would falsify it."
+      "topic": "Valuation",
+      "title": "A high P/E needs a growth explanation",
+      "question": "What could make a high multiple fragile?",
+      "selfCheck": "Test growth durability and the implied expectations. If earnings disappoint, the valuation can compress even when the company remains profitable.",
+      "prompt": "Explain the investing lesson 'A high P/E needs a growth explanation', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
