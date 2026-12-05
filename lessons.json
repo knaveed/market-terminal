@@ -1,22 +1,22 @@
 {
-  "date": "Dec 4, 2026",
-  "selectionReason": "Dec 3 chipmaker rebound and Nasdaq 100 gain of 0.89% amid mixed major indexes: distinguish dated business catalysts from broad moves and test growth expectations rather than infer value from a rally. https://www.tradingview.com/news/barchart%3A2df017332094b%3A0-stocks-recover-from-bitcoin-selloff-as-cybersecurity-stocks-and-chipmakers-rally/",
+  "date": "Dec 5, 2026",
+  "selectionReason": "Dec 4 AI-led selloff amid reported AI profitability concerns: distinguish lower prices from value and examine adverse evidence without assuming a bear market. https://apnews.com/article/241e864d287230b0b68d809d508db46d",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Annotate price and volume with the news",
-      "question": "How do you separate a catalyst from noise?",
-      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
-      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
+      "topic": "Market",
+      "title": "Bear markets create opportunities—and traps",
+      "question": "What distinguishes a discount from a value trap?",
+      "selfCheck": "Prioritize financially sound companies with durable products and credible technology roadmaps; lower price alone is not enough.",
+      "prompt": "Explain the investing lesson 'Bear markets create opportunities—and traps', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Valuation",
-      "title": "A high P/E needs a growth explanation",
-      "question": "What could make a high multiple fragile?",
-      "selfCheck": "Test growth durability and the implied expectations. If earnings disappoint, the valuation can compress even when the company remains profitable.",
-      "prompt": "Explain the investing lesson 'A high P/E needs a growth explanation', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Use both good and bad evidence",
+      "question": "What would invalidate a bullish company story?",
+      "selfCheck": "Track earnings, dilution, execution, competitive threats and demand changes alongside positive news. A thesis needs an explicit failure condition.",
+      "prompt": "Explain the investing lesson 'Use both good and bad evidence', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
