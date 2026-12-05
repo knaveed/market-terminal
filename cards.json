@@ -2,52 +2,20 @@
   "date": "Dec 5, 2026",
   "cards": [
     {
-      "category": "DISCOVERY",
-      "topic": "Hidden shift · packaging",
-      "title": "Packaging pulls in test",
-      "question": "Why bundle testing with advanced packaging?",
-      "selfCheck": "Regional turnkey production can add test steps; check Korea tool installation and paid utilization.",
-      "prompt": "Extend Nov 24 testing and Nov 30 bonding theses. Dec 1 AMKR CEO described Korean turnkey test opportunities; not new shipment proof. https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
+      "category": "COMPANY",
+      "topic": "Cybersecurity · Emerging opportunity",
+      "title": "CrowdStrike (CRWD)",
+      "question": "Can AI-agent security become a major recurring revenue stream?",
+      "selfCheck": "• Known for: Falcon endpoint, cloud and identity security subscriptions.\n• What's new: Q3 revenue +28%; $419M net new ARR; proposed $43.9B Zscaler deal.\n• Readthrough: OpenAI and Anthropic integrations expand distribution; paid adoption is not guaranteed.\n• Management: 9/10 provisional. Nov 23: Kurtz cited record results; CFO raised FY27 outlook.\n• Expectations: Encryption-driven rally may outrun incremental paid demand.\n• Watch: Guardian ARR, organic growth and merger approvals.",
+      "prompt": "Analyze CRWD using Aug 5–Dec 5 2026 management statements, organic ARR, AI agent monetization, Zscaler deal risks, and current valuation. Sources: https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm and https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550 . Score is provisional, based mainly on Nov 23 evidence."
     },
     {
-      "category": "DISCOVERY",
-      "topic": "Beneficiary · AMKR",
-      "title": "Amkor adds the test layer",
-      "question": "Can AMKR capture more dollars per package?",
-      "selfCheck": "Integrated test may add content; verify test revenue, utilization and incremental margins.",
-      "prompt": "Candidate beneficiary, not proven overlooked. Oct 21 NVIDIA targets >300% interposer capacity expansion by end-2028; Nov 17 reiterated commitments. https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Supply-Chain-Partners-Expand-Capacity-to-Accelerate-AI-Infrastructure-Buildout/ https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
-    },
-    {
-      "category": "DISCOVERY",
-      "topic": "Sleeper · customer funding",
-      "title": "A prepaid factory",
-      "question": "What does NVIDIA's advance actually buy?",
-      "selfCheck": "Dec 1 CFO: $1.5B Arizona advance due in 2027, credited against future services; test receipt and buildout.",
-      "prompt": "Original July 23 agreement; Oct 21 Korea $1.3B expansion; Dec 1 clarification is not a new order. Arizona ramp later than six months. https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
-    },
-    {
-      "category": "INVESTMENT",
-      "topic": "Expectation gap · AMKR",
-      "title": "Growth can consume cash",
-      "question": "What if packaging growth requires more capital?",
-      "selfCheck": "Oct 26 Q4 EPS guide $0.65–0.75; 2027 capex rises from ~$2.5B in 2026. Test cash after capex.",
-      "prompt": "Management baseline, not verified consensus. Annualizing midpoint $0.70 gives $2.80 illustrative EPS, not forecast. Compare price/2.80 and stressed price/2.10; current price and revisions unverified. https://ir.amkor.com/static-files/70fef79b-6e7c-4f65-91d1-2ee19e575e3c#page=5"
-    },
-    {
-      "category": "INVESTMENT",
-      "topic": "Setup · AMKR",
-      "title": "WAIT for funded returns",
-      "question": "What would upgrade the packaging thesis?",
-      "selfCheck": "February Q4 call: seek 2027 capex, advance receipts and test utilization; reject delays or poor returns.",
-      "prompt": "Educational WAIT. Compare normalized cash flow excluding customer advances with market cap and peers; require return on incremental capital above cost of capital. Next 2–6 months verify funding and Korean equipment readiness, not Arizona production. https://ir.amkor.com/static-files/70fef79b-6e7c-4f65-91d1-2ee19e575e3c#page=5 https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
-    },
-    {
-      "category": "EDUCATIONAL",
-      "topic": "Investor edge · cash flow",
-      "title": "Cash now, service later",
-      "question": "Why can a prepayment flatter cash flow?",
-      "selfCheck": "Advances fund capex but future services consume credits; reconcile contract liabilities and cash collections.",
-      "prompt": "Track customer advances separately from recurring operating cash and avoid double-counting future receipts. Use AMKR Dec 1 CFO explanation. https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
+      "category": "COMPANY",
+      "topic": "Space · Expand coverage",
+      "title": "Rocket Lab (RKLB)",
+      "question": "Can satellite manufacturing and launch contracts turn backlog into profits?",
+      "selfCheck": "• Known for: Electron launches, spacecraft and satellite components.\n• What's new: Q3 sales $268M (+73%); backlog $3.57B; Neutron debut now 2027 or later.\n• Readthrough: Globalstar constellation uses Rocket Lab spacecraft; further deployment could support orders (inference).\n• Management: 8/10 provisional. Nov 9: Beck highlighted record backlog and broad business growth.\n• Expectations: Neutron upside must offset delays, losses and dilution risk.\n• Watch: Q4 sales $270–290M, launch milestones and backlog conversion.",
+      "prompt": "Analyze RKLB using Aug 5–Dec 5 2026 management statements, Globalstar deployment, Neutron execution, backlog quality, cash burn, dilution and valuation. Source: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm . Score is provisional, based mainly on Nov 9 evidence."
     }
   ]
 }
