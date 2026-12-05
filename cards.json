@@ -7,7 +7,30 @@
       "title": "CrowdStrike (CRWD)",
       "question": "Can AI-agent security become a major recurring revenue stream?",
       "selfCheck": "• Known for: Falcon endpoint, cloud and identity security subscriptions.\n• What's new: Q3 revenue +28%; $419M net new ARR; proposed $43.9B Zscaler deal.\n• Readthrough: OpenAI and Anthropic integrations expand distribution; paid adoption is not guaranteed.\n• Management: 9/10 provisional. Nov 23: Kurtz cited record results; CFO raised FY27 outlook.\n• Expectations: Encryption-driven rally may outrun incremental paid demand.\n• Watch: Guardian ARR, organic growth and merger approvals.",
-      "prompt": "Analyze CRWD using Aug 5–Dec 5 2026 management statements, organic ARR, AI agent monetization, Zscaler deal risks, and current valuation. Sources: https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm and https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550 . Score is provisional, based mainly on Nov 23 evidence."
+      "prompt": "Analyze CRWD using Aug 5–Dec 5 2026 management statements, organic ARR, AI agent monetization, Zscaler deal risks, and current valuation. Sources: https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm and https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550 . Score is provisional, based mainly on Nov 23 evidence.",
+      "dashboard": {
+        "basics": "Endpoint · Cloud · Identity security",
+        "catalyst": "AI-agent security could unlock new recurring revenue",
+        "metrics": [
+          {
+            "value": "+28%",
+            "label": "Revenue growth YoY",
+            "tone": "up"
+          },
+          {
+            "value": "$419M",
+            "label": "Net new ARR"
+          },
+          {
+            "value": "9/10",
+            "label": "Management · provisional · trend N/A"
+          }
+        ],
+        "network": "OpenAI + Anthropic → potential broader AI security adoption",
+        "quote": "Nov 23 · Record results; raised FY27 outlook",
+        "scale": "Valuation risk if paid AI adoption lags",
+        "target": "Agent security ARR · Organic growth · Execution"
+      }
     },
     {
       "category": "COMPANY",
@@ -15,7 +38,30 @@
       "title": "Rocket Lab (RKLB)",
       "question": "Can satellite manufacturing and launch contracts turn backlog into profits?",
       "selfCheck": "• Known for: Electron launches, spacecraft and satellite components.\n• What's new: Q3 sales $268M (+73%); backlog $3.57B; Neutron debut now 2027 or later.\n• Readthrough: Globalstar constellation uses Rocket Lab spacecraft; further deployment could support orders (inference).\n• Management: 8/10 provisional. Nov 9: Beck highlighted record backlog and broad business growth.\n• Expectations: Neutron upside must offset delays, losses and dilution risk.\n• Watch: Q4 sales $270–290M, launch milestones and backlog conversion.",
-      "prompt": "Analyze RKLB using Aug 5–Dec 5 2026 management statements, Globalstar deployment, Neutron execution, backlog quality, cash burn, dilution and valuation. Source: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm . Score is provisional, based mainly on Nov 9 evidence."
+      "prompt": "Analyze RKLB using Aug 5–Dec 5 2026 management statements, Globalstar deployment, Neutron execution, backlog quality, cash burn, dilution and valuation. Source: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm . Score is provisional, based mainly on Nov 9 evidence.",
+      "dashboard": {
+        "basics": "Electron launches · Spacecraft · Satellite components",
+        "catalyst": "Satellite manufacturing could become a second growth engine",
+        "metrics": [
+          {
+            "value": "+73%",
+            "label": "Revenue growth YoY",
+            "tone": "up"
+          },
+          {
+            "value": "$3.57B",
+            "label": "Backlog"
+          },
+          {
+            "value": "8/10",
+            "label": "Management · provisional · trend N/A"
+          }
+        ],
+        "network": "Globalstar constellation → potential additional spacecraft orders",
+        "quote": "Nov 9 · Record backlog; broad business growth",
+        "scale": "Neutron delays · Losses · Dilution risk",
+        "target": "Q4 revenue $270–290M · Backlog conversion · Neutron milestones"
+      }
     }
   ]
 }
