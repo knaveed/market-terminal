@@ -31,6 +31,60 @@
         "scale": "Valuation risk if paid AI adoption lags",
         "target": "Agent security ARR · Organic growth · Execution",
         "heatmapTicker": "CIBR"
+      },
+      "slide": 1
+    },
+    {
+      "category": "COMPANY",
+      "title": "CrowdStrike (CRWD)",
+      "topic": "Management conviction",
+      "slide": 2,
+      "question": "Four-month window · verified statements from latest release",
+      "selfCheck": "Nov 23 · CEO: Falcon consolidation accelerated growth · 9 · ↑ · ↑↑\nNov 23 · CEO: Guardian passed $100M ARR · 9 · ↑ · ↑↑\nNov 23 · Management: FY27 net new ARR growth outlook raised to 45% · 9 · ↑↑ · ↑",
+      "prompt": "Assess these paraphrased management statements, including counterevidence and valuation. Source: https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/",
+      "detail": {
+        "kind": "management",
+        "rows": [
+          [
+            "Nov 23",
+            "CEO: Falcon consolidation accelerated growth",
+            9,
+            "↑",
+            "↑↑"
+          ],
+          [
+            "Nov 23",
+            "CEO: Guardian passed $100M ARR",
+            9,
+            "↑",
+            "↑↑"
+          ],
+          [
+            "Nov 23",
+            "Management: FY27 net new ARR growth outlook raised to 45%",
+            9,
+            "↑↑",
+            "↑"
+          ]
+        ],
+        "note": "↑↑ strong potential · ↑ positive · → limited · 1–3m / 6–18m. Ratings subjective; four-month coverage incomplete."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "title": "CrowdStrike (CRWD)",
+      "topic": "Investment alternatives",
+      "slide": 3,
+      "question": "Peer and higher-risk exposure candidates",
+      "selfCheck": "PANW · FTNT\nS · RBRK · TENB",
+      "prompt": "Verify current listings, market caps, direct competition, sector upside sensitivity and two-month adjusted closing prices for CrowdStrike (CRWD) and PANW · FTNT S · RBRK · TENB. Candidates are not verified size matches or ranked by beta.",
+      "detail": {
+        "kind": "peers",
+        "peers": [
+          "PANW · FTNT",
+          "S · RBRK · TENB"
+        ],
+        "note": "Candidate comparables; size and upside sensitivity not verified. Two-month price series unavailable for all six tickers."
       }
     },
     {
@@ -63,6 +117,67 @@
         "scale": "Neutron delays · Losses · Dilution risk",
         "target": "Q4 revenue $270–290M · Backlog conversion · Neutron milestones",
         "heatmapTicker": "ARKX"
+      },
+      "slide": 1
+    },
+    {
+      "category": "COMPANY",
+      "title": "Rocket Lab (RKLB)",
+      "topic": "Management conviction",
+      "slide": 2,
+      "question": "Four-month window · verified statements from latest release",
+      "selfCheck": "Nov 9 · CEO: Record $268M quarterly revenue · 8 · ↑ · ↑\nNov 9 · CEO: Backlog reached $3.57B · 9 · ↑ · ↑↑\nNov 9 · CEO: Nearly $1B new launch contracts in Q3 · 9 · ↑ · ↑↑\nNov 9 · CEO: $470M new Space Systems contracts · 9 · ↑ · ↑↑",
+      "prompt": "Assess these paraphrased management statements, including counterevidence and valuation. Source: https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+      "detail": {
+        "kind": "management",
+        "rows": [
+          [
+            "Nov 9",
+            "CEO: Record $268M quarterly revenue",
+            8,
+            "↑",
+            "↑"
+          ],
+          [
+            "Nov 9",
+            "CEO: Backlog reached $3.57B",
+            9,
+            "↑",
+            "↑↑"
+          ],
+          [
+            "Nov 9",
+            "CEO: Nearly $1B new launch contracts in Q3",
+            9,
+            "↑",
+            "↑↑"
+          ],
+          [
+            "Nov 9",
+            "CEO: $470M new Space Systems contracts",
+            9,
+            "↑",
+            "↑↑"
+          ]
+        ],
+        "note": "↑↑ strong potential · ↑ positive · → limited · 1–3m / 6–18m. Ratings subjective; four-month coverage incomplete."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "title": "Rocket Lab (RKLB)",
+      "topic": "Investment alternatives",
+      "slide": 3,
+      "question": "Peer and higher-risk exposure candidates",
+      "selfCheck": "ASTS · LUNR\nRDW · PL · BKSY",
+      "prompt": "Verify current listings, market caps, direct competition, sector upside sensitivity and two-month adjusted closing prices for Rocket Lab (RKLB) and ASTS · LUNR RDW · PL · BKSY. Candidates are not verified size matches or ranked by beta.",
+      "detail": {
+        "kind": "peers",
+        "peers": [
+          "ASTS · LUNR",
+          "RDW · PL · BKSY"
+        ],
+        "note": "Candidate comparables; size and upside sensitivity not verified. Two-month price series unavailable for all six tickers."
       }
     }
   ],
