@@ -7,7 +7,7 @@
       "title": "CrowdStrike (CRWD)",
       "question": "Can AI-agent security become a major recurring revenue stream?",
       "selfCheck": "• Known for: Falcon endpoint, cloud and identity security subscriptions.\n• What's new: Q3 revenue +28%; $419M net new ARR; proposed $43.9B Zscaler deal.\n• Readthrough: OpenAI and Anthropic integrations expand distribution; paid adoption is not guaranteed.\n• Management: 9/10 provisional. Nov 23: Kurtz cited record results; CFO raised FY27 outlook.\n• Expectations: Encryption-driven rally may outrun incremental paid demand.\n• Watch: Guardian ARR, organic growth and merger approvals.",
-      "prompt": "Analyze CRWD using Aug 5–Dec 5 2026 management statements, organic ARR, AI agent monetization, Zscaler deal risks, and current valuation. Sources: https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm and https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550 . Score is provisional, based mainly on Nov 23 evidence.",
+      "prompt": "Analyze CRWD using Aug 5–Dec 5 2026 management statements, organic ARR, AI agent monetization, Zscaler deal risks, and current valuation. Sources: https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm and https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550 . Score is provisional, based mainly on Nov 23 evidence. Sector heatmap: Daily ETF return minus SPY (percentage points); SPY row absolute return. Price proxy only, not fund flows. Sources: https://finance.yahoo.com/quote/CIBR/history/ https://finance.yahoo.com/quote/SOXX/history/ https://finance.yahoo.com/quote/DRIV/history/ https://finance.yahoo.com/quote/ARKX/history/ https://finance.yahoo.com/quote/SPY/history/",
       "dashboard": {
         "basics": "Endpoint · Cloud · Identity security",
         "catalyst": "AI-agent security could unlock new recurring revenue",
@@ -29,7 +29,8 @@
         "network": "OpenAI + Anthropic → potential broader AI security adoption",
         "quote": "Nov 23 · Record results; raised FY27 outlook",
         "scale": "Valuation risk if paid AI adoption lags",
-        "target": "Agent security ARR · Organic growth · Execution"
+        "target": "Agent security ARR · Organic growth · Execution",
+        "heatmapTicker": "CIBR"
       }
     },
     {
@@ -38,7 +39,7 @@
       "title": "Rocket Lab (RKLB)",
       "question": "Can satellite manufacturing and launch contracts turn backlog into profits?",
       "selfCheck": "• Known for: Electron launches, spacecraft and satellite components.\n• What's new: Q3 sales $268M (+73%); backlog $3.57B; Neutron debut now 2027 or later.\n• Readthrough: Globalstar constellation uses Rocket Lab spacecraft; further deployment could support orders (inference).\n• Management: 8/10 provisional. Nov 9: Beck highlighted record backlog and broad business growth.\n• Expectations: Neutron upside must offset delays, losses and dilution risk.\n• Watch: Q4 sales $270–290M, launch milestones and backlog conversion.",
-      "prompt": "Analyze RKLB using Aug 5–Dec 5 2026 management statements, Globalstar deployment, Neutron execution, backlog quality, cash burn, dilution and valuation. Source: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm . Score is provisional, based mainly on Nov 9 evidence.",
+      "prompt": "Analyze RKLB using Aug 5–Dec 5 2026 management statements, Globalstar deployment, Neutron execution, backlog quality, cash burn, dilution and valuation. Source: https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm . Score is provisional, based mainly on Nov 9 evidence. Sector heatmap: Daily ETF return minus SPY (percentage points); SPY row absolute return. Price proxy only, not fund flows. Sources: https://finance.yahoo.com/quote/CIBR/history/ https://finance.yahoo.com/quote/SOXX/history/ https://finance.yahoo.com/quote/DRIV/history/ https://finance.yahoo.com/quote/ARKX/history/ https://finance.yahoo.com/quote/SPY/history/",
       "dashboard": {
         "basics": "Electron launches · Spacecraft · Satellite components",
         "catalyst": "Satellite manufacturing could become a second growth engine",
@@ -60,8 +61,113 @@
         "network": "Globalstar constellation → potential additional spacecraft orders",
         "quote": "Nov 9 · Record backlog; broad business growth",
         "scale": "Neutron delays · Losses · Dilution risk",
-        "target": "Q4 revenue $270–290M · Backlog conversion · Neutron milestones"
+        "target": "Q4 revenue $270–290M · Backlog conversion · Neutron milestones",
+        "heatmapTicker": "ARKX"
       }
     }
-  ]
+  ],
+  "heatmap": {
+    "dates": [
+      "11/20",
+      "11/23",
+      "11/24",
+      "11/25",
+      "11/27",
+      "11/30",
+      "12/1",
+      "12/2",
+      "12/3",
+      "12/4"
+    ],
+    "method": "Daily ETF return minus SPY (percentage points); SPY row absolute return. Price proxy only, not fund flows.",
+    "rows": [
+      {
+        "name": "Cybersecurity",
+        "ticker": "CIBR",
+        "values": [
+          -1.48,
+          -0.94,
+          -0.06,
+          0.79,
+          1.39,
+          2.96,
+          -0.73,
+          0.92,
+          8.29,
+          2.16
+        ]
+      },
+      {
+        "name": "Semiconductors",
+        "ticker": "SOXX",
+        "values": [
+          -6.91,
+          8.92,
+          -7.79,
+          -0.21,
+          3.14,
+          2.23,
+          4.2,
+          -2.53,
+          4.31,
+          -5.08
+        ]
+      },
+      {
+        "name": "EV / Autonomy",
+        "ticker": "DRIV",
+        "values": [
+          -2.72,
+          2.2,
+          -1.04,
+          0.29,
+          2.13,
+          0.93,
+          1.14,
+          -1.45,
+          1.45,
+          -1.59
+        ]
+      },
+      {
+        "name": "Space / Defense",
+        "ticker": "ARKX",
+        "values": [
+          -2.86,
+          1.97,
+          -2.27,
+          0.99,
+          2.34,
+          1.63,
+          1.44,
+          0.06,
+          1.2,
+          -1.5
+        ]
+      },
+      {
+        "name": "Broad market",
+        "ticker": "SPY",
+        "values": [
+          -3.64,
+          4.71,
+          -0.49,
+          -0.29,
+          1.62,
+          0.63,
+          0.84,
+          -0.03,
+          0.04,
+          -1.5
+        ]
+      }
+    ],
+    "sources": [
+      "https://finance.yahoo.com/quote/CIBR/history/",
+      "https://finance.yahoo.com/quote/SOXX/history/",
+      "https://finance.yahoo.com/quote/DRIV/history/",
+      "https://finance.yahoo.com/quote/ARKX/history/",
+      "https://finance.yahoo.com/quote/SPY/history/"
+    ]
+  }
 }
