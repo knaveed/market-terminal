@@ -1,53 +1,53 @@
 {
-  "date": "Dec 4, 2026",
+  "date": "Dec 5, 2026",
   "cards": [
     {
       "category": "DISCOVERY",
-      "topic": "Hidden shift · power protection",
-      "title": "DC needs a faster fuse",
-      "question": "Why does 800V DC change fault protection?",
-      "selfCheck": "DC lacks natural current zero crossings; test qualified solid-state breakers and loss budgets.",
-      "prompt": "Revisit Nov 22 power thesis. Sep 9 SolarEdge collaboration targets solid-state circuit breakers; Oct 21 NVIDIA GaN converter collaboration and Nov 19 Megmeet SiC shelf broaden the architecture. No new breaker shipment proof this week. https://www.infineon.com/press-release/2026/infpr202609-138 https://www.infineon.com/technology-news/2026/inftn202611-034"
+      "topic": "Hidden shift · packaging",
+      "title": "Packaging pulls in test",
+      "question": "Why bundle testing with advanced packaging?",
+      "selfCheck": "Regional turnkey production can add test steps; check Korea tool installation and paid utilization.",
+      "prompt": "Extend Nov 24 testing and Nov 30 bonding theses. Dec 1 AMKR CEO described Korean turnkey test opportunities; not new shipment proof. https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Beneficiary · IFX / IFNNY",
-      "title": "Sell the protection layer",
-      "question": "Can Infineon earn more per powered megawatt?",
-      "selfCheck": "SiC and GaN address conversion and protection; test net chip content after stages disappear.",
-      "prompt": "Candidate beneficiary, not proven undervalued. Nov 19 Megmeet identifies specific SiC devices for a power shelf. Test production volumes, pricing and displaced silicon content. https://www.infineon.com/technology-news/2026/inftn202611-034"
+      "topic": "Beneficiary · AMKR",
+      "title": "Amkor adds the test layer",
+      "question": "Can AMKR capture more dollars per package?",
+      "selfCheck": "Integrated test may add content; verify test revenue, utilization and incremental margins.",
+      "prompt": "Candidate beneficiary, not proven overlooked. Oct 21 NVIDIA targets >300% interposer capacity expansion by end-2028; Nov 17 reiterated commitments. https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Supply-Chain-Partners-Expand-Capacity-to-Accelerate-AI-Infrastructure-Buildout/ https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
     },
     {
       "category": "DISCOVERY",
-      "topic": "Sleeper · capacity contracts",
-      "title": "Reserved capacity is not sales",
-      "question": "How much of €10B is actually committed?",
-      "selfCheck": "FY26 annual report: signed plus negotiating agreements exceed €10B; seek binding volumes and dates.",
-      "prompt": "Aug 5 disclosure was high-single-digit billions including negotiations; annual report reiterates >€10B combined. Recent report is documentary confirmation, not new signed orders. Seek signed share, take-or-pay terms and delivery schedule within 2–6 months. https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2026/2026-annual-report-v01-00-en.pdf"
+      "topic": "Sleeper · customer funding",
+      "title": "A prepaid factory",
+      "question": "What does NVIDIA's advance actually buy?",
+      "selfCheck": "Dec 1 CFO: $1.5B Arizona advance due in 2027, credited against future services; test receipt and buildout.",
+      "prompt": "Original July 23 agreement; Oct 21 Korea $1.3B expansion; Dec 1 clarification is not a new order. Arizona ramp later than six months. https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Expectation gap · IFX",
-      "title": "Power growth is in the guide",
-      "question": "What if data-center sales miss the plan?",
-      "selfCheck": "FY27 guide ~€20B includes ~€4B data-center power; a 25% miss cuts group sales ~5%, all else equal.",
-      "prompt": "Nov 10 management guidance, not analyst consensus. FY26 AI power €1.7B plus traditional data-center power ~€0.5B. Illustrative downside €1B; do not add 800V sales to guide without checking overlap. Current consensus, revisions and valuation unverified. https://www.infineon.com/press-release/2026/infpr202611-025 https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2026/2026-annual-report-v01-00-en.pdf"
+      "topic": "Expectation gap · AMKR",
+      "title": "Growth can consume cash",
+      "question": "What if packaging growth requires more capital?",
+      "selfCheck": "Oct 26 Q4 EPS guide $0.65–0.75; 2027 capex rises from ~$2.5B in 2026. Test cash after capex.",
+      "prompt": "Management baseline, not verified consensus. Annualizing midpoint $0.70 gives $2.80 illustrative EPS, not forecast. Compare price/2.80 and stressed price/2.10; current price and revisions unverified. https://ir.amkor.com/static-files/70fef79b-6e7c-4f65-91d1-2ee19e575e3c#page=5"
     },
     {
       "category": "INVESTMENT",
-      "topic": "Setup · IFX",
-      "title": "WATCH cash, not reservations",
-      "question": "What would validate the capacity ramp?",
-      "selfCheck": "Next Q1 report: test €4.6B sales, ~23% segment margin and cash conversion; reject repeated delays.",
-      "prompt": "Educational WATCH. FY27 FCF guide €1.8B, investments €3–3.5B. Compare market cap to stressed FCF of €1.35B versus guide; require adequate yield versus peers before upgrading. Invalidate on repeated capacity deferrals or deteriorating cash conversion despite growth. No live multiple verified. https://www.infineon.com/press-release/2026/infpr202611-025"
+      "topic": "Setup · AMKR",
+      "title": "WAIT for funded returns",
+      "question": "What would upgrade the packaging thesis?",
+      "selfCheck": "February Q4 call: seek 2027 capex, advance receipts and test utilization; reject delays or poor returns.",
+      "prompt": "Educational WAIT. Compare normalized cash flow excluding customer advances with market cap and peers; require return on incremental capital above cost of capital. Next 2–6 months verify funding and Korean equipment readiness, not Arizona production. https://ir.amkor.com/static-files/70fef79b-6e7c-4f65-91d1-2ee19e575e3c#page=5 https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
     },
     {
       "category": "EDUCATIONAL",
-      "topic": "Investor edge · contracts",
-      "title": "Read the commitment ladder",
-      "question": "How do you rank customer demand evidence?",
-      "selfCheck": "Inquiry < reservation < binding order < shipment < cash; check contract terms before counting revenue.",
-      "prompt": "Use Infineon's combined signed and negotiating agreements as example. Ask about cancellation rights, deposits, minimum volume, delivery dates and cash collection. A reservation may reduce risk but is not necessarily backlog. https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2026/2026-annual-report-v01-00-en.pdf"
+      "topic": "Investor edge · cash flow",
+      "title": "Cash now, service later",
+      "question": "Why can a prepayment flatter cash flow?",
+      "selfCheck": "Advances fund capex but future services consume credits; reconcile contract liabilities and cash collections.",
+      "prompt": "Track customer advances separately from recurring operating cash and avoid double-counting future receipts. Use AMKR Dec 1 CFO explanation. https://equibles.com/stocks/amkr/documents/8dff9143-4e3a-4c43-a836-91ebe67ad947"
     }
   ]
 }
