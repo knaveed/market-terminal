@@ -1,22 +1,22 @@
 {
-  "date": "Dec 5, 2026",
-  "selectionReason": "Dec 4 AI-led selloff amid reported AI profitability concerns: distinguish lower prices from value and examine adverse evidence without assuming a bear market. https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+  "date": "Dec 6, 2026",
+  "selectionReason": "Dec 4 AI profitability concerns and sector divergence: compare peers and test expectations. https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Market",
-      "title": "Bear markets create opportunities—and traps",
-      "question": "What distinguishes a discount from a value trap?",
-      "selfCheck": "Prioritize financially sound companies with durable products and credible technology roadmaps; lower price alone is not enough.",
-      "prompt": "Explain the investing lesson 'Bear markets create opportunities—and traps', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Compare a company with its competitors",
+      "question": "Why research peers instead of one ticker in isolation?",
+      "selfCheck": "A peer comparison reveals whether the change is company-specific, sector-wide, or a market effect. Choose peers with genuinely similar economics.",
+      "prompt": "Explain the investing lesson 'Compare a company with its competitors', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Use both good and bad evidence",
-      "question": "What would invalidate a bullish company story?",
-      "selfCheck": "Track earnings, dilution, execution, competitive threats and demand changes alongside positive news. A thesis needs an explicit failure condition.",
-      "prompt": "Explain the investing lesson 'Use both good and bad evidence', with a practical example, limits and what evidence would falsify it."
+      "topic": "Valuation",
+      "title": "Watch the gap between promise and profits",
+      "question": "What if a growth company does not deliver expected earnings?",
+      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
+      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
