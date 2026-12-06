@@ -1,45 +1,45 @@
 {
-  "date": "Dec 5, 2026 · Week 4 / Day 5 · Scaling engineering effectiveness",
+  "date": "Dec 6, 2026 · Week 4 / Day 6 · Sustaining process improvements",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 4 / Day 5 · Delegation boundaries",
-      "title": "Delegate the decision, not just the task",
-      "question": "Every PCIe margin review waits for your approval. What can another SI lead decide independently?",
-      "selfCheck": "Define approved margin criteria, evidence and escalation boundaries. Retain accountability for system risk, not every routine decision.",
-      "prompt": "Coach me to draft a PCIe decision-rights matrix with three escalation examples."
+      "topic": "Week 4 / Day 6 · Regression detection",
+      "title": "Catch the slide early",
+      "question": "PCIe review queues grow again after a successful pilot. What trigger tells you to intervene?",
+      "selfCheck": "Compare gate-blocking queue age and accepted throughput against the pilot baseline. Assign a process owner and investigate before adding capacity.",
+      "prompt": "Give me four weeks of PCIe queue data; help me define a regression trigger and corrective action."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 4 / Day 5 · Distributed ownership",
-      "title": "Give the handoff an owner",
-      "question": "PDN mitigation spans power, layout and validation. How do you avoid becoming the sole coordinator?",
-      "selfCheck": "Agree on one integration owner, named deliverable owners and a shared acceptance checkpoint. Ask each lead to confirm their commitment.",
-      "prompt": "Role-play three functional leads and challenge my proposed PDN ownership map."
+      "topic": "Week 4 / Day 6 · Resistance to change",
+      "title": "Fix the friction first",
+      "question": "Layout leads bypass the new crosstalk intake checklist because it duplicates their work. How do you win adoption?",
+      "selfCheck": "Ask which fields duplicate existing evidence and remove redundant entry. Co-design a minimum handoff that preserves acceptance criteria.",
+      "prompt": "Role-play a resistant layout lead; negotiate a simpler intake and a two-week adoption test."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 4 / Day 5 · Reusable judgment",
-      "title": "Turn repeat reviews into rules",
-      "question": "Routine crosstalk exceptions consume scarce expert time. Which decisions should become a reusable rubric?",
-      "selfCheck": "Codify approved evidence and limits for routine cases; route novel or marginal cases to experts. Audit decisions for escapes and rework.",
-      "prompt": "Help me draft a crosstalk review rubric with routine, escalate and hold outcomes."
+      "topic": "Week 4 / Day 6 · Sustainable controls",
+      "title": "Retire the redundant step",
+      "question": "A PDN screening pilot catches issues early, but the old duplicate review remains. What can you safely retire?",
+      "selfCheck": "Compare coverage and escape risk before removing redundant work. Keep independent checks required for signoff and define a rollback trigger.",
+      "prompt": "Help me build a keep, retire or revise decision matrix for PDN reviews."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 4 / Day 5 · Expert dependency",
-      "title": "Make the single point visible",
-      "question": "Only one engineer can reconcile EM/TDR results before freeze. Give a 20-second leadership update.",
-      "selfCheck": "Lead with gate exposure and current coverage; distinguish training progress from demonstrated competence. Ask for paired reviews and a backup owner.",
-      "prompt": "Act as my director and critique my risk-first request for cross-training capacity."
+      "topic": "Week 4 / Day 6 · Evidence of durability",
+      "title": "Report the relapse",
+      "question": "EM/TDR first-pass acceptance drops from 90% to 70% after a team rotation. Give a 20-second director update.",
+      "selfCheck": "Lead with gate exposure, sample size and observed decline; do not assume the rotation caused it. Request an owner and a dated recovery check.",
+      "prompt": "Act as my director; challenge my causal claims and critique my recovery update."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 4 / Day 5 · Weeks 1–4 spiral review",
-      "title": "Scale trust without lowering the bar",
-      "question": "A delegated SI/PI reviewer finds missing release evidence under schedule pressure. How should the team act without waiting for you?",
-      "selfCheck": "Use agreed hold and escalation rules, name the decision authority and communicate residual risk early. Preserve required signoff evidence and review the process afterward.",
-      "prompt": "Simulate a release gate with a junior reviewer and program lead; score my delegation, decision brief and signoff judgment."
+      "topic": "Week 4 / Day 6 · Weeks 1–4 spiral review",
+      "title": "Make improvement survive you",
+      "question": "You leave for two weeks before an SI/PI release gate. How will the team detect process regression and act without you?",
+      "selfCheck": "Name owners, risk triggers, decision rights and evidence requirements. Rehearse a missed PCIe margin check and preserve hold criteria.",
+      "prompt": "Simulate my absence during a release gate; score my operating plan on risk, influence, flow and signoff integrity."
     }
   ]
 }
