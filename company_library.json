@@ -67,6 +67,827 @@
           }
         }
       ]
+    },
+    {
+      "date": "Dec 6, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Macro · Dec 4 close",
+          "title": "AI spending meets a reality check",
+          "question": "What matters going into Monday?",
+          "selfCheck": "AI profitability: Reported OpenAI sales shortfall hit chip stocks; Nasdaq fell 2.4%. Customer spending plans and actual AI revenue.\nJobs weaken: November payrolls fell 6,000; weaker demand may hurt earnings. Next payroll revisions and consumer spending.\nRates still restrictive: A Fed hike is still expected despite weaker jobs. Dec 9 Fed decision and 2027 rate guidance.",
+          "prompt": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html https://www.schwab.com/learn/story/stock-market-update-open",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "AI profitability",
+                "why": "Reported OpenAI sales shortfall hit chip stocks; Nasdaq fell 2.4%.",
+                "watch": "Customer spending plans and actual AI revenue."
+              },
+              {
+                "title": "Jobs weaken",
+                "why": "November payrolls fell 6,000; weaker demand may hurt earnings.",
+                "watch": "Next payroll revisions and consumer spending."
+              },
+              {
+                "title": "Rates still restrictive",
+                "why": "A Fed hike is still expected despite weaker jobs.",
+                "watch": "Dec 9 Fed decision and 2027 rate guidance."
+              }
+            ],
+            "note": "Remember: cheaper borrowing cannot fix weak customer demand."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Where money is rotating",
+          "question": "Friday's moves are clues, not established trends.",
+          "selfCheck": "Healthcare · early signal: Defensive demand attracted interest during tech selling. Relative strength persists next week.\nConsumer staples · early signal: Essential purchases may hold up better if hiring slows. Sales volumes and margins.\nAI chips · pressure: Customer monetization concerns threaten spending expectations. Cloud capex cuts or order delays.",
+          "prompt": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html https://www.schwab.com/learn/story/stock-market-update-open",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Healthcare · early signal",
+                "direction": "up",
+                "why": "Defensive demand attracted interest during tech selling.",
+                "clue": "Dec 4: healthcare caught a bid as AI stocks fell; earlier seed unverified.",
+                "watch": "Relative strength persists next week.",
+                "tickers": "XLV"
+              },
+              {
+                "title": "Consumer staples · early signal",
+                "direction": "up",
+                "why": "Essential purchases may hold up better if hiring slows.",
+                "clue": "Dec 4: weak payrolls and defensive rotation.",
+                "watch": "Sales volumes and margins.",
+                "tickers": "XLP"
+              },
+              {
+                "title": "AI chips · pressure",
+                "direction": "down",
+                "why": "Customer monetization concerns threaten spending expectations.",
+                "clue": "Dec 4: reported OpenAI revenue miss; earlier seed unverified.",
+                "watch": "Cloud capex cuts or order delays.",
+                "tickers": "SOXX · NVDA · AMD"
+              }
+            ],
+            "note": "Do not mistake a one-day rotation for a lasting trend."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Semiconductors · Emerging opportunity",
+          "title": "Marvell (MRVL)",
+          "question": "Optical integration expands the AI content opportunity",
+          "selfCheck": "Custom silicon · Optical connectivity\nOptical integration expands the AI content opportunity\nLumentum deal could combine lasers and networking silicon\nDec 1 · Record revenue; Q4 outlook $3.9B\nAI spending risk · Deal execution · Valuation unverified\nQ4 delivery · Optical orders · Merger approvals",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133342/tm2630233d4_425.htm; management coverage incomplete; valuation unverified. Uber provisional score 8: specificity 2, outlook 1, demand 2, commitments 2, confidence change 1; not a comparable prior score.",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Custom silicon · Optical connectivity",
+            "catalyst": "Optical integration expands the AI content opportunity",
+            "metrics": [
+              {
+                "value": "+52%",
+                "label": "Revenue growth YoY",
+                "tone": "up"
+              },
+              {
+                "value": "$3.9B",
+                "label": "Q4 revenue guide"
+              },
+              {
+                "value": "N/A",
+                "label": "Management score · incomplete"
+              }
+            ],
+            "network": "Lumentum deal could combine lasers and networking silicon",
+            "quote": "Dec 1 · Record revenue; Q4 outlook $3.9B",
+            "scale": "AI spending risk · Deal execution · Valuation unverified",
+            "target": "Q4 delivery · Optical orders · Merger approvals",
+            "heatmapTicker": "SOXX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Marvell (MRVL)",
+          "question": "Four-month window · available evidence",
+          "selfCheck": "Dec 1 · Management: Q4 sales guide $3.9B · N/A · ↑ · ↑\nNov 1 · Management: agreed all-stock Lumentum acquisition · N/A · → · ↑",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133342/tm2630233d4_425.htm",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Dec 1",
+                "Management: Q4 sales guide $3.9B",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Nov 1",
+                "Management: agreed all-stock Lumentum acquisition",
+                "N/A",
+                "→",
+                "↑"
+              ]
+            ],
+            "note": "↑↑ strong potential · ↑ positive · → limited. Subjective impacts; full four-month review incomplete."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Marvell (MRVL)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "AVGO · AMD\nCRDO · ALAB · AAOI\nANET · COHR\nAll four declined\nDisruptors ahead of High risk by 38.2 pp\nMRVL -46.6% vs peers -22.9%",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133342/tm2630233d4_425.htm; Google Finance daily closes; candidate classifications need verification.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "AVGO · AMD",
+              "CRDO · ALAB · AAOI",
+              "ANET · COHR"
+            ],
+            "note": "Candidate proxies; size and upside sensitivity unverified. Google Finance daily price returns.",
+            "chart": {
+              "dates": [
+                "2026-10-07",
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04"
+              ],
+              "series": [
+                {
+                  "name": "MRVL",
+                  "values": [
+                    0,
+                    -3.52,
+                    -3.3,
+                    -6.61,
+                    -5.6,
+                    -13.84,
+                    -15.26,
+                    -19.97,
+                    -16.72,
+                    -15.55,
+                    -14.02,
+                    -21.5,
+                    -19.73,
+                    -17.88,
+                    -14.44,
+                    -11.6,
+                    -23.3,
+                    -31.01,
+                    -39.79,
+                    -39.59,
+                    -43.87,
+                    -53.09,
+                    -50.4,
+                    -45.69,
+                    -45.77,
+                    -40.71,
+                    -42.23,
+                    -44.93,
+                    -48.94,
+                    -47.75,
+                    -48.88,
+                    -51.36,
+                    -57.05,
+                    -49.16,
+                    -53.78,
+                    -54.01,
+                    -50.63,
+                    -49.09,
+                    -46.02,
+                    -45.93,
+                    -43.29,
+                    -46.64
+                  ]
+                },
+                {
+                  "name": "Competitors",
+                  "values": [
+                    0,
+                    -4.12,
+                    -4.91,
+                    -6.89,
+                    -5.67,
+                    -9.83,
+                    -10.75,
+                    -15.41,
+                    -13.91,
+                    -14.2,
+                    -12.35,
+                    -17.75,
+                    -17.27,
+                    -15.16,
+                    -11.17,
+                    -8.5,
+                    -10.33,
+                    -17.62,
+                    -21.07,
+                    -18.43,
+                    -18.94,
+                    -29.98,
+                    -26.24,
+                    -18.2,
+                    -16.03,
+                    -11.35,
+                    -6.3,
+                    -12.57,
+                    -16.69,
+                    -15.66,
+                    -11.94,
+                    -16.09,
+                    -26.72,
+                    -23.26,
+                    -28.02,
+                    -28.61,
+                    -25.58,
+                    -23.82,
+                    -18.7,
+                    -19.36,
+                    -16.34,
+                    -22.95
+                  ]
+                },
+                {
+                  "name": "High risk",
+                  "values": [
+                    0,
+                    -8.83,
+                    -7.52,
+                    -13.92,
+                    -14.98,
+                    -23.21,
+                    -23.85,
+                    -28.81,
+                    -27.56,
+                    -28.3,
+                    -26.06,
+                    -34.34,
+                    -36.9,
+                    -34.9,
+                    -28.7,
+                    -25.4,
+                    -28.09,
+                    -35.78,
+                    -41.76,
+                    -39.36,
+                    -43.73,
+                    -54.58,
+                    -51.47,
+                    -46.78,
+                    -48.34,
+                    -43.24,
+                    -44.58,
+                    -47.16,
+                    -51.78,
+                    -50.47,
+                    -51.38,
+                    -52.97,
+                    -60.19,
+                    -51.55,
+                    -56.74,
+                    -57.15,
+                    -53.34,
+                    -51.19,
+                    -50.62,
+                    -53.08,
+                    -51.93,
+                    -56.27
+                  ]
+                },
+                {
+                  "name": "Disruptors",
+                  "values": [
+                    0,
+                    -5.94,
+                    -3.07,
+                    -8.1,
+                    -9.28,
+                    -15.38,
+                    -19.56,
+                    -24.19,
+                    -22.94,
+                    -23.38,
+                    -21.8,
+                    -29.31,
+                    -28.79,
+                    -25.84,
+                    -21.44,
+                    -20.94,
+                    -21.87,
+                    -29.45,
+                    -32.09,
+                    -29.63,
+                    -29.5,
+                    -37.76,
+                    -31.62,
+                    -23.22,
+                    -25.06,
+                    -19.39,
+                    -17.45,
+                    -21.69,
+                    -26.27,
+                    -25.3,
+                    -23.26,
+                    -23.96,
+                    -33.19,
+                    -26.44,
+                    -31.62,
+                    -32.69,
+                    -26.08,
+                    -21.54,
+                    -14.93,
+                    -14.97,
+                    -13.04,
+                    -18.07
+                  ]
+                }
+              ]
+            },
+            "insights": [
+              "All four declined",
+              "Disruptors ahead of High risk by 38.2 pp",
+              "MRVL -46.6% vs peers -22.9%"
+            ]
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Autonomy · Expand coverage",
+          "title": "Uber (UBER)",
+          "question": "Driverless rides move from pilots toward commercial scale",
+          "selfCheck": "Ride-hailing · Delivery · Autonomous platform\nDriverless rides move from pilots toward commercial scale\nAutonomous fleet partners could expand ride supply\nNov 4 · CEO targets ~700 driverless vehicles by year-end\nFleet economics · Platform bypass · Valuation unverified\nPaid driverless rides · Cost per trip · Fleet target",
+          "prompt": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/; management coverage incomplete; valuation unverified. Uber provisional score 8: specificity 2, outlook 1, demand 2, commitments 2, confidence change 1; not a comparable prior score.",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Ride-hailing · Delivery · Autonomous platform",
+            "catalyst": "Driverless rides move from pilots toward commercial scale",
+            "metrics": [
+              {
+                "value": "+20%",
+                "label": "Bookings growth · constant FX",
+                "tone": "up"
+              },
+              {
+                "value": "2,000+",
+                "label": "2027 driverless vehicle target"
+              },
+              {
+                "value": "8/10",
+                "label": "Management · provisional · trend N/A"
+              }
+            ],
+            "network": "Autonomous fleet partners could expand ride supply",
+            "quote": "Nov 4 · CEO targets ~700 driverless vehicles by year-end",
+            "scale": "Fleet economics · Platform bypass · Valuation unverified",
+            "target": "Paid driverless rides · Cost per trip · Fleet target",
+            "heatmapTicker": "DRIV"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Uber (UBER)",
+          "question": "Four-month window · available evidence",
+          "selfCheck": "Nov 4 · CEO: fifth straight quarter of 20%+ bookings growth · 8 · ↑ · ↑\nNov 4 · CEO: ~700 driverless vehicles in 2026; >2,000 in 2027 · 8 · → · ↑↑\nNov 4 · CFO: adjusted operating margin reached 3.9% of bookings · 8 · ↑ · ↑",
+          "prompt": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 4",
+                "CEO: fifth straight quarter of 20%+ bookings growth",
+                8,
+                "↑",
+                "↑"
+              ],
+              [
+                "Nov 4",
+                "CEO: ~700 driverless vehicles in 2026; >2,000 in 2027",
+                8,
+                "→",
+                "↑↑"
+              ],
+              [
+                "Nov 4",
+                "CFO: adjusted operating margin reached 3.9% of bookings",
+                8,
+                "↑",
+                "↑"
+              ]
+            ],
+            "note": "↑↑ strong potential · ↑ positive · → limited. Subjective impacts; full four-month review incomplete."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Uber (UBER)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "LYFT · DASH\nGRAB · AUR · JOBY\nTSLA · MBLY\nAll four declined\nCompetitors ahead of High risk by 23.6 pp\nUBER -5.7% vs peers -1.3%",
+          "prompt": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/; Google Finance daily closes; candidate classifications need verification.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "LYFT · DASH",
+              "GRAB · AUR · JOBY",
+              "TSLA · MBLY"
+            ],
+            "note": "Candidate proxies; size and upside sensitivity unverified. No close public size match; broad mobility exposure. Google Finance daily price returns.",
+            "chart": {
+              "dates": [
+                "2026-10-07",
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04"
+              ],
+              "series": [
+                {
+                  "name": "UBER",
+                  "values": [
+                    0,
+                    2.62,
+                    4.47,
+                    4.46,
+                    4.19,
+                    1.23,
+                    4.12,
+                    2.78,
+                    2.21,
+                    0.72,
+                    -1.21,
+                    0.91,
+                    -2.56,
+                    -3.39,
+                    -3.9,
+                    -4.65,
+                    -3.96,
+                    -4.67,
+                    -2.54,
+                    -2.7,
+                    2.07,
+                    0.48,
+                    0.2,
+                    3.97,
+                    2.34,
+                    3.26,
+                    0.98,
+                    1.81,
+                    2.25,
+                    0.53,
+                    0.45,
+                    -4.16,
+                    -7.28,
+                    -6.4,
+                    -5.48,
+                    -3.07,
+                    -2.66,
+                    -3.81,
+                    -3.64,
+                    -3.39,
+                    -4.54,
+                    -5.68
+                  ]
+                },
+                {
+                  "name": "Competitors",
+                  "values": [
+                    0,
+                    1.82,
+                    3.36,
+                    2.42,
+                    2.98,
+                    0.93,
+                    5.47,
+                    3.36,
+                    5.05,
+                    5.4,
+                    2.04,
+                    4.48,
+                    1.19,
+                    -1.28,
+                    -1.59,
+                    -3.31,
+                    -0.6,
+                    -1.41,
+                    2.96,
+                    1.36,
+                    11.99,
+                    4.22,
+                    1.75,
+                    1.03,
+                    1.16,
+                    2.02,
+                    -1.64,
+                    -0.74,
+                    -1.64,
+                    -3.33,
+                    0.02,
+                    -4.72,
+                    -7.28,
+                    -5.83,
+                    -6.4,
+                    -2.1,
+                    1.08,
+                    -0.21,
+                    -0.2,
+                    1.77,
+                    0.18,
+                    -1.25
+                  ]
+                },
+                {
+                  "name": "High risk",
+                  "values": [
+                    0,
+                    0.38,
+                    0.03,
+                    -3.13,
+                    -7.93,
+                    -12.35,
+                    -8.18,
+                    -12.85,
+                    -13.6,
+                    -12.57,
+                    -13.39,
+                    -13.59,
+                    -14.18,
+                    -15.1,
+                    -11.68,
+                    -11.13,
+                    -14.98,
+                    -16.86,
+                    -16.51,
+                    -13.23,
+                    -10.58,
+                    -8.13,
+                    -3.02,
+                    0.15,
+                    -2.91,
+                    -3.07,
+                    -8.63,
+                    -10.95,
+                    -14.06,
+                    -16.94,
+                    -19,
+                    -23.13,
+                    -28.91,
+                    -25.3,
+                    -27.88,
+                    -24.86,
+                    -22.03,
+                    -21.5,
+                    -21.09,
+                    -23.07,
+                    -23.34,
+                    -24.81
+                  ]
+                },
+                {
+                  "name": "Disruptors",
+                  "values": [
+                    0,
+                    -1,
+                    0.3,
+                    -2.14,
+                    -1.25,
+                    -1.41,
+                    -0.08,
+                    -2.57,
+                    -1.01,
+                    0.51,
+                    0.24,
+                    -1.83,
+                    -5.01,
+                    -1.6,
+                    1.97,
+                    2.87,
+                    -1.8,
+                    -5.41,
+                    -7.05,
+                    -8.17,
+                    -11.68,
+                    -18.64,
+                    -12.52,
+                    -8.99,
+                    -10.37,
+                    -7.86,
+                    -7.96,
+                    -9.48,
+                    -12.96,
+                    -13.4,
+                    -12.78,
+                    -14.86,
+                    -22.28,
+                    -15.35,
+                    -16.29,
+                    -18.29,
+                    -15.61,
+                    -13.29,
+                    -9.7,
+                    -9.89,
+                    -8.54,
+                    -13.63
+                  ]
+                }
+              ]
+            },
+            "insights": [
+              "All four declined",
+              "Competitors ahead of High risk by 23.6 pp",
+              "UBER -5.7% vs peers -1.3%"
+            ]
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/20",
+          "11/23",
+          "11/24",
+          "11/25",
+          "11/27",
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04"
+        ],
+        "method": "Daily ETF return minus SPY (pp); SPY absolute. Price proxy only.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              -1.48,
+              -0.94,
+              -0.06,
+              0.79,
+              1.29,
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              -6.91,
+              8.92,
+              -7.79,
+              -0.21,
+              3.44,
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              -2.72,
+              2.2,
+              -1.04,
+              0.29,
+              1.8,
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              -2.5,
+              -0.27,
+              -3.76,
+              -2.75,
+              6.52,
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              -3.64,
+              4.71,
+              -0.49,
+              -0.29,
+              1.67,
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
