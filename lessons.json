@@ -1,22 +1,22 @@
 {
-  "date": "Dec 6, 2026",
-  "selectionReason": "Dec 4 AI profitability concerns and sector divergence: compare peers and test expectations. https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+  "date": "Dec 7, 2026",
+  "selectionReason": "AI demand and regulatory uncertainty: test catalysts and distinguish news from noise.",
   "cards": [
     {
       "category": "LESSON",
       "topic": "Research",
-      "title": "Compare a company with its competitors",
-      "question": "Why research peers instead of one ticker in isolation?",
-      "selfCheck": "A peer comparison reveals whether the change is company-specific, sector-wide, or a market effect. Choose peers with genuinely similar economics.",
-      "prompt": "Explain the investing lesson 'Compare a company with its competitors', with a practical example, limits and what evidence would falsify it."
+      "title": "Annotate price and volume with the news",
+      "question": "How do you separate a catalyst from noise?",
+      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
+      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Valuation",
-      "title": "Watch the gap between promise and profits",
-      "question": "What if a growth company does not deliver expected earnings?",
-      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
-      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Look for the next technology inflection",
+      "question": "What can make a company relevant before consensus notices?",
+      "selfCheck": "Track emerging products, industry transitions and adoption milestones. Ask which companies can capture real revenue from the shift.",
+      "prompt": "Explain the investing lesson 'Look for the next technology inflection', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
