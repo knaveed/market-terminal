@@ -888,6 +888,816 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 7, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Macro · Monday morning",
+          "title": "AI spending under scrutiny",
+          "question": "Three things that could change the market this week",
+          "selfCheck": "AI customer economics: Chip stocks under pressure as reports question AI revenue targets. Broadcom Dec 9 outlook; customer order commitments.\nAccounting and export risk: Nvidia delayed its filing amid control weaknesses; new export restrictions add uncertainty. Delayed filing and confirmed regulatory developments.\nBorrowing costs: Fed decision Wednesday; Reuters reports hike expectations, but reports conflict. Dec 9 decision and 2027 projections.",
+          "prompt": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/ https://orderflowfutures.com/en/sessions/es/2026-12-07",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "AI customer economics",
+                "why": "Chip stocks under pressure as reports question AI revenue targets.",
+                "watch": "Broadcom Dec 9 outlook; customer order commitments."
+              },
+              {
+                "title": "Accounting and export risk",
+                "why": "Nvidia delayed its filing amid control weaknesses; new export restrictions add uncertainty.",
+                "watch": "Delayed filing and confirmed regulatory developments."
+              },
+              {
+                "title": "Borrowing costs",
+                "why": "Fed decision Wednesday; Reuters reports hike expectations, but reports conflict.",
+                "watch": "Dec 9 decision and 2027 projections."
+              }
+            ],
+            "note": "Separate customer demand from supplier accounting risk."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Follow the actual demand",
+          "question": "Early signals, not confirmed durable rotation",
+          "selfCheck": "Satellite intelligence · demand signal: Government purchases can diversify demand away from AI infrastructure. Dec 10 Planet results: backlog conversion.\nConsumer staples · defensive candidate: Essential purchases may be more resilient to slowing hiring. Costco Dec 10 earnings; sales and margins.\nAI chips · headwind: Customer revenue concerns and export restrictions threaten spending expectations. Broadcom guidance and Nvidia filing.",
+          "prompt": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/ https://orderflowfutures.com/en/sessions/es/2026-12-07 https://investors.planet.com/news/",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Satellite intelligence · demand signal",
+                "direction": "up",
+                "why": "Government purchases can diversify demand away from AI infrastructure.",
+                "clue": "Oct 13: Planet selected for Slovenia space resilience node; Nov 24 defense contract expansion.",
+                "watch": "Dec 10 Planet results: backlog conversion.",
+                "tickers": "PL · BKSY (research candidates)"
+              },
+              {
+                "title": "Consumer staples · defensive candidate",
+                "direction": "up",
+                "why": "Essential purchases may be more resilient to slowing hiring.",
+                "clue": "Dec 4 payroll weakness; earlier seed unverified.",
+                "watch": "Costco Dec 10 earnings; sales and margins.",
+                "tickers": "XLP · COST"
+              },
+              {
+                "title": "AI chips · headwind",
+                "direction": "down",
+                "why": "Customer revenue concerns and export restrictions threaten spending expectations.",
+                "clue": "Nov 8 Nvidia board investigation reported; Dec 4 customer revenue concerns.",
+                "watch": "Broadcom guidance and Nvidia filing.",
+                "tickers": "SOXX · NVDA"
+              }
+            ],
+            "note": "Demand signals are not proof of sector-wide price strength."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "AI connectivity · Emerging opportunity",
+          "title": "Credo (CRDO)",
+          "question": "More efficient connections can lower AI operating costs",
+          "selfCheck": "Copper and optical links · AI clusters\nMore efficient connections can lower AI operating costs\nBroadcom Dec 9 guidance could test AI network demand (inference)\nDec 1 · CEO highlights expansion across connectivity markets\nGross margin guide lower · Customer spending risk\n$645–655M next-quarter revenue · Margins",
+          "prompt": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx; valuation and four-month management coverage incomplete. Credo provisional score: specificity 2, outlook 2, demand 2, commitments 1, confidence change 1; no prior comparable score.",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Copper and optical links · AI clusters",
+            "catalyst": "More efficient connections can lower AI operating costs",
+            "metrics": [
+              {
+                "value": "+101.5%",
+                "label": "Revenue growth YoY",
+                "tone": "up"
+              },
+              {
+                "value": "$650M",
+                "label": "Next-quarter revenue guide midpoint"
+              },
+              {
+                "value": "8/10",
+                "label": "Management · provisional · trend N/A"
+              }
+            ],
+            "network": "Broadcom Dec 9 guidance could test AI network demand (inference)",
+            "quote": "Dec 1 · CEO highlights expansion across connectivity markets",
+            "scale": "Gross margin guide lower · Customer spending risk",
+            "target": "$645–655M next-quarter revenue · Margins",
+            "heatmapTicker": "SOXX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Credo (CRDO)",
+          "question": "Available evidence · four-month review incomplete",
+          "selfCheck": "Dec 1 · CEO: record sales and expanding connectivity markets · 8 · ↑ · ↑\nDec 1 · CEO: copper and optical links improve AI efficiency · 7 · → · ↑\nDec 1 · Management: $645–655M next-quarter sales outlook · 8 · ↑↑ · ↑",
+          "prompt": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Dec 1",
+                "CEO: record sales and expanding connectivity markets",
+                8,
+                "↑",
+                "↑"
+              ],
+              [
+                "Dec 1",
+                "CEO: copper and optical links improve AI efficiency",
+                7,
+                "→",
+                "↑"
+              ],
+              [
+                "Dec 1",
+                "Management: $645–655M next-quarter sales outlook",
+                8,
+                "↑↑",
+                "↑"
+              ]
+            ],
+            "note": "↑↑ strong potential · ↑ positive · → limited. Subjective impact; Planet announcements not CEO quotes."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Credo (CRDO)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "ALAB · MRVL\nAAOI · POET · LITE\nCOHR · ANET\nAll four declined\nDisruptors ahead of CRDO by 38.6 pp\nCRDO -51.7% vs peers -43.3%",
+          "prompt": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx; Google Finance closes.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "ALAB · MRVL",
+              "AAOI · POET · LITE",
+              "COHR · ANET"
+            ],
+            "note": "Broad exposure proxies; size, direct displacement and upside sensitivity unverified. Google Finance daily price returns.",
+            "chart": {
+              "dates": [
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04"
+              ],
+              "series": [
+                {
+                  "name": "CRDO",
+                  "values": [
+                    0,
+                    2.21,
+                    -5.2,
+                    -6.4,
+                    -15.4,
+                    -15.75,
+                    -19.9,
+                    -18.43,
+                    -19.05,
+                    -13.96,
+                    -23.17,
+                    -30.48,
+                    -28.66,
+                    -20.97,
+                    -18.02,
+                    -21.98,
+                    -28.73,
+                    -33.91,
+                    -28.77,
+                    -35.57,
+                    -46.98,
+                    -43.12,
+                    -37.27,
+                    -38.73,
+                    -33.25,
+                    -34.01,
+                    -37.93,
+                    -43.02,
+                    -41.49,
+                    -41.97,
+                    -44.42,
+                    -52.87,
+                    -42.2,
+                    -49.75,
+                    -49.59,
+                    -45.45,
+                    -43.16,
+                    -44.77,
+                    -46.65,
+                    -46.4,
+                    -51.74
+                  ]
+                },
+                {
+                  "name": "Competitors",
+                  "values": [
+                    0,
+                    -0.58,
+                    -4.91,
+                    -4.2,
+                    -12.09,
+                    -12.58,
+                    -17.35,
+                    -15.55,
+                    -15.2,
+                    -13.65,
+                    -22.17,
+                    -21.35,
+                    -20.05,
+                    -14.36,
+                    -11.37,
+                    -18.41,
+                    -26.98,
+                    -35.71,
+                    -35.04,
+                    -38.74,
+                    -49.83,
+                    -46.82,
+                    -40.61,
+                    -40.75,
+                    -36,
+                    -37.24,
+                    -39.5,
+                    -44.39,
+                    -42.44,
+                    -42.28,
+                    -44.31,
+                    -51.76,
+                    -41.65,
+                    -48.49,
+                    -48.74,
+                    -44.61,
+                    -42.03,
+                    -39.42,
+                    -42.08,
+                    -39.27,
+                    -43.33
+                  ]
+                },
+                {
+                  "name": "High risk",
+                  "values": [
+                    0,
+                    2.59,
+                    -6.32,
+                    -7.89,
+                    -16.72,
+                    -17.55,
+                    -24.31,
+                    -22.72,
+                    -23.37,
+                    -21.77,
+                    -29.42,
+                    -28.86,
+                    -25.92,
+                    -21.3,
+                    -17.42,
+                    -19.04,
+                    -26.92,
+                    -35.84,
+                    -34.14,
+                    -38.31,
+                    -48.87,
+                    -43.09,
+                    -39.74,
+                    -42.17,
+                    -35.35,
+                    -38.84,
+                    -41.04,
+                    -46.36,
+                    -47.13,
+                    -49.52,
+                    -51.3,
+                    -58.8,
+                    -51.86,
+                    -55.48,
+                    -56.25,
+                    -52.38,
+                    -50.12,
+                    -46.32,
+                    -45.68,
+                    -44.27,
+                    -48.92
+                  ]
+                },
+                {
+                  "name": "Disruptors",
+                  "values": [
+                    0,
+                    3.07,
+                    -2.39,
+                    -3.57,
+                    -10.14,
+                    -14.58,
+                    -19.54,
+                    -18.27,
+                    -18.72,
+                    -17.03,
+                    -25.09,
+                    -24.54,
+                    -21.36,
+                    -16.69,
+                    -16.13,
+                    -17.11,
+                    -25.2,
+                    -28.03,
+                    -25.42,
+                    -25.44,
+                    -34.21,
+                    -27.64,
+                    -18.64,
+                    -20.65,
+                    -14.61,
+                    -12.65,
+                    -17.17,
+                    -22.03,
+                    -20.95,
+                    -18.84,
+                    -19.52,
+                    -29.31,
+                    -22.05,
+                    -27.6,
+                    -28.69,
+                    -21.58,
+                    -16.71,
+                    -9.65,
+                    -9.76,
+                    -7.67,
+                    -13.14
+                  ]
+                }
+              ]
+            },
+            "insights": [
+              "All four declined",
+              "Disruptors ahead of CRDO by 38.6 pp",
+              "CRDO -51.7% vs peers -43.3%"
+            ]
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Space intelligence · Expand coverage",
+          "title": "Planet Labs (PL)",
+          "question": "Defense contract expansion tests recurring satellite demand",
+          "selfCheck": "Earth observation · Satellite data subscriptions\nDefense contract expansion tests recurring satellite demand\nExolaunch Dec 2 agreement supports future deployment\nCEO statements not independently retrieved\nContract size · Cash burn · Valuation unverified\nDec 10 revenue · Backlog · Cash flow",
+          "prompt": "https://investors.planet.com/news/; valuation and four-month management coverage incomplete. Credo provisional score: specificity 2, outlook 2, demand 2, commitments 1, confidence change 1; no prior comparable score.",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Earth observation · Satellite data subscriptions",
+            "catalyst": "Defense contract expansion tests recurring satellite demand",
+            "metrics": [
+              {
+                "value": "Nov 24",
+                "label": "Defense contract expansion"
+              },
+              {
+                "value": "Dec 10",
+                "label": "Next earnings report"
+              },
+              {
+                "value": "N/A",
+                "label": "Management score · incomplete"
+              }
+            ],
+            "network": "Exolaunch Dec 2 agreement supports future deployment",
+            "quote": "CEO statements not independently retrieved",
+            "scale": "Contract size · Cash burn · Valuation unverified",
+            "target": "Dec 10 revenue · Backlog · Cash flow",
+            "heatmapTicker": "ARKX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Planet Labs (PL)",
+          "question": "Available evidence · four-month review incomplete",
+          "selfCheck": "Nov 24 · Company: European defense customer contract expansion · N/A · ↑ · ↑\nDec 2 · Company: Exolaunch multi-launch agreement · N/A · → · ↑",
+          "prompt": "https://investors.planet.com/news/",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 24",
+                "Company: European defense customer contract expansion",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Dec 2",
+                "Company: Exolaunch multi-launch agreement",
+                "N/A",
+                "→",
+                "↑"
+              ]
+            ],
+            "note": "↑↑ strong potential · ↑ positive · → limited. Subjective impact; Planet announcements not CEO quotes."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Planet Labs (PL)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "BKSY · SPIR\nSATL · RDW · LUNR\nIRDM · ASTS\nAll four declined\nCompetitors ahead of High risk by 11.7 pp\nPL -34.2% vs peers -23.6%",
+          "prompt": "https://investors.planet.com/news/; Google Finance closes.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "BKSY · SPIR",
+              "SATL · RDW · LUNR",
+              "IRDM · ASTS"
+            ],
+            "note": "Broad exposure proxies; size, direct displacement and upside sensitivity unverified. Google Finance daily price returns.",
+            "chart": {
+              "dates": [
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04"
+              ],
+              "series": [
+                {
+                  "name": "PL",
+                  "values": [
+                    0,
+                    -0.06,
+                    -7.16,
+                    -11.81,
+                    -17.8,
+                    -15.42,
+                    -21.12,
+                    -20.94,
+                    -22.05,
+                    -20.24,
+                    -23.91,
+                    -21.99,
+                    -19.95,
+                    -15.71,
+                    -16.64,
+                    -16.75,
+                    -21.64,
+                    -24.61,
+                    -21.41,
+                    -26.41,
+                    -33.86,
+                    -26.99,
+                    -16.4,
+                    -16.99,
+                    -16.58,
+                    -19.14,
+                    -19.66,
+                    -26,
+                    -27.34,
+                    -29.9,
+                    -32.34,
+                    -38.74,
+                    -34.79,
+                    -38.1,
+                    -38.28,
+                    -34.73,
+                    -31.65,
+                    -29.84,
+                    -29.96,
+                    -29.09,
+                    -34.21
+                  ]
+                },
+                {
+                  "name": "Competitors",
+                  "values": [
+                    0,
+                    -1.1,
+                    -6.54,
+                    -7.45,
+                    -13.74,
+                    -11.61,
+                    -15.96,
+                    -17.47,
+                    -17.89,
+                    -15.6,
+                    -18.37,
+                    -14.82,
+                    -13.82,
+                    -8.7,
+                    -8.36,
+                    -8,
+                    -15.05,
+                    -19.54,
+                    -16.88,
+                    -20.01,
+                    -17.68,
+                    -7.93,
+                    2.04,
+                    1.37,
+                    4.97,
+                    -0.38,
+                    0.6,
+                    -3.63,
+                    -8.85,
+                    -12,
+                    -17.35,
+                    -25.87,
+                    -22.57,
+                    -27.17,
+                    -27.24,
+                    -21.46,
+                    -15.64,
+                    -13.81,
+                    -15.68,
+                    -17.7,
+                    -23.56
+                  ]
+                },
+                {
+                  "name": "High risk",
+                  "values": [
+                    0,
+                    -1.4,
+                    -6.32,
+                    -9.23,
+                    -16.65,
+                    -14.45,
+                    -19.92,
+                    -19.38,
+                    -21.8,
+                    -18.37,
+                    -22.23,
+                    -20.72,
+                    -21.74,
+                    -15.59,
+                    -16.03,
+                    -15.76,
+                    -23.6,
+                    -29.06,
+                    -25.18,
+                    -28.41,
+                    -38.92,
+                    -27.07,
+                    -16.82,
+                    -17.91,
+                    -16.74,
+                    -17.77,
+                    -20.32,
+                    -27.5,
+                    -30.73,
+                    -33.06,
+                    -35.99,
+                    -43.13,
+                    -37.03,
+                    -41.72,
+                    -41.04,
+                    -36.22,
+                    -32.17,
+                    -29.73,
+                    -30.35,
+                    -29.74,
+                    -35.22
+                  ]
+                },
+                {
+                  "name": "Disruptors",
+                  "values": [
+                    0,
+                    -5.33,
+                    -5.32,
+                    -9.53,
+                    -14.86,
+                    -13.65,
+                    -18.28,
+                    -16.78,
+                    -17.68,
+                    -17.56,
+                    -19.91,
+                    -18.38,
+                    -18.55,
+                    -15.16,
+                    -14.55,
+                    -13.76,
+                    -16.8,
+                    -22.11,
+                    -21.25,
+                    -22.66,
+                    -29.3,
+                    -25.31,
+                    -20.21,
+                    -21.91,
+                    -18.12,
+                    -21.21,
+                    -23.15,
+                    -27.56,
+                    -28.88,
+                    -30.98,
+                    -31.65,
+                    -35.32,
+                    -32.03,
+                    -34.48,
+                    -31.98,
+                    -29.98,
+                    -27.61,
+                    -25.76,
+                    -25.34,
+                    -24.37,
+                    -27.4
+                  ]
+                }
+              ]
+            },
+            "insights": [
+              "All four declined",
+              "Competitors ahead of High risk by 11.7 pp",
+              "PL -34.2% vs peers -23.6%"
+            ]
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/20",
+          "11/23",
+          "11/24",
+          "11/25",
+          "11/27",
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04"
+        ],
+        "method": "Daily ETF return minus SPY (pp); SPY absolute. Price proxy only.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              -1.48,
+              -0.94,
+              -0.06,
+              0.79,
+              1.29,
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              -6.91,
+              8.92,
+              -7.79,
+              -0.21,
+              3.44,
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              -2.72,
+              2.2,
+              -1.04,
+              0.29,
+              1.8,
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              -2.5,
+              -0.27,
+              -3.76,
+              -2.75,
+              6.52,
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              -3.64,
+              4.71,
+              -0.49,
+              -0.29,
+              1.67,
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
