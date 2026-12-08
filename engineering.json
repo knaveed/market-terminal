@@ -1,45 +1,45 @@
 {
-  "date": "Dec 7, 2026 · Week 4 / Day 7 · Midpoint synthesis",
+  "date": "Dec 8, 2026 · Week 5 / Day 1 · Cross-functional system ownership",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 4 / Day 7 · Constraint diagnosis",
-      "title": "Find the moving constraint",
-      "question": "PCIe extraction wait falls from 3 days to 1, but release still slips at review. What do you change next?",
-      "selfCheck": "Map the new critical path and check accepted throughput. Move improvement effort to the current constraint, not the old one.",
-      "prompt": "Give me a dependency-map exercise; challenge my bottleneck diagnosis and proposed metric."
+      "topic": "Week 5 / Day 1 · End-to-end risk",
+      "title": "Own the link, not the board",
+      "question": "PCIe margin fails only with the production package and firmware presets. Who owns the system recovery?",
+      "selfCheck": "Map silicon, package, PCB and firmware contributions. Name an integration owner and evidence owners; keep the link-level acceptance target.",
+      "prompt": "Coach me to build a PCIe system risk map and assign ownership across four teams."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 4 / Day 7 · Handoff and adoption",
-      "title": "Prove the handoff works",
-      "question": "EM/TDR reruns persist despite a checklist. How do you align lab and modeling leads on a better process?",
-      "selfCheck": "Sample failed handoffs together and agree on one input contract, owner and trial. Measure first-pass acceptance and escapes.",
-      "prompt": "Role-play both leads; help me negotiate a minimal handoff and a measurable two-week trial."
+      "topic": "Week 5 / Day 1 · Interface contracts",
+      "title": "Close the boundary gap",
+      "question": "Package and PCB teams use different EM port reference planes. How do you align them before TDR correlation?",
+      "selfCheck": "Agree on reference planes, revision and de-embedding assumptions. Assign both interface owners a joint correlation checkpoint.",
+      "prompt": "Role-play package and PCB leads; help me negotiate a testable interface contract."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 4 / Day 7 · Capacity and gate judgment",
-      "title": "Choose what waits",
-      "question": "One bench must serve a PDN resonance retest and a crosstalk screen before freeze. How do you allocate it?",
-      "selfCheck": "Rank by gate dependency, risk and test readiness; name displaced work and its owner. Keep required evidence and hold criteria intact.",
-      "prompt": "Give me a timed bench-allocation exercise with competing program leads and challenge my tradeoff."
+      "topic": "Week 5 / Day 1 · Shared system tradeoffs",
+      "title": "Optimize the system budget",
+      "question": "A PDN capacitor change improves impedance but crowds critical PCIe routing. How do you choose?",
+      "selfCheck": "Compare both system budgets and feasible alternatives with power and layout leads. Require evidence against both acceptance criteria before release.",
+      "prompt": "Give me a joint SI/PI tradeoff exercise with competing constraints and challenge my recommendation."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 4 / Day 7 · Midpoint executive brief",
-      "title": "Show impact, not effort",
-      "question": "A PCIe pilot cuts median review wait from 4 to 2 days across eight cases; one margin risk remains. Brief your director in 20 seconds.",
-      "selfCheck": "Lead with release exposure, observed gain and limited sample. State your recommendation, decision needed and next checkpoint.",
-      "prompt": "Act as my director; score my brief on risk-first framing, calibrated uncertainty and decision clarity."
+      "topic": "Week 5 / Day 1 · Integrated risk brief",
+      "title": "One risk, one decision",
+      "question": "Crosstalk margin depends on an unverified silicon aggressor model. Give a 20-second architecture update.",
+      "selfCheck": "Lead with system exposure, confirmed evidence and the uncertain model assumption. Request a named model owner and dated decision checkpoint.",
+      "prompt": "Act as my architecture director and critique my risk-first brief and uncertainty calibration."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 4 / Day 7 · Weeks 1–4 midpoint synthesis",
-      "title": "Run the system, not the queue",
-      "question": "At an SI/PI gate, PCIe margin is unresolved, PDN evidence is late and layout wants approval. Lead a five-minute review.",
-      "selfCheck": "State the hold recommendation and evidence gaps; negotiate owners, capacity and escalation triggers. Close with a dated decision and one process experiment.",
-      "prompt": "Run a mock release board; score me 0–2 each on risk visibility, tradeoffs, influence, bottleneck removal and signoff integrity. Give one improvement drill."
+      "topic": "Week 5 / Day 1 · Weeks 1–4 spiral review",
+      "title": "Lead across the seams",
+      "question": "A PCIe retimer option shifts power, thermal and firmware work onto other teams. Lead a five-minute decision review.",
+      "selfCheck": "Compare end-to-end risk, schedule and evidence gaps; negotiate owners and capacity. Record the decision authority, next checkpoint and signoff conditions.",
+      "prompt": "Run a mock cross-functional review; score my influence, tradeoffs, bottleneck management and system ownership."
     }
   ]
 }
