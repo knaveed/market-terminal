@@ -1,22 +1,22 @@
 {
-  "date": "Dec 7, 2026",
-  "selectionReason": "AI demand and regulatory uncertainty: test catalysts and distinguish news from noise.",
+  "date": "Dec 8, 2026",
+  "selectionReason": "Dec 7 broad selloff and upcoming Fed decision: revisit assumptions and disconfirming evidence.",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Annotate price and volume with the news",
-      "question": "How do you separate a catalyst from noise?",
-      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
-      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
+      "topic": "Thesis",
+      "title": "The thesis must survive daily gyrations",
+      "question": "What makes a thesis stronger than a daily price move?",
+      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
+      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Look for the next technology inflection",
-      "question": "What can make a company relevant before consensus notices?",
-      "selfCheck": "Track emerging products, industry transitions and adoption milestones. Ask which companies can capture real revenue from the shift.",
-      "prompt": "Explain the investing lesson 'Look for the next technology inflection', with a practical example, limits and what evidence would falsify it."
+      "topic": "Macro",
+      "title": "Narratives change as incentives change",
+      "question": "Why should investors revisit an old macro story?",
+      "selfCheck": "Follow changes in policy, borrowing costs, supply and household behavior. Identify which earlier assumptions no longer hold.",
+      "prompt": "Explain the investing lesson 'Narratives change as incentives change', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
