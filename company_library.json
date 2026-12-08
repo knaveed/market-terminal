@@ -1698,6 +1698,832 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 8, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Macro · Dec 7 close",
+          "title": "Selling spreads beyond AI",
+          "question": "What could change the market this week?",
+          "selfCheck": "AI spending doubts: Nvidia filing delay and customer revenue concerns; Nasdaq −1.5%. Filing and customer spending guidance.\nRates versus jobs: Weak hiring but persistent inflation; a quarter-point hike is widely expected. Dec 9 Fed decision; Dec 10 inflation.\nBroader risk reduction: Small caps −1.7% vs S&P −1.0%; weakness extends beyond chips. Small-cap relative strength and borrowing costs.",
+          "prompt": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar https://e.nyse.com/mac-desk-midday-market-update/",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "AI spending doubts",
+                "why": "Nvidia filing delay and customer revenue concerns; Nasdaq −1.5%.",
+                "watch": "Filing and customer spending guidance."
+              },
+              {
+                "title": "Rates versus jobs",
+                "why": "Weak hiring but persistent inflation; a quarter-point hike is widely expected.",
+                "watch": "Dec 9 Fed decision; Dec 10 inflation."
+              },
+              {
+                "title": "Broader risk reduction",
+                "why": "Small caps −1.7% vs S&P −1.0%; weakness extends beyond chips.",
+                "watch": "Small-cap relative strength and borrowing costs."
+              }
+            ],
+            "note": "Watch whether earnings weaken as borrowing stays expensive."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Relative strength, not a broad recovery",
+          "question": "Which trends deserve further research?",
+          "selfCheck": "Communication services · relative strength: Dec 7 +1.74%; +5.34% over 21 sessions. Capital-light ad revenue is a hypothesis, not verified cause. Advertising revenue and sustained relative gains.\nStaples · defensive relative strength: Dec 7 −0.18%, but +1.36% over five sessions; essentials may cushion weak hiring. Sales volumes and margins.\nTechnology · headwind: Dec 7 −2.23%; AI profitability and filing uncertainty. Customer capex and earnings guidance.\nConsumer discretionary · headwind: Dec 7 −2.18%; Tesla merger talks ended, with broader rate risk. Vehicle demand and financing costs.",
+          "prompt": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b https://golong.si/market/2026-12-07/ https://e.nyse.com/mac-desk-midday-market-update/",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Communication services · relative strength",
+                "direction": "up",
+                "why": "Dec 7 +1.74%; +5.34% over 21 sessions. Capital-light ad revenue is a hypothesis, not verified cause.",
+                "clue": "Dec 7 confirmed divergence; earlier causal seed unknown.",
+                "watch": "Advertising revenue and sustained relative gains.",
+                "tickers": "XLC"
+              },
+              {
+                "title": "Staples · defensive relative strength",
+                "direction": "up",
+                "why": "Dec 7 −0.18%, but +1.36% over five sessions; essentials may cushion weak hiring.",
+                "clue": "Dec 4 weak jobs report; earlier seed unverified.",
+                "watch": "Sales volumes and margins.",
+                "tickers": "XLP"
+              },
+              {
+                "title": "Technology · headwind",
+                "direction": "down",
+                "why": "Dec 7 −2.23%; AI profitability and filing uncertainty.",
+                "clue": "Dec 4 reported AI revenue concerns; Dec 7 Nvidia filing delay.",
+                "watch": "Customer capex and earnings guidance.",
+                "tickers": "XLK · SOXX"
+              },
+              {
+                "title": "Consumer discretionary · headwind",
+                "direction": "down",
+                "why": "Dec 7 −2.18%; Tesla merger talks ended, with broader rate risk.",
+                "clue": "Dec 7 Tesla announcement; earlier sector seed unverified.",
+                "watch": "Vehicle demand and financing costs.",
+                "tickers": "XLY"
+              }
+            ],
+            "note": "Relative outperformance is not necessarily positive returns."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Cybersecurity · Coverage expansion",
+          "title": "Zscaler (ZS)",
+          "question": "AI security demand meets a pending CrowdStrike acquisition",
+          "selfCheck": "Cloud security · Zero Trust\nAI security demand meets a pending CrowdStrike acquisition\nNov 23 CrowdStrike definitive acquisition agreement\nNov 23 CEO: AI agents increase need for Zero Trust\nMerger terms and approval may dominate standalone valuation\nDeal approvals · Recurring revenue growth",
+          "prompt": "https://ir.zscaler.com/news-releases/news-release-details/zscaler-announces-first-quarter-fiscal-year-2027-financial; valuation and full four-month coverage incomplete. Provisional CEO score: specificity 1, outlook 1, demand 2, commitments 1, confidence 2. Confidence change not independently established; subjective confidence evidence only. No prior comparable score.",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Cloud security · Zero Trust",
+            "catalyst": "AI security demand meets a pending CrowdStrike acquisition",
+            "metrics": [
+              {
+                "value": "+20%",
+                "label": "Revenue growth YoY",
+                "tone": "up"
+              },
+              {
+                "value": "+21%",
+                "label": "Recurring revenue growth"
+              },
+              {
+                "value": "7/10",
+                "label": "Provisional · trend N/A"
+              }
+            ],
+            "network": "Nov 23 CrowdStrike definitive acquisition agreement",
+            "quote": "Nov 23 CEO: AI agents increase need for Zero Trust",
+            "scale": "Merger terms and approval may dominate standalone valuation",
+            "target": "Deal approvals · Recurring revenue growth",
+            "heatmapTicker": "CIBR"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Zscaler (ZS)",
+          "question": "Available evidence · four-month review incomplete",
+          "selfCheck": "Nov 23 · CEO: AI-driven attacks increase need for Zero Trust · 7 · → · ↑\nNov 23 · Company: revenue +20%, ARR +21% · N/A · ↑ · ↑\nNov 23 · Company: definitive CrowdStrike acquisition agreement · N/A · → · →",
+          "prompt": "https://ir.zscaler.com/news-releases/news-release-details/zscaler-announces-first-quarter-fiscal-year-2027-financial",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 23",
+                "CEO: AI-driven attacks increase need for Zero Trust",
+                7,
+                "→",
+                "↑"
+              ],
+              [
+                "Nov 23",
+                "Company: revenue +20%, ARR +21%",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Nov 23",
+                "Company: definitive CrowdStrike acquisition agreement",
+                "N/A",
+                "→",
+                "→"
+              ]
+            ],
+            "note": "Subjective potential impact; company announcements not CEO quotes. Merger risk for ZS."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Zscaler (ZS)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "PANW · NET\nS · TENB · RBRK\nFTNT · OKTA\nMixed basket directions\nZS ahead of Disruptors by 29.0 pp\nZS 17.2% vs peers 4.5%",
+          "prompt": "https://ir.zscaler.com/news-releases/news-release-details/zscaler-announces-first-quarter-fiscal-year-2027-financial; Google Finance closes.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "PANW · NET",
+              "S · TENB · RBRK",
+              "FTNT · OKTA"
+            ],
+            "note": "Broad candidate proxies; size and displacement unverified. ZS returns may reflect merger pricing. Google Finance closes.",
+            "chart": {
+              "dates": [
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07"
+              ],
+              "series": [
+                {
+                  "name": "ZS",
+                  "values": [
+                    0,
+                    -3.4,
+                    -2.17,
+                    -5.54,
+                    -5.69,
+                    -11.27,
+                    -9.07,
+                    -8.22,
+                    -1.03,
+                    1.72,
+                    9.16,
+                    11.43,
+                    11.3,
+                    9.44,
+                    6.03,
+                    1.75,
+                    -4.25,
+                    -3.7,
+                    -3.97,
+                    -12.77,
+                    -15.43,
+                    -14.84,
+                    -16.6,
+                    -17.08,
+                    -17.33,
+                    -17.65,
+                    -18.35,
+                    -20.77,
+                    -15.36,
+                    -11.99,
+                    -16.65,
+                    -1.92,
+                    -0.9,
+                    -1.23,
+                    2.46,
+                    11.44,
+                    10.34,
+                    13.35,
+                    29.53,
+                    27.04,
+                    17.17
+                  ]
+                },
+                {
+                  "name": "Competitors",
+                  "values": [
+                    0,
+                    -3.18,
+                    -4.43,
+                    -10.29,
+                    -11.97,
+                    -18.12,
+                    -17.35,
+                    -18.96,
+                    -15.98,
+                    -15.57,
+                    -9.44,
+                    -7.41,
+                    -6.63,
+                    -8.75,
+                    -11.58,
+                    -17.43,
+                    -21.27,
+                    -20.28,
+                    -21.52,
+                    -28.56,
+                    -25.3,
+                    -19.8,
+                    -18.67,
+                    -16.43,
+                    -17.35,
+                    -19.16,
+                    -21.59,
+                    -23.62,
+                    -17.73,
+                    -14.74,
+                    -20.92,
+                    -17.47,
+                    -18.06,
+                    -18.23,
+                    -15.07,
+                    -5.81,
+                    -6.47,
+                    -5.98,
+                    6.91,
+                    8.91,
+                    4.53
+                  ]
+                },
+                {
+                  "name": "High risk",
+                  "values": [
+                    0,
+                    -2.8,
+                    -4.88,
+                    -10.15,
+                    -7.24,
+                    -12.86,
+                    -11.04,
+                    -10.32,
+                    -6.45,
+                    -5.62,
+                    0.48,
+                    6.53,
+                    7.7,
+                    7.74,
+                    9.72,
+                    5.66,
+                    -2.04,
+                    -1.95,
+                    -0.56,
+                    -9.26,
+                    -10.44,
+                    -5.53,
+                    -7.52,
+                    -6.32,
+                    -9.41,
+                    -9.89,
+                    -11.02,
+                    -15.41,
+                    -5.27,
+                    -3.68,
+                    -8.85,
+                    -1.93,
+                    -3.83,
+                    -4.05,
+                    0.07,
+                    3.13,
+                    -1.28,
+                    -0.32,
+                    10.21,
+                    18.11,
+                    13.75
+                  ]
+                },
+                {
+                  "name": "Disruptors",
+                  "values": [
+                    0,
+                    -1.55,
+                    -2.23,
+                    -7.1,
+                    -8.38,
+                    -16.24,
+                    -15.06,
+                    -14.32,
+                    -10.37,
+                    -12.22,
+                    -7.9,
+                    -5.54,
+                    -3.81,
+                    -7.35,
+                    -16.5,
+                    -20.21,
+                    -27.78,
+                    -26.25,
+                    -25.63,
+                    -31.68,
+                    -33.15,
+                    -30.31,
+                    -29.86,
+                    -27.86,
+                    -27.42,
+                    -27.95,
+                    -29.96,
+                    -30.44,
+                    -24.03,
+                    -21.69,
+                    -26.78,
+                    -21.91,
+                    -23.31,
+                    -21.89,
+                    -19.48,
+                    -16.35,
+                    -18.21,
+                    -16.74,
+                    -7.74,
+                    -5.04,
+                    -11.81
+                  ]
+                }
+              ]
+            },
+            "insights": [
+              "Mixed basket directions",
+              "ZS ahead of Disruptors by 29.0 pp",
+              "ZS 17.2% vs peers 4.5%"
+            ]
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Defense technology · Emerging opportunity",
+          "title": "AeroVironment (AVAV)",
+          "question": "Funded orders test ability to scale production profitably",
+          "selfCheck": "Autonomous systems · Space and cyber\nFunded orders test ability to scale production profitably\nOct 14 Elsight partnership expands connectivity collaboration\nSep 9 CEO: customers deploying autonomy at greater scale\nQ1 operating loss $10.9M · execution risk\nDec 8 earnings · backlog conversion · margins",
+          "prompt": "https://www.avinc.com/2026/09/09/aerovironment-announces-fiscal-2027-first-quarter-results/ https://investor.avinc.com/ https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/ https://www.avinc.com/news/?_type=press-release; valuation and full four-month coverage incomplete. Provisional CEO score: specificity 2, outlook 1, demand 2, commitments 2, confidence 1. Confidence change not independently established; subjective confidence evidence only. No prior comparable score.",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Autonomous systems · Space and cyber",
+            "catalyst": "Funded orders test ability to scale production profitably",
+            "metrics": [
+              {
+                "value": "$1.5B",
+                "label": "Funded backlog · Sep 9"
+              },
+              {
+                "value": "+37%",
+                "label": "Backlog growth YoY",
+                "tone": "up"
+              },
+              {
+                "value": "8/10",
+                "label": "Provisional · trend N/A"
+              }
+            ],
+            "network": "Oct 14 Elsight partnership expands connectivity collaboration",
+            "quote": "Sep 9 CEO: customers deploying autonomy at greater scale",
+            "scale": "Q1 operating loss $10.9M · execution risk",
+            "target": "Dec 8 earnings · backlog conversion · margins",
+            "heatmapTicker": "ARKX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "AeroVironment (AVAV)",
+          "question": "Available evidence · four-month review incomplete",
+          "selfCheck": "Sep 9 · CEO: record Q1 revenue and funded backlog · 8 · ↑ · ↑\nSep 9 · CEO: expanding capacity to meet customer demand · 8 · → · ↑\nSep 9 · Company: FY27 revenue guide maintained at $2.125–2.225B · N/A · → · →",
+          "prompt": "https://www.avinc.com/2026/09/09/aerovironment-announces-fiscal-2027-first-quarter-results/ https://investor.avinc.com/ https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/ https://www.avinc.com/news/?_type=press-release",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Sep 9",
+                "CEO: record Q1 revenue and funded backlog",
+                8,
+                "↑",
+                "↑"
+              ],
+              [
+                "Sep 9",
+                "CEO: expanding capacity to meet customer demand",
+                8,
+                "→",
+                "↑"
+              ],
+              [
+                "Sep 9",
+                "Company: FY27 revenue guide maintained at $2.125–2.225B",
+                "N/A",
+                "→",
+                "→"
+              ]
+            ],
+            "note": "Subjective potential impact; company announcements not CEO quotes. Merger risk for ZS."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "AeroVironment (AVAV)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "KTOS · LHX\nRCAT · ONDS · UMAC\nPLTR · MRCY\nAll four declined\nDisruptors ahead of High risk by 46.4 pp\nAVAV -27.4% vs peers -9.3%",
+          "prompt": "https://www.avinc.com/2026/09/09/aerovironment-announces-fiscal-2027-first-quarter-results/ https://investor.avinc.com/ https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/ https://www.avinc.com/news/?_type=press-release; Google Finance closes.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "KTOS · LHX",
+              "RCAT · ONDS · UMAC",
+              "PLTR · MRCY"
+            ],
+            "note": "Broad candidate proxies; size and displacement unverified. ZS returns may reflect merger pricing. Google Finance closes.",
+            "chart": {
+              "dates": [
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07"
+              ],
+              "series": [
+                {
+                  "name": "AVAV",
+                  "values": [
+                    0,
+                    -4.08,
+                    -7.28,
+                    -12.04,
+                    -10.13,
+                    -11.17,
+                    -14.01,
+                    -14.21,
+                    -14.3,
+                    -14.16,
+                    -10.11,
+                    -8.5,
+                    -7.57,
+                    -8.14,
+                    -1.63,
+                    -8.02,
+                    -10.23,
+                    -9.9,
+                    -17.42,
+                    -25.55,
+                    -17.76,
+                    -7.4,
+                    -9.93,
+                    -9.27,
+                    -11.87,
+                    -14.29,
+                    -20.14,
+                    -23.84,
+                    -26.26,
+                    -30.05,
+                    -36.7,
+                    -33.87,
+                    -34.8,
+                    -33.36,
+                    -30.06,
+                    -26.88,
+                    -24.93,
+                    -24.36,
+                    -20.75,
+                    -24.1,
+                    -27.36
+                  ]
+                },
+                {
+                  "name": "Competitors",
+                  "values": [
+                    0,
+                    -0.6,
+                    -2.85,
+                    -3.46,
+                    -1.17,
+                    0.15,
+                    -2.32,
+                    -1.52,
+                    -2.04,
+                    -1.19,
+                    -0.76,
+                    2.63,
+                    3.51,
+                    3.58,
+                    10.2,
+                    7.08,
+                    6.35,
+                    6.97,
+                    -2.75,
+                    -6.13,
+                    -3.73,
+                    1.76,
+                    1.57,
+                    1.67,
+                    -1.63,
+                    -2.51,
+                    -7.4,
+                    -8.32,
+                    -10.21,
+                    -10.87,
+                    -15.53,
+                    -12.59,
+                    -12.25,
+                    -10.57,
+                    -7.94,
+                    -7.34,
+                    -6.77,
+                    -6.8,
+                    -5.12,
+                    -6.54,
+                    -9.26
+                  ]
+                },
+                {
+                  "name": "High risk",
+                  "values": [
+                    0,
+                    -4.4,
+                    -5.67,
+                    -13.89,
+                    -11.71,
+                    -16.72,
+                    -16.7,
+                    -17.46,
+                    -15.31,
+                    -18.9,
+                    -16.46,
+                    -17.47,
+                    -10.33,
+                    -9.46,
+                    -9.1,
+                    -17.1,
+                    -22.98,
+                    -22.16,
+                    -29.94,
+                    -40.73,
+                    -31.17,
+                    -22.86,
+                    -27.94,
+                    -26.59,
+                    -31.96,
+                    -34.44,
+                    -39.33,
+                    -48.27,
+                    -49.73,
+                    -51.6,
+                    -57.15,
+                    -53.9,
+                    -56.56,
+                    -56,
+                    -53.52,
+                    -50.42,
+                    -46.52,
+                    -43.79,
+                    -40.99,
+                    -46.36,
+                    -50.28
+                  ]
+                },
+                {
+                  "name": "Disruptors",
+                  "values": [
+                    0,
+                    -1.16,
+                    -1.84,
+                    -4.32,
+                    -3.98,
+                    -8.79,
+                    -5.77,
+                    -7.05,
+                    -4.27,
+                    -5.55,
+                    -5.85,
+                    -2.3,
+                    -3.06,
+                    -3.5,
+                    -1.57,
+                    -7.19,
+                    -8.68,
+                    -7.53,
+                    -13.8,
+                    -21.7,
+                    -15.38,
+                    -9.45,
+                    -7.05,
+                    -3.21,
+                    -6.48,
+                    -8.61,
+                    -12.49,
+                    -13.18,
+                    -13.34,
+                    -14.64,
+                    -20.29,
+                    -13.92,
+                    -16.05,
+                    -14.91,
+                    -11.32,
+                    -11.29,
+                    -5.27,
+                    -2.29,
+                    -1.37,
+                    -2.89,
+                    -3.92
+                  ]
+                }
+              ]
+            },
+            "insights": [
+              "All four declined",
+              "Disruptors ahead of High risk by 46.4 pp",
+              "AVAV -27.4% vs peers -9.3%"
+            ]
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/23",
+          "11/24",
+          "11/25",
+          "11/27",
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07"
+        ],
+        "method": "Daily ETF return minus SPY (pp); SPY absolute. Price proxy only.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              -0.94,
+              -0.06,
+              0.79,
+              1.29,
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16,
+              -2.48
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              8.92,
+              -7.79,
+              -0.21,
+              3.44,
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08,
+              -3.22
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              2.2,
+              -1.04,
+              0.29,
+              1.8,
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59,
+              -1.75
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              -0.27,
+              -3.76,
+              -2.75,
+              6.52,
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03,
+              -2.06
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              4.71,
+              -0.49,
+              -0.29,
+              1.67,
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5,
+              -0.95
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
