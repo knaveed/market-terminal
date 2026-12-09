@@ -1,22 +1,21 @@
 {
-  "date": "Dec 8, 2026",
-  "selectionReason": "Dec 7 broad selloff and upcoming Fed decision: revisit assumptions and disconfirming evidence.",
+  "date": "Dec 9, 2026",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Thesis",
-      "title": "The thesis must survive daily gyrations",
-      "question": "What makes a thesis stronger than a daily price move?",
-      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
-      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Use multiple independent research channels",
+      "question": "How can you reduce single-source bias?",
+      "selfCheck": "Cross-check primary company materials, credible analysis, and industry discussion. Keep facts separate from speculation.",
+      "prompt": "Explain the investing lesson 'Use multiple independent research channels', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Macro",
-      "title": "Narratives change as incentives change",
-      "question": "Why should investors revisit an old macro story?",
-      "selfCheck": "Follow changes in policy, borrowing costs, supply and household behavior. Identify which earlier assumptions no longer hold.",
-      "prompt": "Explain the investing lesson 'Narratives change as incentives change', with a practical example, limits and what evidence would falsify it."
+      "topic": "Valuation",
+      "title": "Watch the gap between promise and profits",
+      "question": "What if a growth company does not deliver expected earnings?",
+      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
+      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
