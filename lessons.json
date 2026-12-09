@@ -1,13 +1,14 @@
 {
   "date": "Dec 9, 2026",
+  "selectionReason": "Dec 8 narrow rebound before Fed decision: distinguish price action from business evidence.",
   "cards": [
     {
       "category": "LESSON",
       "topic": "Research",
-      "title": "Use multiple independent research channels",
-      "question": "How can you reduce single-source bias?",
-      "selfCheck": "Cross-check primary company materials, credible analysis, and industry discussion. Keep facts separate from speculation.",
-      "prompt": "Explain the investing lesson 'Use multiple independent research channels', with a practical example, limits and what evidence would falsify it."
+      "title": "Compare a company with its competitors",
+      "question": "Why research peers instead of one ticker in isolation?",
+      "selfCheck": "A peer comparison reveals whether the change is company-specific, sector-wide, or a market effect. Choose peers with genuinely similar economics.",
+      "prompt": "Explain the investing lesson 'Compare a company with its competitors', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
