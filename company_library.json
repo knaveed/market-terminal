@@ -2524,6 +2524,832 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 9, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Macro · Dec 8 close",
+          "title": "A narrow rebound before the Fed",
+          "question": "Is the recovery broad enough to last?",
+          "selfCheck": "Fed decision today: A quarter-point hike is expected; 2027 projections may matter more. Policy statement and inflation tomorrow.\nBig tech lifts indexes: Nasdaq +0.84%, small caps −0.32%; more stocks fell than rose. More stocks participating in gains.\nAI chips still lag: Nvidia filing and export uncertainty persist despite software rebound. Broadcom outlook and Nvidia filing.",
+          "prompt": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/ https://portfolio-terminal.com/markets/stock-market-close/december-8-2026",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "Fed decision today",
+                "why": "A quarter-point hike is expected; 2027 projections may matter more.",
+                "watch": "Policy statement and inflation tomorrow."
+              },
+              {
+                "title": "Big tech lifts indexes",
+                "why": "Nasdaq +0.84%, small caps −0.32%; more stocks fell than rose.",
+                "watch": "More stocks participating in gains."
+              },
+              {
+                "title": "AI chips still lag",
+                "why": "Nvidia filing and export uncertainty persist despite software rebound.",
+                "watch": "Broadcom outlook and Nvidia filing."
+              }
+            ],
+            "note": "A rising index can hide weak underlying demand."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Software rebounds; rate-sensitive shares lag",
+          "question": "Price signals, not proof of durable trends",
+          "selfCheck": "Communication services · early strength: Dec 7 +1.7%; Dec 8 +1.69%. Cause of durable strength not established. Ad revenue and continued relative strength.\nSoftware · rebound: Microsoft +4% helped technology recover; chips lagged. Cloud revenue and recurring software demand.\nHomebuilders · pressure: Toll Brothers weaker earnings and high borrowing costs. Mortgage rates and new orders.\nUtilities · pressure: Dec 8 −1%; higher yields can compete with dividends (inference). Fed projections and bond yields.",
+          "prompt": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/ https://portfolio-terminal.com/markets/stock-market-close/december-8-2026",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Communication services · early strength",
+                "direction": "up",
+                "why": "Dec 7 +1.7%; Dec 8 +1.69%. Cause of durable strength not established.",
+                "clue": "Dec 7 divergence during broad selloff.",
+                "watch": "Ad revenue and continued relative strength.",
+                "tickers": "XLC"
+              },
+              {
+                "title": "Software · rebound",
+                "direction": "up",
+                "why": "Microsoft +4% helped technology recover; chips lagged.",
+                "clue": "Dec 8 rotation back into tech after two-day selloff.",
+                "watch": "Cloud revenue and recurring software demand.",
+                "tickers": "MSFT · XLK"
+              },
+              {
+                "title": "Homebuilders · pressure",
+                "direction": "down",
+                "why": "Toll Brothers weaker earnings and high borrowing costs.",
+                "clue": "Dec 8 earnings reaction; earlier seed not verified.",
+                "watch": "Mortgage rates and new orders.",
+                "tickers": "TOL · ITB"
+              },
+              {
+                "title": "Utilities · pressure",
+                "direction": "down",
+                "why": "Dec 8 −1%; higher yields can compete with dividends (inference).",
+                "clue": "Dec 8 relative weakness; causal seed unverified.",
+                "watch": "Fed projections and bond yields.",
+                "tickers": "XLU"
+              }
+            ],
+            "note": "Do not confuse a rebound with a new uptrend."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "AI connectivity · Emerging opportunity",
+          "title": "Astera Labs (ALAB)",
+          "question": "Scorpio volume ramp expands content per accelerator",
+          "selfCheck": "AI fabric switches · Signal conditioning · Memory\nScorpio volume ramp expands content per accelerator\nNov 16 Hyve collaboration: modular Orion inference racks\nNov 3 CEO: Scorpio now largest product family\nGross margin down 3.9 pp YoY · valuation unverified\nQ4 $730–750M revenue · Aries 7 sampling",
+          "prompt": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-third-quarter-2026-financial-results https://ir.asteralabs.com/news-events/news-releases; provisional score 8: specificity 2, outlook 2, demand 2, commitments 2, change in confidence 0 (not independently established). Full four-month coverage and valuation unavailable. Investigate next measurable catalyst.",
+          "slide": 1,
+          "dashboard": {
+            "basics": "AI fabric switches · Signal conditioning · Memory",
+            "catalyst": "Scorpio volume ramp expands content per accelerator",
+            "metrics": [
+              {
+                "value": "+154%",
+                "label": "Q3 revenue growth YoY",
+                "tone": "up"
+              },
+              {
+                "value": "$740M",
+                "label": "Q4 revenue guide midpoint"
+              },
+              {
+                "value": "8/10",
+                "label": "Provisional · trend N/A"
+              }
+            ],
+            "network": "Nov 16 Hyve collaboration: modular Orion inference racks",
+            "quote": "Nov 3 CEO: Scorpio now largest product family",
+            "scale": "Gross margin down 3.9 pp YoY · valuation unverified",
+            "target": "Q4 $730–750M revenue · Aries 7 sampling",
+            "heatmapTicker": "SOXX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Astera Labs (ALAB)",
+          "question": "Available evidence · four-month review incomplete",
+          "selfCheck": "Nov 3 · CEO: Scorpio volume production led record sales · 8 · ↑ · ↑\nNov 3 · CEO: new design wins across multiple customers · 7 · ↑ · ↑↑\nNov 3 · CEO: broader portfolio raises content per accelerator · 7 · → · ↑↑",
+          "prompt": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-third-quarter-2026-financial-results https://ir.asteralabs.com/news-events/news-releases",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 3",
+                "CEO: Scorpio volume production led record sales",
+                8,
+                "↑",
+                "↑"
+              ],
+              [
+                "Nov 3",
+                "CEO: new design wins across multiple customers",
+                7,
+                "↑",
+                "↑↑"
+              ],
+              [
+                "Nov 3",
+                "CEO: broader portfolio raises content per accelerator",
+                7,
+                "→",
+                "↑↑"
+              ]
+            ],
+            "note": "Paraphrased statements; subjective potential impact. Scores provisional; no comparable prior score."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Astera Labs (ALAB)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "CRDO · MRVL\nAAOI · POET · LITE\nAVGO · ANET\nAll four declined\nDisruptors ahead of High risk by 39.8 pp\nALAB -44.1% vs peers -49.8%",
+          "prompt": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-third-quarter-2026-financial-results https://ir.asteralabs.com/news-events/news-releases; Google Finance closes.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "CRDO · MRVL",
+              "AAOI · POET · LITE",
+              "AVGO · ANET"
+            ],
+            "note": "Candidate exposure proxies; size and displacement unverified. Google Finance daily closes; equal starting weights.",
+            "chart": {
+              "dates": [
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08"
+              ],
+              "series": [
+                {
+                  "name": "ALAB",
+                  "values": [
+                    0,
+                    0.4,
+                    -7.35,
+                    -6.83,
+                    -11.81,
+                    -11.58,
+                    -12.13,
+                    -10.51,
+                    -20.45,
+                    -20.66,
+                    -19.93,
+                    -11.55,
+                    -8.3,
+                    -10.39,
+                    -20.18,
+                    -29.14,
+                    -27.92,
+                    -31.11,
+                    -44.63,
+                    -41.16,
+                    -33.09,
+                    -33.3,
+                    -28.76,
+                    -29.72,
+                    -31.56,
+                    -37.57,
+                    -34.71,
+                    -33.12,
+                    -34.71,
+                    -44.36,
+                    -31.47,
+                    -40.98,
+                    -41.27,
+                    -36.18,
+                    -32.35,
+                    -30.17,
+                    -35.97,
+                    -32.89,
+                    -37.85,
+                    -42.42,
+                    -44.09
+                  ]
+                },
+                {
+                  "name": "Competitors",
+                  "values": [
+                    0,
+                    -0.09,
+                    -9.25,
+                    -10.19,
+                    -14.9,
+                    -12.39,
+                    -12.09,
+                    -8.59,
+                    -17.45,
+                    -20.36,
+                    -18.4,
+                    -12.51,
+                    -9.43,
+                    -17.79,
+                    -25.47,
+                    -32.9,
+                    -30.09,
+                    -35.96,
+                    -46.92,
+                    -43.44,
+                    -37.84,
+                    -38.65,
+                    -33.05,
+                    -34.27,
+                    -37.78,
+                    -42.61,
+                    -41.17,
+                    -42.02,
+                    -44.64,
+                    -52.14,
+                    -42.29,
+                    -48.75,
+                    -48.79,
+                    -44.79,
+                    -42.76,
+                    -41.97,
+                    -42.92,
+                    -41.37,
+                    -45.97,
+                    -48.76,
+                    -49.78
+                  ]
+                },
+                {
+                  "name": "High risk",
+                  "values": [
+                    0,
+                    -1.68,
+                    -11.07,
+                    -11.91,
+                    -19.15,
+                    -17.46,
+                    -18.14,
+                    -16.43,
+                    -24.55,
+                    -23.93,
+                    -20.86,
+                    -15.93,
+                    -11.8,
+                    -13.56,
+                    -21.95,
+                    -31.43,
+                    -29.58,
+                    -34.01,
+                    -45.25,
+                    -39,
+                    -35.43,
+                    -38.03,
+                    -30.73,
+                    -34.49,
+                    -36.83,
+                    -42.53,
+                    -43.4,
+                    -45.94,
+                    -47.85,
+                    -55.89,
+                    -48.47,
+                    -52.36,
+                    -53.17,
+                    -49.03,
+                    -46.62,
+                    -42.51,
+                    -41.81,
+                    -40.31,
+                    -45.29,
+                    -49.28,
+                    -49.92
+                  ]
+                },
+                {
+                  "name": "Disruptors",
+                  "values": [
+                    0,
+                    -1.14,
+                    -4.86,
+                    -7.46,
+                    -11.7,
+                    -9.46,
+                    -9.91,
+                    -8.68,
+                    -13.88,
+                    -13.79,
+                    -11.58,
+                    -7.41,
+                    -6.14,
+                    -7.69,
+                    -14,
+                    -15.66,
+                    -12.9,
+                    -11.8,
+                    -21.17,
+                    -18.11,
+                    -10.83,
+                    -9.34,
+                    -4.71,
+                    0.35,
+                    -4.31,
+                    -8.66,
+                    -7.65,
+                    -4.11,
+                    -6.19,
+                    -17.35,
+                    -13.53,
+                    -17.6,
+                    -18.71,
+                    -14.56,
+                    -11.11,
+                    -5.41,
+                    -4.87,
+                    -3.81,
+                    -8.81,
+                    -10.94,
+                    -10.11
+                  ]
+                }
+              ]
+            },
+            "insights": [
+              "All four declined",
+              "Disruptors ahead of High risk by 39.8 pp",
+              "ALAB -44.1% vs peers -49.8%"
+            ]
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "EV / Autonomy · Coverage expansion",
+          "title": "Rivian (RIVN)",
+          "question": "R2 production scale and today's autonomy roadmap",
+          "selfCheck": "Electric SUVs · Software · Driver assistance\nR2 production scale and today's autonomy roadmap\nThird Dimension AI acquisition supports simulation (Oct 29 disclosure)\nOct 29 CEO: R2 became highest-volume Rivian model\n2026 adjusted EBITDA loss $1.75–1.85B · valuation unverified\nDec 9 AI Day · R2 unit costs · paid autonomy adoption",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9923q26rivianearnings.htm; provisional score 8: specificity 2, outlook 2, demand 2, commitments 2, change in confidence 0 (not independently established). Full four-month coverage and valuation unavailable. Investigate next measurable catalyst.",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Electric SUVs · Software · Driver assistance",
+            "catalyst": "R2 production scale and today's autonomy roadmap",
+            "metrics": [
+              {
+                "value": "+46%",
+                "label": "Q3 deliveries YoY",
+                "tone": "up"
+              },
+              {
+                "value": "67–70K",
+                "label": "2026 delivery guidance"
+              },
+              {
+                "value": "8/10",
+                "label": "Provisional · trend N/A"
+              }
+            ],
+            "network": "Third Dimension AI acquisition supports simulation (Oct 29 disclosure)",
+            "quote": "Oct 29 CEO: R2 became highest-volume Rivian model",
+            "scale": "2026 adjusted EBITDA loss $1.75–1.85B · valuation unverified",
+            "target": "Dec 9 AI Day · R2 unit costs · paid autonomy adoption",
+            "heatmapTicker": "DRIV"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Rivian (RIVN)",
+          "question": "Available evidence · four-month review incomplete",
+          "selfCheck": "Oct 29 · CEO: R2 led vehicle volumes in Q3 · 8 · ↑ · ↑\nOct 29 · CEO: autonomy platform progressing toward Point to Point · 6 · → · ↑\nOct 29 · Company: delivery guide floor raised to 67K · 8 · ↑ · ↑",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9923q26rivianearnings.htm",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Oct 29",
+                "CEO: R2 led vehicle volumes in Q3",
+                8,
+                "↑",
+                "↑"
+              ],
+              [
+                "Oct 29",
+                "CEO: autonomy platform progressing toward Point to Point",
+                6,
+                "→",
+                "↑"
+              ],
+              [
+                "Oct 29",
+                "Company: delivery guide floor raised to 67K",
+                8,
+                "↑",
+                "↑"
+              ]
+            ],
+            "note": "Paraphrased statements; subjective potential impact. Scores provisional; no comparable prior score."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Rivian (RIVN)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "LCID · NIO\nXPEV · LI · PSNY\nTSLA · GM\nAll four declined\nDisruptors ahead of Competitors by 31.9 pp\nRIVN -12.6% vs peers -32.9%",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9913q26rivianearningspr.htm https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9923q26rivianearnings.htm; Google Finance closes.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "LCID · NIO",
+              "XPEV · LI · PSNY",
+              "TSLA · GM"
+            ],
+            "note": "Candidate exposure proxies; size and displacement unverified. Google Finance daily closes; equal starting weights.",
+            "chart": {
+              "dates": [
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08"
+              ],
+              "series": [
+                {
+                  "name": "RIVN",
+                  "values": [
+                    0,
+                    -1.26,
+                    -4.36,
+                    -3.84,
+                    -8.27,
+                    -8.86,
+                    -8.2,
+                    -7.98,
+                    -10.93,
+                    -12.63,
+                    -15.58,
+                    -12.7,
+                    -13.81,
+                    -15.44,
+                    -10.19,
+                    -2.58,
+                    -1.85,
+                    3.84,
+                    -1.85,
+                    0.52,
+                    3.47,
+                    1.18,
+                    0,
+                    -5.47,
+                    -10.04,
+                    -10.64,
+                    -12.26,
+                    -12.85,
+                    -16.62,
+                    -23.71,
+                    -17.13,
+                    -16.17,
+                    -13.52,
+                    -10.04,
+                    -9.6,
+                    -7.98,
+                    -9.31,
+                    -9.82,
+                    -9.08,
+                    -12.56,
+                    -12.56
+                  ]
+                },
+                {
+                  "name": "Competitors",
+                  "values": [
+                    0,
+                    0.13,
+                    -3.04,
+                    1.3,
+                    -5.08,
+                    -6.09,
+                    -3.05,
+                    -4.93,
+                    -2.01,
+                    -1.43,
+                    -3.61,
+                    -4.48,
+                    -2.6,
+                    -5.65,
+                    -9.85,
+                    -10.43,
+                    -10.14,
+                    -3.47,
+                    -10.58,
+                    -3.33,
+                    1.46,
+                    2.06,
+                    0.03,
+                    -8.67,
+                    -15.19,
+                    -20.11,
+                    -17.21,
+                    -17.21,
+                    -21.12,
+                    -28.36,
+                    -25.03,
+                    -24.45,
+                    -24.03,
+                    -21.14,
+                    -18.39,
+                    -20.25,
+                    -23.14,
+                    -22.99,
+                    -25.45,
+                    -31.55,
+                    -32.85
+                  ]
+                },
+                {
+                  "name": "High risk",
+                  "values": [
+                    0,
+                    0.32,
+                    -4,
+                    -2.04,
+                    -6.61,
+                    -10.61,
+                    -3.48,
+                    -7.37,
+                    -9.18,
+                    -8.21,
+                    -9.58,
+                    -8.45,
+                    -5.35,
+                    -6.35,
+                    -6.71,
+                    -2.55,
+                    -2.01,
+                    2.13,
+                    -2.4,
+                    2.98,
+                    5.7,
+                    5.1,
+                    4.93,
+                    -2.17,
+                    -10.05,
+                    -10.3,
+                    -11.1,
+                    -12.58,
+                    -16.35,
+                    -23.18,
+                    -20.13,
+                    -17.65,
+                    -16.77,
+                    -14.05,
+                    -18.12,
+                    -17.93,
+                    -21.85,
+                    -21.26,
+                    -18.11,
+                    -21.6,
+                    -25.07
+                  ]
+                },
+                {
+                  "name": "Disruptors",
+                  "values": [
+                    0,
+                    0.62,
+                    -1.02,
+                    -1.28,
+                    -2.12,
+                    -1.09,
+                    -3.78,
+                    -2.68,
+                    -3.59,
+                    -4.68,
+                    -1.88,
+                    2.78,
+                    3.53,
+                    5.38,
+                    5.93,
+                    8.01,
+                    6.33,
+                    7.05,
+                    -0.32,
+                    -0.32,
+                    4.42,
+                    4.07,
+                    5.66,
+                    4.92,
+                    3.82,
+                    1.02,
+                    1.29,
+                    0.61,
+                    -0.86,
+                    -6.48,
+                    0.54,
+                    0.85,
+                    1.26,
+                    4.75,
+                    5.97,
+                    8.11,
+                    5.85,
+                    5.7,
+                    5.54,
+                    -0.11,
+                    -0.95
+                  ]
+                }
+              ]
+            },
+            "insights": [
+              "All four declined",
+              "Disruptors ahead of Competitors by 31.9 pp",
+              "RIVN -12.6% vs peers -32.9%"
+            ]
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/24",
+          "11/25",
+          "11/27",
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08"
+        ],
+        "method": "Daily ETF return minus SPY (pp); SPY absolute. Price proxy only.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              -0.06,
+              0.79,
+              1.29,
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16,
+              -2.48,
+              4.11
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              -7.79,
+              -0.21,
+              3.44,
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08,
+              -3.22,
+              -1.14
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              -1.04,
+              0.29,
+              1.8,
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59,
+              -1.75,
+              -0.79
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              -3.76,
+              -2.75,
+              6.52,
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03,
+              -2.06,
+              -1.78
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              -0.49,
+              -0.29,
+              1.67,
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5,
+              -0.95,
+              0.45
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
