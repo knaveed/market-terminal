@@ -1,45 +1,45 @@
 {
-  "date": "Dec 9, 2026 · Week 5 / Day 2 · Interface contracts and shared budgets",
+  "date": "Dec 10, 2026 · Week 5 / Day 3 · Cross-functional change management",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 5 / Day 2 · Shared margin budgets",
-      "title": "Spend margin once",
-      "question": "Package and PCB teams each claim the same 1 dB PCIe reserve. How do you prevent double counting?",
-      "selfCheck": "Build one end-to-end budget with named allocation owners and agreed corners. Require joint approval for reserve transfers.",
-      "prompt": "Give me a PCIe loss-budget negotiation with package and PCB leads; challenge my reserve allocation."
+      "topic": "Week 5 / Day 3 · Change impact mapping",
+      "title": "Own the ripple effect",
+      "question": "A package escape ECO changes PCIe via geometry. Who must reassess the system before freeze?",
+      "selfCheck": "Trace affected loss, crosstalk and return-path assumptions. Name evidence owners and an integration owner; reopen affected signoff items.",
+      "prompt": "Coach me through a package ECO impact map; challenge my missing dependencies and ownership assignments."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 5 / Day 2 · Interface acceptance",
-      "title": "Make the boundary testable",
-      "question": "EM/TDR mismatch persists at a connector handoff. What must both teams agree to before freeze?",
-      "selfCheck": "Specify reference planes, bandwidth, fixture removal and correlation tolerance. Name the acceptance owner and joint test date.",
-      "prompt": "Role-play connector and board leads; help me write a four-line interface acceptance contract."
+      "topic": "Week 5 / Day 3 · Cross-team change control",
+      "title": "No silent model swaps",
+      "question": "A revised silicon load model shifts PDN resonance. How do you secure agreement on the new baseline?",
+      "selfCheck": "Bring power, silicon and validation leads together around a versioned model and impact summary. Agree on retest scope and acceptance owners.",
+      "prompt": "Role-play three functional leads; negotiate a change notice and joint PDN acceptance plan."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 5 / Day 2 · Coupled dependencies",
-      "title": "Freeze the assumption, not the team",
-      "question": "A silicon load-step model is late and PDN layout must proceed. What work can safely continue?",
-      "selfCheck": "Agree on a bounded provisional load envelope and reversible work. Set a model delivery deadline and reopen trigger before signoff.",
-      "prompt": "Give me a PDN dependency exercise; challenge my provisional assumptions and critical-path plan."
+      "topic": "Week 5 / Day 3 · Risk-based revalidation",
+      "title": "Retest what changed",
+      "question": "A connector ECO invalidates some EM/TDR evidence two days before release. How do you allocate scarce lab time?",
+      "selfCheck": "Map changed assumptions to required tests and prioritize gate blockers. Reuse evidence only when its applicability is demonstrated.",
+      "prompt": "Give me a connector ECO test matrix and limited bench capacity; challenge my retest priorities."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 5 / Day 2 · Interface risk escalation",
-      "title": "Escalate the gap, not the team",
-      "question": "Firmware presets may hide a marginal PCIe channel. Give architecture a 20-second decision update.",
-      "selfCheck": "Lead with link reliability exposure and distinguish measured margin from preset-dependent predictions. Ask for a joint validation owner and decision date.",
-      "prompt": "Act as architecture director; critique my brief for uncertainty, neutrality and a clear decision request."
+      "topic": "Week 5 / Day 3 · Cascading risk updates",
+      "title": "Flag the second-order risk",
+      "question": "A firmware preset change improves PCIe eye margin but may increase power demand. Brief architecture in 20 seconds.",
+      "selfCheck": "Lead with system exposure, measured improvement and unverified power impact. Request a joint validation owner and decision deadline.",
+      "prompt": "Act as architecture director; critique my concise update and challenge my uncertainty calibration."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 5 / Day 2 · Weeks 1–4 spiral review",
-      "title": "Trade across boundaries",
-      "question": "A crosstalk routing fix consumes PDN decap space before freeze. Lead a joint SI/PI decision review.",
-      "selfCheck": "Compare both budgets, alternatives and evidence gaps; negotiate owners and bench priority. Record the decision authority and hold criteria.",
-      "prompt": "Run a mock layout, power and SI review; score my risk framing, influence, bottleneck removal and signoff judgment."
+      "topic": "Week 5 / Day 3 · Weeks 1–4 spiral review",
+      "title": "Reopen the right gate",
+      "question": "A late decap relocation changes PDN and crosstalk predictions. Layout wants to retain prior approval. Lead the decision.",
+      "selfCheck": "Identify invalidated evidence, negotiate retest capacity and recommend hold or proceed against agreed criteria. Record authority, owners and checkpoint.",
+      "prompt": "Run a mock ECO review; score my risk visibility, influence, tradeoffs, bottleneck management and signoff integrity."
     }
   ]
 }
