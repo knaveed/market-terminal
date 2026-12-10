@@ -1,22 +1,22 @@
 {
-  "date": "Dec 9, 2026",
-  "selectionReason": "Dec 8 narrow rebound before Fed decision: distinguish price action from business evidence.",
+  "date": "Dec 10, 2026",
+  "selectionReason": "Fed hike and Ciena earnings miss: test valuation and disconfirming evidence.",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Compare a company with its competitors",
-      "question": "Why research peers instead of one ticker in isolation?",
-      "selfCheck": "A peer comparison reveals whether the change is company-specific, sector-wide, or a market effect. Choose peers with genuinely similar economics.",
-      "prompt": "Explain the investing lesson 'Compare a company with its competitors', with a practical example, limits and what evidence would falsify it."
+      "topic": "Valuation",
+      "title": "A high P/E needs a growth explanation",
+      "question": "What could make a high multiple fragile?",
+      "selfCheck": "Test growth durability and the implied expectations. If earnings disappoint, the valuation can compress even when the company remains profitable.",
+      "prompt": "Explain the investing lesson 'A high P/E needs a growth explanation', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Valuation",
-      "title": "Watch the gap between promise and profits",
-      "question": "What if a growth company does not deliver expected earnings?",
-      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
-      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Use both good and bad evidence",
+      "question": "What would invalidate a bullish company story?",
+      "selfCheck": "Track earnings, dilution, execution, competitive threats and demand changes alongside positive news. A thesis needs an explicit failure condition.",
+      "prompt": "Explain the investing lesson 'Use both good and bad evidence', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
