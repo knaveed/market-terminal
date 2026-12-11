@@ -1,45 +1,45 @@
 {
-  "date": "Dec 10, 2026 · Week 5 / Day 3 · Cross-functional change management",
+  "date": "Dec 11, 2026 · Week 5 / Day 4 · Cross-functional conflict resolution",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 5 / Day 3 · Change impact mapping",
-      "title": "Own the ripple effect",
-      "question": "A package escape ECO changes PCIe via geometry. Who must reassess the system before freeze?",
-      "selfCheck": "Trace affected loss, crosstalk and return-path assumptions. Name evidence owners and an integration owner; reopen affected signoff items.",
-      "prompt": "Coach me through a package ECO impact map; challenge my missing dependencies and ownership assignments."
+      "topic": "Week 5 / Day 4 · Shared success criteria",
+      "title": "Win the product, not the metric",
+      "question": "SI wants a PCIe retimer; power wants lower watts. What shared outcome should govern the choice?",
+      "selfCheck": "Agree on link reliability, power and thermal limits before comparing options. Name the system decision owner.",
+      "prompt": "Coach me through a retimer tradeoff with SI, power and thermal leads; build a shared scorecard."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 5 / Day 3 · Cross-team change control",
-      "title": "No silent model swaps",
-      "question": "A revised silicon load model shifts PDN resonance. How do you secure agreement on the new baseline?",
-      "selfCheck": "Bring power, silicon and validation leads together around a versioned model and impact summary. Agree on retest scope and acceptance owners.",
-      "prompt": "Role-play three functional leads; negotiate a change notice and joint PDN acceptance plan."
+      "topic": "Week 5 / Day 4 · Conflict resolution",
+      "title": "Turn positions into constraints",
+      "question": "Layout rejects a crosstalk spacing request because routing is full. How do you find agreement?",
+      "selfCheck": "Ask which constraints are hard and which are flexible. Compare feasible alternatives against agreed SI and layout criteria.",
+      "prompt": "Role-play a resistant layout lead; help me negotiate two feasible routing alternatives without authority."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 5 / Day 3 · Risk-based revalidation",
-      "title": "Retest what changed",
-      "question": "A connector ECO invalidates some EM/TDR evidence two days before release. How do you allocate scarce lab time?",
-      "selfCheck": "Map changed assumptions to required tests and prioritize gate blockers. Reuse evidence only when its applicability is demonstrated.",
-      "prompt": "Give me a connector ECO test matrix and limited bench capacity; challenge my retest priorities."
+      "topic": "Week 5 / Day 4 · Shared resource negotiation",
+      "title": "Buy down the biggest risk",
+      "question": "PDN resonance and EM/TDR mismatch compete for one lab slot. How do you negotiate priority?",
+      "selfCheck": "Rank tests by gate impact, uncertainty reduction and readiness. Agree on displaced work, its owner and the next slot.",
+      "prompt": "Give me a timed lab allocation exercise with competing leads; challenge my ranking and fallback."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 5 / Day 3 · Cascading risk updates",
-      "title": "Flag the second-order risk",
-      "question": "A firmware preset change improves PCIe eye margin but may increase power demand. Brief architecture in 20 seconds.",
-      "selfCheck": "Lead with system exposure, measured improvement and unverified power impact. Request a joint validation owner and decision deadline.",
-      "prompt": "Act as architecture director; critique my concise update and challenge my uncertainty calibration."
+      "topic": "Week 5 / Day 4 · Neutral decision brief",
+      "title": "Escalate the choice, not the conflict",
+      "question": "Package and PCB leads disagree on who should spend PCIe loss reserve. Brief architecture in 20 seconds.",
+      "selfCheck": "State system exposure, agreed facts and disputed assumptions. Recommend an allocation and request a decision by the freeze deadline.",
+      "prompt": "Act as architecture director; critique my neutral 20-second brief and challenge my confidence."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 5 / Day 3 · Weeks 1–4 spiral review",
-      "title": "Reopen the right gate",
-      "question": "A late decap relocation changes PDN and crosstalk predictions. Layout wants to retain prior approval. Lead the decision.",
-      "selfCheck": "Identify invalidated evidence, negotiate retest capacity and recommend hold or proceed against agreed criteria. Record authority, owners and checkpoint.",
-      "prompt": "Run a mock ECO review; score my risk visibility, influence, tradeoffs, bottleneck management and signoff integrity."
+      "topic": "Week 5 / Day 4 · Weeks 1–4 spiral review",
+      "title": "Consensus is not signoff",
+      "question": "All leads favor a PDN ECO, but crosstalk evidence is missing. How do you close the review?",
+      "selfCheck": "Separate agreement on the option from release approval. Name evidence owners, test capacity, hold criteria and the authorized decision maker.",
+      "prompt": "Run a mock release board; score my risk framing, influence, tradeoffs, flow and signoff integrity."
     }
   ]
 }
