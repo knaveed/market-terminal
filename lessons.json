@@ -1,22 +1,22 @@
 {
-  "date": "Dec 11, 2026",
-  "selectionReason": "Dec 10 broad selloff: distinguish price declines from deteriorating business value. https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8",
+  "date": "Dec 12, 2026",
+  "selectionReason": "Dec 11 rebound after Thursday selloff; distinguish price moves from earnings evidence. https://apnews.com/article/c7c4583ff8491399ed73805531756146",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Thesis",
-      "title": "The thesis must survive daily gyrations",
-      "question": "What makes a thesis stronger than a daily price move?",
-      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
-      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Annotate price and volume with the news",
+      "question": "How do you separate a catalyst from noise?",
+      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
+      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
-      "topic": "Market",
-      "title": "Bear markets create opportunities—and traps",
-      "question": "What distinguishes a discount from a value trap?",
-      "selfCheck": "Prioritize financially sound companies with durable products and credible technology roadmaps; lower price alone is not enough.",
-      "prompt": "Explain the investing lesson 'Bear markets create opportunities—and traps', with a practical example, limits and what evidence would falsify it."
+      "topic": "Valuation",
+      "title": "Watch the gap between promise and profits",
+      "question": "What if a growth company does not deliver expected earnings?",
+      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
+      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
