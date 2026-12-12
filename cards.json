@@ -1,746 +1,217 @@
 {
-  "date": "Dec 11, 2026",
+  "date": "Dec 12, 2026",
   "cards": [
     {
       "category": "MARKET",
-      "topic": "Macro · Dec 10 close",
-      "title": "Inflation triggers broad selling",
-      "question": "What would stabilize the market?",
-      "selfCheck": "Inflation remains sticky: November CPI +3.7% YoY; further rate increases threaten valuations. Next inflation release and Fed guidance.\nBroad risk reduction: S&P −2.9%; Nasdaq −3%; nearly 95% of S&P stocks fell. Market breadth and volatility.\nAI demand diverges: Broadcom +2% despite technology selling; earnings can outweigh sector pressure. Binding orders and realized earnings.",
-      "prompt": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8 https://portfolio-terminal.com/markets/stock-market-close/december-10-2026 https://www.schwab.com/learn/story/stock-market-update-open",
+      "topic": "Market drivers",
+      "title": "Relief is not a reset",
+      "question": "What changes the earnings outlook?",
+      "selfCheck": "Oil falls: Dec 11 Brent fell 6%; cheaper fuel can ease costs.\nRates remain a hurdle: Dec 10 CPI rose 3.7% YoY; financing remains expensive.",
+      "prompt": "Investigate causal evidence and next tests. https://apnews.com/article/c7c4583ff8491399ed73805531756146 https://www.fidelity.com/news/article/us-markets/202612100907RTRSNEWSCOMBINED_L4N47L0WO_1 Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Sessions 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "macro",
         "items": [
           {
-            "title": "Inflation remains sticky",
-            "why": "November CPI +3.7% YoY; further rate increases threaten valuations.",
-            "watch": "Next inflation release and Fed guidance."
+            "title": "Oil falls",
+            "why": "Dec 11 Brent fell 6%; cheaper fuel can ease costs.",
+            "watch": "Oil and next inflation print"
           },
           {
-            "title": "Broad risk reduction",
-            "why": "S&P −2.9%; Nasdaq −3%; nearly 95% of S&P stocks fell.",
-            "watch": "Market breadth and volatility."
-          },
-          {
-            "title": "AI demand diverges",
-            "why": "Broadcom +2% despite technology selling; earnings can outweigh sector pressure.",
-            "watch": "Binding orders and realized earnings."
+            "title": "Rates remain a hurdle",
+            "why": "Dec 10 CPI rose 3.7% YoY; financing remains expensive.",
+            "watch": "Next inflation and rate guidance"
           }
         ],
-        "note": "Separate business resilience from market-wide repricing."
+        "note": "A rebound does not erase financing risk."
       }
     },
     {
       "category": "MARKET",
       "topic": "Sector inflections",
-      "title": "Defensive relative strength amid losses",
-      "question": "No S&P sector gained yesterday",
-      "selfCheck": "Staples · relative resilience: −1.62% vs S&P −2.91%; essential demand may cushion slowdown (inference). Volume growth and sustained relative strength.\nOptical switching · demand signal: Lumentum reported major optical purchase commitments; not a sector price rally. Shipments and revenue conversion.\nTechnology · headwind: −4.15%; high inflation and AI financing concerns. Customer capex and earnings.\nMaterials · headwind: −3.92%; slower growth could reduce industrial demand (inference). Industrial orders and volumes.",
-      "prompt": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8 https://portfolio-terminal.com/markets/stock-market-close/december-10-2026 https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite_ex991xq1fy27.htm",
+      "title": "Demand meets financing risk",
+      "question": "What changes the earnings outlook?",
+      "selfCheck": "Satellite intelligence · emerging: Gen-3 pilots convert into paid subscriptions.\nCustom AI silicon · accelerating: More customer designs can raise chip sales.\nCapital costs · headwind: High inflation threatens project returns.",
+      "prompt": "Investigate causal evidence and next tests. https://blacksky.com/press-releases/blacksky-reports-third-quarter-2026-results/ https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm https://www.fidelity.com/news/article/us-markets/202612100907RTRSNEWSCOMBINED_L4N47L0WO_1 Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Sessions 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "sectors",
         "items": [
           {
-            "title": "Staples · relative resilience",
-            "direction": "up",
-            "why": "−1.62% vs S&P −2.91%; essential demand may cushion slowdown (inference).",
-            "clue": "Dec 10 relative performance; earlier causal seed unknown.",
-            "watch": "Volume growth and sustained relative strength.",
-            "tickers": "XLP"
+            "title": "Satellite intelligence · emerging",
+            "why": "Gen-3 pilots convert into paid subscriptions.",
+            "clue": "Nov 5 BlackSky results",
+            "watch": "Repeat contracts and service revenue",
+            "tickers": "BKSY",
+            "direction": "up"
           },
           {
-            "title": "Optical switching · demand signal",
-            "direction": "up",
-            "why": "Lumentum reported major optical purchase commitments; not a sector price rally.",
-            "clue": "Nov 2 second major NPO/CPO win.",
-            "watch": "Shipments and revenue conversion.",
-            "tickers": "LITE · COHR"
+            "title": "Custom AI silicon · accelerating",
+            "why": "More customer designs can raise chip sales.",
+            "clue": "Dec 9 Broadcom outlook",
+            "watch": "$26B Q1 AI revenue",
+            "tickers": "AVGO",
+            "direction": "up"
           },
           {
-            "title": "Technology · headwind",
-            "direction": "down",
-            "why": "−4.15%; high inflation and AI financing concerns.",
-            "clue": "Dec 10 inflation release and selloff.",
-            "watch": "Customer capex and earnings.",
-            "tickers": "XLK · SOXX"
-          },
-          {
-            "title": "Materials · headwind",
-            "direction": "down",
-            "why": "−3.92%; slower growth could reduce industrial demand (inference).",
-            "clue": "Dec 10 broad selloff; earlier seed unverified.",
-            "watch": "Industrial orders and volumes.",
-            "tickers": "XLB"
+            "title": "Capital costs · headwind",
+            "why": "High inflation threatens project returns.",
+            "clue": "Dec 10 CPI",
+            "watch": "Project delays and financing costs",
+            "direction": "down"
           }
         ],
-        "note": "Relative strength can coexist with absolute losses."
+        "note": "Separate paid demand from market relief."
       }
     },
     {
       "category": "COMPANY",
-      "topic": "Optical infrastructure · Emerging opportunity",
-      "title": "Lumentum (LITE)",
-      "question": "Optical switching could become a multibillion-dollar revenue stream",
-      "selfCheck": "Lasers · Photonics · Optical circuit switches\nOptical switching could become a multibillion-dollar revenue stream\nAI network architectures may shift spending toward optical switches; customer identity unverified\nNov 2 management: optical switching demand visibility expanded\nCommitments are not realized sales · valuation unverified\nQ2 $1.575–1.625B sales · 45–46% adjusted operating margin",
-      "prompt": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite_ex991xq1fy27.htm; provisional score 8: specificity 2, outlook 2, demand 2, commitments 2, change in confidence 0 (not independently established). Four-month coverage incomplete; valuation unverified. Test next measurable catalyst.",
-      "slide": 1,
+      "topic": "Space · Emerging opportunity",
+      "title": "BlackSky (BKSY)",
+      "question": "Can Gen-3 pilots become recurring intelligence sales?",
+      "selfCheck": "• Known for: Satellite imagery and intelligence.\n• What's new: Nov 5 Gen-3 pilot conversions; Dec 1 NRO expansion.\n• Readthrough: Nov 5 HEO renewal confirms paid demand.\n• Management: Nov 5 CEO cited Gen-3 growth; score N/A.\n• Expectations: Consensus and valuation unavailable.\n• Watch: Repeat contracts, service revenue and capex.",
+      "prompt": "Research the next 2–6 months. https://blacksky.com/press-releases/blacksky-reports-third-quarter-2026-results/ https://blacksky.com/company/news/ Score N/A: incomplete four-month coverage; specificity and demand evident but comparable confidence, commitments and outlook history incomplete. Can Gen-3 pilots become recurring intelligence sales? Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Sessions 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "dashboard": {
-        "basics": "Lasers · Photonics · Optical circuit switches",
-        "catalyst": "Optical switching could become a multibillion-dollar revenue stream",
+        "basics": "Satellite imagery and intelligence subscriptions",
+        "catalyst": "Gen-3 pilots convert into seven-figure contracts",
         "metrics": [
           {
-            "value": "$1.26B",
-            "label": "Q1 revenue"
+            "value": "$42.8M",
+            "label": "Q3 revenue"
           },
           {
-            "value": "$5B+",
-            "label": "Second NPO/CPO win commitments"
+            "value": "$12.8M",
+            "label": "Adjusted EBITDA"
           },
           {
-            "value": "8/10",
-            "label": "Provisional · trend N/A"
+            "value": "N/A",
+            "label": "Management · insufficient evidence"
           }
         ],
-        "network": "AI network architectures may shift spending toward optical switches; customer identity unverified",
-        "quote": "Nov 2 management: optical switching demand visibility expanded",
-        "scale": "Commitments are not realized sales · valuation unverified",
-        "target": "Q2 $1.575–1.625B sales · 45–46% adjusted operating margin",
+        "network": "Nov 5: HEO pilot led to seven-figure renewal (confirmed).",
+        "quote": "Nov 5 · CEO O’Toole cited Gen-3 demand and margin growth.",
+        "scale": "Capex $15.4M exceeded Q3 adjusted EBITDA; valuation unavailable.",
+        "target": "Next quarterly report: Gen-3 service revenue and repeat orders.",
+        "heatmapTicker": "ARKX"
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Management",
+      "title": "BlackSky (BKSY)",
+      "question": "What has management actually established?",
+      "selfCheck": "Nov 5 · CEO O’Toole cited Gen-3 demand and margin growth.\nFour-month coverage incomplete; derivative gains affect net income; capex exceeds adjusted EBITDA.",
+      "prompt": "Review Aug 12–Dec 12 CEO/CFO statements and score five dimensions 0–2 only with evidence. https://blacksky.com/press-releases/blacksky-reports-third-quarter-2026-results/ https://blacksky.com/company/news/ Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Sessions 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "detail": {
+        "kind": "management",
+        "rows": [
+          [
+            "Nov 5",
+            "CEO O’Toole: Gen-3 demand and margins improved",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        ],
+        "note": "Four-month coverage incomplete; derivative gains affect net income; capex exceeds adjusted EBITDA."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Baskets",
+      "title": "BlackSky (BKSY)",
+      "question": "Which exposures have similar economics?",
+      "selfCheck": "PL · SATL\nSPIR · SIDU · RDW\nRKLB · MDA\nChart unavailable; classifications provisional.",
+      "prompt": "Validate listings, size, exposure and fixed-weight returns before interpreting these provisional proxies. https://blacksky.com/press-releases/blacksky-reports-third-quarter-2026-results/ https://blacksky.com/company/news/ Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Sessions 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "detail": {
+        "kind": "peers",
+        "peers": [
+          "PL · SATL",
+          "SPIR · SIDU · RDW",
+          "RKLB · MDA"
+        ],
+        "insights": [],
+        "note": "Chart unavailable; provisional exposure proxies, not verified comparable-size baskets."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Semiconductors · Coverage expansion",
+      "title": "Broadcom (AVGO)",
+      "question": "Can custom AI chip production exceed the new outlook?",
+      "selfCheck": "• Known for: Custom silicon, networking, software.\n• What's new: Dec 9 FY27 AI outlook raised to $125B.\n• Readthrough: Dec 9 Reuters cites Google supply deal; future volumes uncertain.\n• Management: Dec 9 CEO/CFO gave Q1 targets; score N/A.\n• Expectations: Q1 sales guide $38.7B vs $37.21B consensus; valuation unavailable.\n• Watch: AI shipments, supply limits, margins.",
+      "prompt": "Research the next 2–6 months. https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/ Score N/A: incomplete four-month coverage; specificity and demand evident but comparable confidence, commitments and outlook history incomplete. Can custom AI chip production exceed the new outlook? Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Sessions 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "dashboard": {
+        "basics": "Custom chips, networking and infrastructure software",
+        "catalyst": "FY27 AI chip outlook rises to $125B",
+        "metrics": [
+          {
+            "value": "$35.4B",
+            "label": "Q4 revenue"
+          },
+          {
+            "value": "$22.3B",
+            "label": "Q4 AI chip revenue"
+          },
+          {
+            "value": "N/A",
+            "label": "Management · insufficient evidence"
+          }
+        ],
+        "network": "Dec 9: Google supply agreement supports demand; incremental sales uncertain.",
+        "quote": "Dec 9 · CEO Tan expects $26B Q1 AI semiconductor revenue.",
+        "scale": "Q1 guide $38.7B vs $37.21B consensus; concentration risk.",
+        "target": "Q1 results: $26B AI sales and 66% adjusted operating margin.",
         "heatmapTicker": "SOXX"
       }
     },
     {
       "category": "COMPANY",
-      "topic": "Management conviction",
-      "title": "Lumentum (LITE)",
-      "question": "Available evidence · four-month review incomplete",
-      "selfCheck": "Nov 2 · Management: second major near-chip/co-packaged optics win · 8 · ↑ · ↑↑\nNov 2 · Management: optical switching could generate billions annually · 7 · → · ↑↑\nNov 2 · Management: Q2 sales midpoint $1.6B · 8 · ↑ · ↑",
-      "prompt": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite_ex991xq1fy27.htm",
+      "topic": "Management",
+      "title": "Broadcom (AVGO)",
+      "question": "What has management actually established?",
+      "selfCheck": "Dec 9 · CEO Tan expects $26B Q1 AI semiconductor revenue.\nFour-month comparable statements incomplete; customer concentration and supply constraints.",
+      "prompt": "Review Aug 12–Dec 12 CEO/CFO statements and score five dimensions 0–2 only with evidence. https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/ Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Sessions 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "management",
         "rows": [
           [
-            "Nov 2",
-            "Management: second major near-chip/co-packaged optics win",
-            8,
-            "↑",
-            "↑↑"
+            "Dec 9",
+            "CEO Tan: Q1 AI chip revenue target $26B",
+            "N/A",
+            "N/A",
+            "N/A"
           ],
           [
-            "Nov 2",
-            "Management: optical switching could generate billions annually",
-            7,
-            "→",
-            "↑↑"
-          ],
-          [
-            "Nov 2",
-            "Management: Q2 sales midpoint $1.6B",
-            8,
-            "↑",
-            "↑"
+            "Dec 9",
+            "CFO Thuener: Q1 revenue $38.7B, adjusted margin 66%",
+            "N/A",
+            "N/A",
+            "N/A"
           ]
         ],
-        "note": "Paraphrases; subjective potential impact. Scores provisional; prior confidence change unverified."
+        "note": "Four-month comparable statements incomplete; customer concentration and supply constraints."
       }
     },
     {
       "category": "COMPANY",
-      "topic": "Investment alternatives",
-      "title": "Lumentum (LITE)",
-      "question": "Two-month performance · equal starting weights",
-      "selfCheck": "COHR · CIEN\nAAOI · POET · CRDO\nAVGO · MRVL\nAll four declined\nDisruptors ahead of High risk by 26.6 pp\nLITE -44.5% vs peers -29.6%",
-      "prompt": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite_ex991xq1fy27.htm; Google Finance closes.",
+      "topic": "Baskets",
+      "title": "Broadcom (AVGO)",
+      "question": "Which exposures have similar economics?",
+      "selfCheck": "MRVL · NVDA\nALAB · CRDO · AIP\nAMD · INTC\nChart unavailable: complete aligned prices and size checks not established.",
+      "prompt": "Validate listings, size, exposure and fixed-weight returns before interpreting these provisional proxies. https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/ Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Sessions 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "peers",
         "peers": [
-          "COHR · CIEN",
-          "AAOI · POET · CRDO",
-          "AVGO · MRVL"
+          "MRVL · NVDA",
+          "ALAB · CRDO · AIP",
+          "AMD · INTC"
         ],
-        "note": "Candidate exposure proxies; size and displacement unverified. Google Finance daily closes; equal starting weights.",
-        "chart": {
-          "dates": [
-            "2026-10-12",
-            "2026-10-13",
-            "2026-10-14",
-            "2026-10-15",
-            "2026-10-16",
-            "2026-10-19",
-            "2026-10-20",
-            "2026-10-21",
-            "2026-10-22",
-            "2026-10-23",
-            "2026-10-26",
-            "2026-10-27",
-            "2026-10-28",
-            "2026-10-29",
-            "2026-10-30",
-            "2026-11-02",
-            "2026-11-03",
-            "2026-11-04",
-            "2026-11-05",
-            "2026-11-06",
-            "2026-11-09",
-            "2026-11-10",
-            "2026-11-11",
-            "2026-11-12",
-            "2026-11-13",
-            "2026-11-16",
-            "2026-11-17",
-            "2026-11-18",
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25",
-            "2026-11-27",
-            "2026-11-30",
-            "2026-12-01",
-            "2026-12-02",
-            "2026-12-03",
-            "2026-12-04",
-            "2026-12-07",
-            "2026-12-08",
-            "2026-12-09",
-            "2026-12-10"
-          ],
-          "series": [
-            {
-              "name": "LITE",
-              "values": [
-                0,
-                -0.75,
-                -9.95,
-                -12.65,
-                -17.21,
-                -16.16,
-                -17.37,
-                -14.54,
-                -24.4,
-                -24.03,
-                -17.81,
-                -12.98,
-                -8.18,
-                -7.62,
-                -15.54,
-                -31.24,
-                -31.67,
-                -37.04,
-                -48.79,
-                -45.89,
-                -40.11,
-                -41.17,
-                -34.9,
-                -37.25,
-                -40.06,
-                -45.15,
-                -43.74,
-                -44.64,
-                -46.24,
-                -53.73,
-                -45.31,
-                -51.06,
-                -52.12,
-                -48.2,
-                -44.67,
-                -41.7,
-                -41,
-                -38.45,
-                -41.95,
-                -44.52,
-                -44.02,
-                -41.47,
-                -44.49
-              ]
-            },
-            {
-              "name": "Competitors",
-              "values": [
-                0,
-                -0.23,
-                -9.89,
-                -12.48,
-                -18.49,
-                -17.23,
-                -17.54,
-                -14.16,
-                -24.09,
-                -24.13,
-                -20.08,
-                -15.72,
-                -13.57,
-                -15.68,
-                -23.89,
-                -30.19,
-                -26.93,
-                -32.52,
-                -42.04,
-                -36.48,
-                -27.66,
-                -29.14,
-                -22.74,
-                -23.42,
-                -27.5,
-                -32.89,
-                -30.7,
-                -30.14,
-                -30.26,
-                -38.56,
-                -29.85,
-                -36.39,
-                -35.97,
-                -29.47,
-                -23.75,
-                -17.29,
-                -18.79,
-                -16.9,
-                -23.27,
-                -25.14,
-                -27.43,
-                -25.58,
-                -29.64
-              ]
-            },
-            {
-              "name": "High risk",
-              "values": [
-                0,
-                -1.85,
-                -11.34,
-                -11.4,
-                -18.58,
-                -16.72,
-                -17.21,
-                -14.66,
-                -22.73,
-                -24.81,
-                -23.17,
-                -17.15,
-                -13.58,
-                -16.92,
-                -25.04,
-                -31.11,
-                -27.31,
-                -32.34,
-                -43.68,
-                -37.04,
-                -33.34,
-                -36.09,
-                -28.97,
-                -32.21,
-                -34.98,
-                -40.78,
-                -41.58,
-                -43.99,
-                -46.23,
-                -54.74,
-                -46.37,
-                -51,
-                -51.4,
-                -47.11,
-                -45.07,
-                -42.52,
-                -42.72,
-                -41.97,
-                -47.67,
-                -52.01,
-                -53.5,
-                -51.04,
-                -53.86
-              ]
-            },
-            {
-              "name": "Disruptors",
-              "values": [
-                0,
-                0.9,
-                -5.07,
-                -6.1,
-                -10.81,
-                -8.25,
-                -7.65,
-                -6.35,
-                -12.41,
-                -11.68,
-                -9.64,
-                -5.94,
-                -3.08,
-                -10.31,
-                -17.1,
-                -22.34,
-                -20.84,
-                -24.07,
-                -33.79,
-                -32.05,
-                -25.89,
-                -24.17,
-                -19.59,
-                -17.71,
-                -21.61,
-                -25.67,
-                -23.88,
-                -22.72,
-                -25.1,
-                -34.1,
-                -28.58,
-                -32.82,
-                -32.97,
-                -29.55,
-                -27.03,
-                -22.91,
-                -23.08,
-                -21.14,
-                -26.72,
-                -28.68,
-                -28.41,
-                -26.47,
-                -27.22
-              ]
-            }
-          ]
-        },
-        "insights": [
-          "All four declined",
-          "Disruptors ahead of High risk by 26.6 pp",
-          "LITE -44.5% vs peers -29.6%"
-        ]
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Cybersecurity · Coverage expansion",
-      "title": "Rubrik (RBRK)",
-      "question": "AI-agent security extends the recurring recovery business",
-      "selfCheck": "Data recovery · Identity resilience · AI security\nAI-agent security extends the recurring recovery business\nNov 30 disclosed expanded CrowdStrike identity recovery partnership\nNov 30 CEO: enterprise AI adoption expands security opportunity\nGAAP loss $0.23/share · gross margin down · AI revenue unquantified\nFY27 ARR $1.900–1.904B · paid agent adoption",
-      "prompt": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://ir.rubrik.com/financials/quarterly-results/ https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-third-quarter-fiscal-year-2027-financial-results; provisional score 8: specificity 2, outlook 2, demand 2, commitments 2, change in confidence 0 (not independently established). Four-month coverage incomplete; valuation unverified. Test next measurable catalyst.",
-      "slide": 1,
-      "dashboard": {
-        "basics": "Data recovery · Identity resilience · AI security",
-        "catalyst": "AI-agent security extends the recurring recovery business",
-        "metrics": [
-          {
-            "value": "+32%",
-            "label": "Q3 subscription ARR growth",
-            "tone": "up"
-          },
-          {
-            "value": "21%",
-            "label": "Free cash flow margin"
-          },
-          {
-            "value": "8/10",
-            "label": "Provisional · trend N/A"
-          }
-        ],
-        "network": "Nov 30 disclosed expanded CrowdStrike identity recovery partnership",
-        "quote": "Nov 30 CEO: enterprise AI adoption expands security opportunity",
-        "scale": "GAAP loss $0.23/share · gross margin down · AI revenue unquantified",
-        "target": "FY27 ARR $1.900–1.904B · paid agent adoption",
-        "heatmapTicker": "CIBR"
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Management conviction",
-      "title": "Rubrik (RBRK)",
-      "question": "Available evidence · four-month review incomplete",
-      "selfCheck": "Nov 30 · CEO: enterprises increasingly choose Rubrik as AI adoption grows · 7 · ↑ · ↑\nNov 30 · CFO: raised FY outlook after ARR growth and $96M FCF · 8 · ↑ · ↑\nNov 30 · CEO: AI agents introduce new security risks · 6 · → · ↑",
-      "prompt": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://ir.rubrik.com/financials/quarterly-results/ https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-third-quarter-fiscal-year-2027-financial-results",
-      "detail": {
-        "kind": "management",
-        "rows": [
-          [
-            "Nov 30",
-            "CEO: enterprises increasingly choose Rubrik as AI adoption grows",
-            7,
-            "↑",
-            "↑"
-          ],
-          [
-            "Nov 30",
-            "CFO: raised FY outlook after ARR growth and $96M FCF",
-            8,
-            "↑",
-            "↑"
-          ],
-          [
-            "Nov 30",
-            "CEO: AI agents introduce new security risks",
-            6,
-            "→",
-            "↑"
-          ]
-        ],
-        "note": "Paraphrases; subjective potential impact. Scores provisional; prior confidence change unverified."
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Investment alternatives",
-      "title": "Rubrik (RBRK)",
-      "question": "Two-month performance · equal starting weights",
-      "selfCheck": "CVLT · IBM\nS · TENB · OKTA\nMSFT · PANW\nMixed basket directions\nCompetitors ahead of RBRK by 28.0 pp\nRBRK -12.4% vs peers 15.6%",
-      "prompt": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://ir.rubrik.com/financials/quarterly-results/ https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-third-quarter-fiscal-year-2027-financial-results; Google Finance closes.",
-      "detail": {
-        "kind": "peers",
-        "peers": [
-          "CVLT · IBM",
-          "S · TENB · OKTA",
-          "MSFT · PANW"
-        ],
-        "note": "Candidate exposure proxies; size and displacement unverified. Google Finance daily closes; equal starting weights.",
-        "chart": {
-          "dates": [
-            "2026-10-12",
-            "2026-10-13",
-            "2026-10-14",
-            "2026-10-15",
-            "2026-10-16",
-            "2026-10-19",
-            "2026-10-20",
-            "2026-10-21",
-            "2026-10-22",
-            "2026-10-23",
-            "2026-10-26",
-            "2026-10-27",
-            "2026-10-28",
-            "2026-10-29",
-            "2026-10-30",
-            "2026-11-02",
-            "2026-11-03",
-            "2026-11-04",
-            "2026-11-05",
-            "2026-11-06",
-            "2026-11-09",
-            "2026-11-10",
-            "2026-11-11",
-            "2026-11-12",
-            "2026-11-13",
-            "2026-11-16",
-            "2026-11-17",
-            "2026-11-18",
-            "2026-11-19",
-            "2026-11-20",
-            "2026-11-23",
-            "2026-11-24",
-            "2026-11-25",
-            "2026-11-27",
-            "2026-11-30",
-            "2026-12-01",
-            "2026-12-02",
-            "2026-12-03",
-            "2026-12-04",
-            "2026-12-07",
-            "2026-12-08",
-            "2026-12-09",
-            "2026-12-10"
-          ],
-          "series": [
-            {
-              "name": "RBRK",
-              "values": [
-                0,
-                -1.28,
-                -5.09,
-                -1.16,
-                -6.33,
-                -5.5,
-                -4.52,
-                0.31,
-                0.62,
-                7.27,
-                11.16,
-                13.11,
-                13.32,
-                11.35,
-                3.45,
-                -4.45,
-                -2.92,
-                -0.85,
-                -11.89,
-                -11.88,
-                -7.32,
-                -8.89,
-                -8.96,
-                -8.02,
-                -8.44,
-                -11.65,
-                -16.11,
-                -8.34,
-                -4.54,
-                -11.07,
-                -5.28,
-                -7.82,
-                -10.03,
-                -5.7,
-                -2.73,
-                -15.97,
-                -15,
-                -1.06,
-                2.2,
-                -7.95,
-                -0.18,
-                -8.7,
-                -12.37
-              ]
-            },
-            {
-              "name": "Competitors",
-              "values": [
-                0,
-                1.95,
-                -0.15,
-                2.7,
-                -0.89,
-                1.23,
-                3.44,
-                8.01,
-                9.53,
-                10.35,
-                9.8,
-                10.65,
-                9.34,
-                12.11,
-                9.92,
-                6.41,
-                6.88,
-                8.29,
-                5.15,
-                4.92,
-                7.69,
-                8.02,
-                8.33,
-                7.36,
-                3.37,
-                0.87,
-                -3.39,
-                -1.09,
-                -1.66,
-                -3.62,
-                0.14,
-                1.37,
-                4.19,
-                7.7,
-                7.03,
-                6.86,
-                7.87,
-                16.64,
-                17.61,
-                15.05,
-                20.85,
-                18.3,
-                15.62
-              ]
-            },
-            {
-              "name": "High risk",
-              "values": [
-                0,
-                -1.8,
-                -8.08,
-                -6.88,
-                -14.06,
-                -12.09,
-                -11.07,
-                -6.54,
-                -6.88,
-                -1.09,
-                4.84,
-                6.28,
-                5.76,
-                8.3,
-                4.73,
-                -3.98,
-                -3.68,
-                -2.74,
-                -10.94,
-                -12.51,
-                -7.68,
-                -9.08,
-                -7.26,
-                -10.69,
-                -10.99,
-                -11.78,
-                -15.35,
-                -4.44,
-                -2.4,
-                -7.8,
-                -0.45,
-                -2.76,
-                -1.72,
-                1.92,
-                5.34,
-                3.7,
-                4.96,
-                14.37,
-                20.83,
-                16.81,
-                23.6,
-                17.53,
-                13.88
-              ]
-            },
-            {
-              "name": "Disruptors",
-              "values": [
-                0,
-                -0.63,
-                -4.25,
-                -4.31,
-                -8.77,
-                -7.75,
-                -8.73,
-                -7.76,
-                -7.91,
-                -4.42,
-                -2.45,
-                -1.17,
-                -2.09,
-                -3.9,
-                -6.48,
-                -9.6,
-                -8.5,
-                -5.55,
-                -11.52,
-                -12.12,
-                -8.66,
-                -10.33,
-                -10.44,
-                -11.73,
-                -11.7,
-                -13,
-                -14.93,
-                -10.95,
-                -9.17,
-                -12.72,
-                -10.74,
-                -10.45,
-                -10.64,
-                -9.03,
-                -4.97,
-                -6.84,
-                -5.88,
-                0.35,
-                -0.65,
-                -1.28,
-                2.39,
-                -1.25,
-                -4.83
-              ]
-            }
-          ]
-        },
-        "insights": [
-          "Mixed basket directions",
-          "Competitors ahead of RBRK by 28.0 pp",
-          "RBRK -12.4% vs peers 15.6%"
-        ]
+        "insights": [],
+        "note": "Chart unavailable; provisional exposure proxies, not verified comparable-size baskets."
       }
     }
   ],
   "heatmap": {
     "dates": [
-      "11/27",
       "11/30",
       "12/01",
       "12/02",
@@ -749,15 +220,15 @@
       "12/07",
       "12/08",
       "12/09",
-      "12/10"
+      "12/10",
+      "12/11"
     ],
-    "method": "Daily ETF return minus SPY (pp); SPY absolute. Price proxy only.",
+    "method": "Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null.",
     "rows": [
       {
         "name": "Cybersecurity",
         "ticker": "CIBR",
         "values": [
-          1.29,
           3.07,
           -0.73,
           0.92,
@@ -766,14 +237,14 @@
           -2.48,
           4.11,
           -2.68,
-          -0.15
+          -0.15,
+          -0.38
         ]
       },
       {
         "name": "Semiconductors",
         "ticker": "SOXX",
         "values": [
-          3.44,
           1.94,
           4.2,
           -2.53,
@@ -782,14 +253,14 @@
           -3.22,
           -1.14,
           3.46,
-          -2.09
+          -2.09,
+          3.64
         ]
       },
       {
         "name": "EV / Autonomy",
         "ticker": "DRIV",
         "values": [
-          1.8,
           1.25,
           1.14,
           -1.45,
@@ -798,14 +269,14 @@
           -1.75,
           -0.79,
           0.98,
-          0.09
+          0.09,
+          1.34
         ]
       },
       {
         "name": "Space / Defense",
         "ticker": "ARKX",
         "values": [
-          6.52,
           0.98,
           2.23,
           0.24,
@@ -814,14 +285,14 @@
           -2.06,
           -1.78,
           5.56,
-          2.29
+          2.29,
+          -0.9
         ]
       },
       {
         "name": "Broad market",
         "ticker": "SPY",
         "values": [
-          1.67,
           0.58,
           0.84,
           -0.03,
@@ -830,7 +301,8 @@
           -0.95,
           0.45,
           0.05,
-          -2.93
+          -2.93,
+          0.25
         ]
       }
     ],
