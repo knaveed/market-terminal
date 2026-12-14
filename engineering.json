@@ -1,45 +1,45 @@
 {
-  "date": "Dec 13, 2026 · Week 5 / Day 6 · Cross-functional risk closure",
+  "date": "Dec 14, 2026 · Week 5 / Day 7 · Cross-functional ownership synthesis",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 5 / Day 6 · Closure accountability",
-      "title": "No orphan risks",
-      "question": "A PCIe margin deficit spans package loss and firmware equalization; neither lead owns closure. What do you do?",
-      "selfCheck": "Secure one integration owner and named evidence owners with dates. Track the link-level risk until verified closure, not until tasks are assigned.",
-      "prompt": "Coach me to build a closure ledger for a PCIe risk with three teams; challenge gaps in accountability."
+      "topic": "Week 5 / Day 7 · System ownership synthesis",
+      "title": "One system, one baseline",
+      "question": "Package ECO and firmware changes both affect PCIe margin. What must be true before integrated approval?",
+      "selfCheck": "Reconcile versions, shared margin allocations and operating corners. Assign one integration owner and reopen evidence invalidated by either change.",
+      "prompt": "Give me a mixed-revision PCIe case; grade my interface contract and evidence ownership."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 5 / Day 6 · Commitment negotiation",
-      "title": "Get a real commitment",
-      "question": "The silicon team cannot promise a PDN load model before layout freeze. How do you negotiate a credible commitment?",
-      "selfCheck": "Ask for a bounded interim model, delivery owner and date. Agree on reversible work and a trigger to reopen layout if the envelope changes.",
-      "prompt": "Role-play a silicon lead with competing deadlines; help me negotiate a commitment and fallback without authority."
+      "topic": "Week 5 / Day 7 · Cross-functional negotiation",
+      "title": "Agree on the proof",
+      "question": "EM and TDR disagree; lab and modeling leads defend their results. How do you break the deadlock?",
+      "selfCheck": "Agree on competing hypotheses and a discriminating test with shared acceptance criteria. Secure commitments without assigning blame.",
+      "prompt": "Role-play both leads; challenge my proposed correlation test and negotiated commitments."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 5 / Day 6 · Dependency recovery",
-      "title": "Unblock the blocker",
-      "question": "EM/TDR correlation awaits a fixture from another team; two release tests depend on it. What is your recovery plan?",
-      "selfCheck": "Confirm the critical dependency and negotiate fixture capacity or a validated alternative. Name displaced work and protect required correlation evidence.",
-      "prompt": "Give me a dependency recovery exercise with two labs and a three-day deadline; critique my allocation."
+      "topic": "Week 5 / Day 7 · System critical path",
+      "title": "Protect the gate, not the queue",
+      "question": "PDN resonance retest and crosstalk validation need the same bench before freeze. What goes first?",
+      "selfCheck": "Rank by gate dependency, uncertainty reduction and readiness. Negotiate displaced work and preserve all mandatory evidence.",
+      "prompt": "Give me a two-day bench schedule with three competing tests; score my allocation and fallback."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 5 / Day 6 · Escalation timing",
-      "title": "Escalate before options expire",
-      "question": "A crosstalk ECO needs layout approval by Tuesday to preserve freeze. The owner has not committed. Give a 20-second update.",
-      "selfCheck": "Lead with freeze exposure, known margin and uncertain ECO benefit. Request a decision owner and deadline before the last reversible point.",
-      "prompt": "Act as my director; critique my 20-second escalation and challenge my assumptions and requested decision."
+      "topic": "Week 5 / Day 7 · Executive decision synthesis",
+      "title": "Make the choice explicit",
+      "question": "PCIe nominal tests pass, but hot-corner BER is unknown and freeze is tomorrow. Brief leadership in 20 seconds.",
+      "selfCheck": "Lead with release exposure, confirmed facts and unknowns. Recommend a hold if required evidence is absent; request capacity and a dated decision.",
+      "prompt": "Act as my director; critique my 20-second brief for calibrated uncertainty and decision clarity."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 5 / Day 6 · Weeks 1–5 spiral review",
-      "title": "Close risks, not tickets",
-      "question": "All PDN ECO tasks are marked done, but combined SI/PI stress evidence is missing. Lead a closure review.",
-      "selfCheck": "Separate task completion from risk retirement. Agree on evidence owners, bench priority, hold criteria and authorized release decision.",
-      "prompt": "Run a five-minute mock closure review; score my risk framing, commitments, flow, uncertainty and signoff integrity."
+      "topic": "Week 5 / Day 7 · Weeks 1–5 weekly synthesis",
+      "title": "Own the whole release",
+      "question": "A decap ECO improves PDN impedance but changes crosstalk; firmware validation is late. Lead a five-minute gate review.",
+      "selfCheck": "Map coupled risks, agree on owners and test priorities, and separate option approval from release signoff. Record residual risk, authority and closure criteria.",
+      "prompt": "Run a mock release board; score me 0–2 on system ownership, risk communication, influence, prioritization and signoff. Give one targeted drill."
     }
   ]
 }
