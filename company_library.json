@@ -5340,6 +5340,321 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 14, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Macro",
+          "title": "Funding meets earnings",
+          "question": "What will validate growth?",
+          "selfCheck": "Dec 14: rate pressure and AI financing concerns persist. Watch Dec 15 producer prices and Oracle/Micron earnings.",
+          "prompt": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "Rates",
+                "why": "Last week's quarter-point hike raises financing hurdles.",
+                "watch": "Dec 15 producer prices"
+              },
+              {
+                "title": "AI returns",
+                "why": "Financing concerns put spending durability in focus.",
+                "watch": "Oracle and Micron earnings this week"
+              }
+            ],
+            "note": "A rebound is not proof of earnings."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sectors",
+          "title": "More content, tougher hurdles",
+          "question": "Where can incremental revenue emerge?",
+          "selfCheck": "ADAS content and secure AI adoption are potential tailwinds; financing remains a headwind.",
+          "prompt": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2026-results-updates-guidance\nhttps://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial\nhttps://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "ADAS content",
+                "why": "More functions per vehicle could lift supplier revenue.",
+                "clue": "Oct 29 Mobileye design wins",
+                "watch": "Production conversion",
+                "tickers": [
+                  "MBLY"
+                ],
+                "direction": "up"
+              },
+              {
+                "title": "Secure AI",
+                "why": "New model deployments may require security controls.",
+                "clue": "Nov 18 Applied Compute acquisition intent",
+                "watch": "Paid adoption",
+                "tickers": [
+                  "PANW"
+                ],
+                "direction": "up"
+              },
+              {
+                "title": "Financing",
+                "why": "Higher rates increase project return hurdles.",
+                "clue": "Dec 9 rate hike",
+                "watch": "Customer capex",
+                "direction": "down"
+              }
+            ],
+            "note": "Commercial conversion matters more than announcements."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "EV / Autonomy · Emerging opportunity",
+          "title": "Mobileye (MBLY)",
+          "question": "Can higher content per vehicle offset weak production?",
+          "selfCheck": "• Known for: ADAS and autonomy processors.\n• What's new: Oct 29 higher content design wins.\n• Readthrough: Named customer revenue link unverified.\n• Management: Oct 29 Shashua; 6/10 provisional.\n• Expectations: FY26 sales $1.995–2.020B; consensus unavailable.\n• Watch: Production conversion; Q3 sales fell 2%.",
+          "prompt": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2026-results-updates-guidance\nProvisional Oct 29 score: specificity 2, outlook improvement 1, demand 2, commitments 1, confidence change 0 = 6/10. Four-month coverage incomplete; no comparable trend. Near-term revenue guide improved modestly; longer-term content upside is conditional.\nHeatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Dates: 11/30,12/01,12/02,12/03,12/04,12/07,12/08,12/09,12/10,12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY\nInvestigate paid adoption, counterevidence and current valuation.",
+          "dashboard": {
+            "basics": "ADAS chips and autonomous driving systems",
+            "catalyst": "Surround ADAS expands content per vehicle",
+            "metrics": [
+              {
+                "value": "$492M",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "+20%",
+                "label": "Adjusted operating income YoY",
+                "tone": "up"
+              },
+              {
+                "value": "6/10",
+                "label": "Management · provisional · trend N/A"
+              }
+            ],
+            "network": "Automaker design wins confirmed; named customer revenue link unverified.",
+            "quote": "Oct 29 · CEO Shashua: EyeQ shipments +11% in nine months.",
+            "scale": "Q3 revenue −2%; consensus and valuation unavailable.",
+            "target": "Next results: $1.995–2.020B FY26 revenue guide; production conversion.",
+            "heatmapTicker": "DRIV"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management",
+          "title": "Mobileye (MBLY)",
+          "question": "What does management evidence establish?",
+          "selfCheck": "Oct 29 · CEO Shashua: EyeQ shipments +11% in nine months. Q3 revenue −2%; consensus and valuation unavailable.",
+          "prompt": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2026-results-updates-guidance\nProvisional Oct 29 score: specificity 2, outlook improvement 1, demand 2, commitments 1, confidence change 0 = 6/10. Four-month coverage incomplete; no comparable trend. Near-term revenue guide improved modestly; longer-term content upside is conditional.\nHeatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Dates: 11/30,12/01,12/02,12/03,12/04,12/07,12/08,12/09,12/10,12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY\nInvestigate paid adoption, counterevidence and current valuation.",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Oct 29",
+                "CEO: EyeQ shipments +11%; new ADAS design wins",
+                6,
+                "↑",
+                "↑"
+              ]
+            ],
+            "note": "Provisional Oct 29 score: specificity 2, outlook improvement 1, demand 2, commitments 1, confidence change 0 = 6/10. Four-month coverage incomplete; no comparable trend. Near-term revenue guide improved modestly; longer-term content upside is conditional."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Baskets",
+          "title": "Mobileye (MBLY)",
+          "question": "Which exposures offer useful comparisons?",
+          "selfCheck": "Chart unavailable: complete aligned constituent closes not retrieved.",
+          "prompt": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2026-results-updates-guidance\nProvisional Oct 29 score: specificity 2, outlook improvement 1, demand 2, commitments 1, confidence change 0 = 6/10. Four-month coverage incomplete; no comparable trend. Near-term revenue guide improved modestly; longer-term content upside is conditional.\nHeatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Dates: 11/30,12/01,12/02,12/03,12/04,12/07,12/08,12/09,12/10,12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY\nInvestigate paid adoption, counterevidence and current valuation.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "QCOM · AMBA",
+              "AUR · OUST · LAZR",
+              "NVDA · TSLA"
+            ],
+            "insights": [],
+            "note": "Candidate exposure proxies; size and listing checks incomplete. Chart unavailable; no returns fabricated."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Cybersecurity · Coverage expansion",
+          "title": "Palo Alto Networks (PANW)",
+          "question": "Can secure AI deployment add profitable recurring revenue?",
+          "selfCheck": "• Known for: Integrated enterprise security.\n• What's new: Nov 18 secure-model acquisition intent.\n• Readthrough: Applied Compute deal intent confirmed; revenue inferred.\n• Management: Nov 18 Golechha; 7/10 provisional.\n• Expectations: FY27 sales $14.52–14.57B; consensus unavailable.\n• Watch: Q2 ARR $10.20–10.22B; GAAP margin risk.",
+          "prompt": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial\nhttps://investors.paloaltonetworks.com/news-and-events/news-releases\nProvisional Nov 18 score: specificity 2, outlook improvement 2, demand 2, commitments 1, confidence change 0 = 7/10. Four-month statement coverage incomplete; acquisition intent is not paid demand. No comparable score trend.\nHeatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Dates: 11/30,12/01,12/02,12/03,12/04,12/07,12/08,12/09,12/10,12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY\nInvestigate paid adoption, counterevidence and current valuation.",
+          "dashboard": {
+            "basics": "Network, cloud and identity security",
+            "catalyst": "Applied Compute acquisition targets secure models",
+            "metrics": [
+              {
+                "value": "$3.44B",
+                "label": "Q1 revenue"
+              },
+              {
+                "value": "$9.73B",
+                "label": "Next-gen security ARR"
+              },
+              {
+                "value": "7/10",
+                "label": "Management · provisional · trend N/A"
+              }
+            ],
+            "network": "Applied Compute acquisition intent Nov 18 confirmed; incremental sales inferred.",
+            "quote": "Nov 18 · CFO Golechha raised full-year guidance.",
+            "scale": "GAAP operating income $96M vs $309M; valuation unavailable.",
+            "target": "Q2 next-gen ARR $10.20–10.22B; organic growth and margins.",
+            "heatmapTicker": "CIBR"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management",
+          "title": "Palo Alto Networks (PANW)",
+          "question": "What does management evidence establish?",
+          "selfCheck": "Nov 18 · CFO Golechha raised full-year guidance. GAAP operating income $96M vs $309M; valuation unavailable.",
+          "prompt": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial\nhttps://investors.paloaltonetworks.com/news-and-events/news-releases\nProvisional Nov 18 score: specificity 2, outlook improvement 2, demand 2, commitments 1, confidence change 0 = 7/10. Four-month statement coverage incomplete; acquisition intent is not paid demand. No comparable score trend.\nHeatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Dates: 11/30,12/01,12/02,12/03,12/04,12/07,12/08,12/09,12/10,12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY\nInvestigate paid adoption, counterevidence and current valuation.",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 18",
+                "CFO: raised FY27 guidance; CEO announced acquisition intent",
+                7,
+                "↑",
+                "↑"
+              ]
+            ],
+            "note": "Provisional Nov 18 score: specificity 2, outlook improvement 2, demand 2, commitments 1, confidence change 0 = 7/10. Four-month statement coverage incomplete; acquisition intent is not paid demand. No comparable score trend."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Baskets",
+          "title": "Palo Alto Networks (PANW)",
+          "question": "Which exposures offer useful comparisons?",
+          "selfCheck": "Chart unavailable: complete aligned constituent closes not retrieved.",
+          "prompt": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial\nhttps://investors.paloaltonetworks.com/news-and-events/news-releases\nProvisional Nov 18 score: specificity 2, outlook improvement 2, demand 2, commitments 1, confidence change 0 = 7/10. Four-month statement coverage incomplete; acquisition intent is not paid demand. No comparable score trend.\nHeatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Dates: 11/30,12/01,12/02,12/03,12/04,12/07,12/08,12/09,12/10,12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY\nInvestigate paid adoption, counterevidence and current valuation.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "FTNT · CRWD",
+              "S · TENB · RBRK",
+              "MSFT · NET"
+            ],
+            "insights": [],
+            "note": "Candidate exposure proxies; size and listing checks incomplete. Chart unavailable; no returns fabricated."
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11"
+        ],
+        "method": "Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16,
+              -2.48,
+              4.11,
+              -2.68,
+              -0.15,
+              -0.38
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08,
+              -3.22,
+              -1.14,
+              3.46,
+              -2.09,
+              3.64
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59,
+              -1.75,
+              -0.79,
+              0.98,
+              0.09,
+              1.34
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03,
+              -2.06,
+              -1.78,
+              5.56,
+              2.29,
+              -0.9
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5,
+              -0.95,
+              0.45,
+              0.05,
+              -2.93,
+              0.25
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
