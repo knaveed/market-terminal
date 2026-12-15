@@ -1,45 +1,45 @@
 {
-  "date": "Dec 14, 2026 · Week 5 / Day 7 · Cross-functional ownership synthesis",
+  "date": "Dec 15, 2026 · Week 6 / Day 1 · Strategic prioritization",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 5 / Day 7 · System ownership synthesis",
-      "title": "One system, one baseline",
-      "question": "Package ECO and firmware changes both affect PCIe margin. What must be true before integrated approval?",
-      "selfCheck": "Reconcile versions, shared margin allocations and operating corners. Assign one integration owner and reopen evidence invalidated by either change.",
-      "prompt": "Give me a mixed-revision PCIe case; grade my interface contract and evidence ownership."
+      "topic": "Week 6 / Day 1 · Portfolio exposure",
+      "title": "Own the portfolio risk",
+      "question": "Two platforms share a marginal PCIe connector. Which investment protects both releases?",
+      "selfCheck": "Map common failure modes, release exposure and reuse potential. Name a shared risk owner and keep platform-specific acceptance criteria.",
+      "prompt": "Give me two platform schedules and connector risks; coach me to build a portfolio risk map."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 5 / Day 7 · Cross-functional negotiation",
-      "title": "Agree on the proof",
-      "question": "EM and TDR disagree; lab and modeling leads defend their results. How do you break the deadlock?",
-      "selfCheck": "Agree on competing hypotheses and a discriminating test with shared acceptance criteria. Secure commitments without assigning blame.",
-      "prompt": "Role-play both leads; challenge my proposed correlation test and negotiated commitments."
+      "topic": "Week 6 / Day 1 · Resource negotiation",
+      "title": "Agree on what loses",
+      "question": "Power and SI leads both need the same specialist this week. How do you secure a fair allocation?",
+      "selfCheck": "Agree on gate impact and alternatives before negotiating capacity. Name displaced work, its owner and a recovery date.",
+      "prompt": "Role-play two program leads; challenge my allocation and help me negotiate explicit commitments."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 5 / Day 7 · System critical path",
-      "title": "Protect the gate, not the queue",
-      "question": "PDN resonance retest and crosstalk validation need the same bench before freeze. What goes first?",
-      "selfCheck": "Rank by gate dependency, uncertainty reduction and readiness. Negotiate displaced work and preserve all mandatory evidence.",
-      "prompt": "Give me a two-day bench schedule with three competing tests; score my allocation and fallback."
+      "topic": "Week 6 / Day 1 · Value of information",
+      "title": "Fund the next decision",
+      "question": "You can run a PDN resonance experiment or refine an already passing channel model. Which comes first?",
+      "selfCheck": "Compare how each result could change a decision, the cost of delay and effort. Protect mandatory signoff work regardless of ranking.",
+      "prompt": "Give me four SI/PI investments with effort and risk ranges; critique my ranked backlog."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 5 / Day 7 · Executive decision synthesis",
-      "title": "Make the choice explicit",
-      "question": "PCIe nominal tests pass, but hot-corner BER is unknown and freeze is tomorrow. Brief leadership in 20 seconds.",
-      "selfCheck": "Lead with release exposure, confirmed facts and unknowns. Recommend a hold if required evidence is absent; request capacity and a dated decision.",
-      "prompt": "Act as my director; critique my 20-second brief for calibrated uncertainty and decision clarity."
+      "topic": "Week 6 / Day 1 · Portfolio decision brief",
+      "title": "Make the cost of delay visible",
+      "question": "An EM/TDR mismatch threatens two gates; a third program wants optional optimization. Brief your director in 20 seconds.",
+      "selfCheck": "Lead with gate exposure, known evidence and uncertain impact. Recommend a capacity shift, name displaced work and request a dated decision.",
+      "prompt": "Act as my director; challenge my risk estimates and score my 20-second resource request."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 5 / Day 7 · Weeks 1–5 weekly synthesis",
-      "title": "Own the whole release",
-      "question": "A decap ECO improves PDN impedance but changes crosstalk; firmware validation is late. Lead a five-minute gate review.",
-      "selfCheck": "Map coupled risks, agree on owners and test priorities, and separate option approval from release signoff. Record residual risk, authority and closure criteria.",
-      "prompt": "Run a mock release board; score me 0–2 on system ownership, risk communication, influence, prioritization and signoff. Give one targeted drill."
+      "topic": "Week 6 / Day 1 · Weeks 1–5 spiral review",
+      "title": "Trade capacity, not rigor",
+      "question": "Three programs compete for one lab: PCIe BER, PDN droop and crosstalk. Build a one-week plan.",
+      "selfCheck": "Rank gate dependencies, risk reduction and readiness; negotiate owners and fallback slots. Never waive required evidence to improve throughput.",
+      "prompt": "Simulate a portfolio review with three program leads; grade my priorities, influence, uncertainty and hold criteria."
     }
   ]
 }
