@@ -1,207 +1,220 @@
 {
-  "date": "Dec 15, 2026",
+  "date": "Dec 16, 2026",
   "cards": [
     {
       "category": "MARKET",
-      "topic": "macro",
-      "title": "Funding versus inflation",
-      "question": "What changes the earnings outlook?",
-      "selfCheck": "AI funding: Dec 15 Reuters: Oracle outlook and new contracts ease financing fears. Check actual capacity deployment and cash flow.\nInflation: Producer prices due today; persistent inflation could keep funding expensive. November PPI and Fed commentary.",
-      "prompt": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "topic": "Market drivers",
+      "title": "Inflation versus AI returns",
+      "question": "What changes the business outlook?",
+      "selfCheck": "Persistent inflation: Dec 15 producer inflation cooled but remains elevated; further rate hikes could raise funding costs. Retail sales and next Fed decision.\nAI returns: Dec 15 equities fell despite Oracle's stronger revenue forecast; financing concerns persist. Customer cash generation and binding capex.",
+      "prompt": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/ https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc Test these mechanisms against subsequent data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "macro",
         "items": [
           {
-            "title": "AI funding",
-            "why": "Dec 15 Reuters: Oracle outlook and new contracts ease financing fears.",
-            "watch": "Check actual capacity deployment and cash flow."
+            "title": "Persistent inflation",
+            "why": "Dec 15 producer inflation cooled but remains elevated; further rate hikes could raise funding costs.",
+            "watch": "Retail sales and next Fed decision."
           },
           {
-            "title": "Inflation",
-            "why": "Producer prices due today; persistent inflation could keep funding expensive.",
-            "watch": "November PPI and Fed commentary."
+            "title": "AI returns",
+            "why": "Dec 15 equities fell despite Oracle's stronger revenue forecast; financing concerns persist.",
+            "watch": "Customer cash generation and binding capex."
           }
         ],
-        "note": "Funding is not profit."
+        "note": "Revenue growth must cover the cost of capital."
       }
     },
     {
       "category": "MARKET",
-      "topic": "sectors",
-      "title": "CPU demand meets capital risk",
-      "question": "What changes the earnings outlook?",
-      "selfCheck": "Agent compute · emerging: CPU workloads need dedicated capacity. 45% capacity by Q2 2027.\nExport risk: Chip shipment restrictions can shrink accessible demand. Licensing and actual shipment volumes.",
-      "prompt": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/ Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "topic": "Sector inflections",
+      "title": "Autonomy and identity demand",
+      "question": "What changes the business outlook?",
+      "selfCheck": "Driverless freight · emerging: Commercial miles and factory integration could expand paid freight capacity. 200 trucks by end February.\nIdentity · emerging: Agent identities may expand paid governance subscriptions. Agent-specific ARR.\nAI financing · headwind: Elevated inflation increases risk of expensive infrastructure funding. Funding costs and project delays.",
+      "prompt": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/ https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf Test these mechanisms against subsequent data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "sectors",
         "items": [
           {
-            "title": "Agent compute · emerging",
-            "why": "CPU workloads need dedicated capacity.",
-            "clue": "Dec 14 Cloudflare disclosed seven-year contract.",
-            "watch": "45% capacity by Q2 2027.",
-            "tickers": "NET",
+            "title": "Driverless freight · emerging",
+            "why": "Commercial miles and factory integration could expand paid freight capacity.",
+            "clue": "Oct 28 Aurora reported 20+ trucks built.",
+            "watch": "200 trucks by end February.",
+            "tickers": "AUR",
             "direction": "up"
           },
           {
-            "title": "Export risk",
-            "why": "Chip shipment restrictions can shrink accessible demand.",
-            "clue": "Dec 15 Reuters reports Nvidia shipment suspension.",
-            "watch": "Licensing and actual shipment volumes.",
-            "tickers": "NVDA",
+            "title": "Identity · emerging",
+            "why": "Agent identities may expand paid governance subscriptions.",
+            "clue": "Dec 1 Okta CEO identified agent governance opportunity.",
+            "watch": "Agent-specific ARR.",
+            "tickers": "OKTA",
+            "direction": "up"
+          },
+          {
+            "title": "AI financing · headwind",
+            "why": "Elevated inflation increases risk of expensive infrastructure funding.",
+            "clue": "Dec 15 producer inflation and equity losses.",
+            "watch": "Funding costs and project delays.",
             "direction": "down"
           }
         ],
-        "note": "Contracts matter more than price moves."
+        "note": "Separate demonstrated demand from possible revenue."
       }
     },
     {
       "category": "COMPANY",
-      "topic": "Cybersecurity / infrastructure · Emerging opportunity",
-      "title": "Cloudflare (NET)",
-      "question": "Can CPU capacity become a profitable second engine?",
-      "selfCheck": "• Known for: network security and developer compute.\n• What's new: Dec 14 disclosed $8.6B+ seven-year agreement.\n• Readthrough: Oracle Dec 15 cloud demand supports sector thesis; no direct link confirmed.\n• Management: Dec 14 CEO/CFO describe deployment and economics; score N/A.\n• Expectations: consensus and valuation unavailable; $2.3B incremental capex.\n• Watch: 45% capacity by Q2 2027; delivery penalties.",
-      "prompt": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/ https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ Score unavailable: incomplete four-month evidence; do not infer missing dimensions. Research conversion, valuation and counterevidence. Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "topic": "Autonomy · Emerging opportunity",
+      "title": "Aurora Innovation (AUR)",
+      "question": "Can driverless freight scale despite cash burn?",
+      "selfCheck": "• Known for: autonomous trucking service.\n• What's new: Oct 28 reported 20+ trucks built; February target exceeds 200.\n• Readthrough: Oct 28 Charger Logistics 500-truck nonbinding MOU; revenue conditional.\n• Management: Oct 28 CEO Urmson cited fleet ramp; CFO disclosed delay; score N/A.\n• Expectations: valuation and consensus unavailable; 2026 revenue guide $9M.\n• Watch: February fleet target; cash burn and safety.",
+      "prompt": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm Q3 operating loss $257M; Q4 expected cash use $250M. Nonbinding MOU is not an order. Score dimensions: specificity, outlook improvement, demand, commitments, confidence change (0–2 each). Four-month coverage incomplete; no defensible aggregate score or comparable trend. Research next measurable catalyst and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "slide": 1,
       "dashboard": {
-        "basics": "Security · Developer compute",
-        "catalyst": "$8.6B+ agent compute agreement",
+        "basics": "Autonomous freight · Driver as a Service",
+        "catalyst": "Factory ramp could unlock paid driverless freight",
         "metrics": [
           {
-            "value": "$8.6B+",
-            "label": "Contract value"
+            "value": "$3M",
+            "label": "Q3 revenue"
           },
           {
-            "value": "$2.3B",
-            "label": "Incremental capex"
+            "value": "−$257M",
+            "label": "Q3 operating loss",
+            "tone": "down"
           },
           {
             "value": "N/A",
-            "label": "Management · trend N/A"
+            "label": "Management · insufficient evidence"
           }
         ],
-        "network": "Oracle demand readthrough · inferred",
-        "quote": "Dec 14 · CFO expects favorable unit economics",
-        "scale": "Single customer · delivery penalties",
-        "target": "45% capacity by Q2 2027",
+        "network": "Charger Logistics: 500-truck nonbinding MOU, Oct 28",
+        "quote": "Oct 28 · CEO reports fleet ramp; CFO cites six-week delay",
+        "scale": "Cash burn · nonbinding demand · valuation unknown",
+        "target": "Over 200 trucks by end February",
+        "heatmapTicker": "DRIV"
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Management conviction",
+      "title": "Aurora Innovation (AUR)",
+      "question": "Four-month window · available evidence",
+      "selfCheck": "Oct 28 · CEO Urmson: commercial driverless freight and assembly ramp · N/A · N/A · N/A\nOct 28 · CFO Maday: production six weeks behind; $9M 2026 revenue guide · N/A · N/A · N/A",
+      "prompt": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm Q3 operating loss $257M; Q4 expected cash use $250M. Nonbinding MOU is not an order. Score dimensions: specificity, outlook improvement, demand, commitments, confidence change (0–2 each). Four-month coverage incomplete; no defensible aggregate score or comparable trend. Research next measurable catalyst and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "detail": {
+        "kind": "management",
+        "rows": [
+          [
+            "Oct 28",
+            "CEO Urmson: commercial driverless freight and assembly ramp",
+            "N/A",
+            "N/A",
+            "N/A"
+          ],
+          [
+            "Oct 28",
+            "CFO Maday: production six weeks behind; $9M 2026 revenue guide",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        ],
+        "note": "Q3 operating loss $257M; Q4 expected cash use $250M. Nonbinding MOU is not an order."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Investment alternatives",
+      "title": "Aurora Innovation (AUR)",
+      "question": "Two-month performance · equal starting weights",
+      "selfCheck": "PONY · WRD\nSERV · OUST · AEVA\nTSLA · MBLY\nChart unavailable: complete prices not verified.",
+      "prompt": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm Candidate proxies only; verify listings, size and exposure before calculating equal-weight cumulative returns. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "detail": {
+        "kind": "peers",
+        "peers": [
+          "PONY · WRD",
+          "SERV · OUST · AEVA",
+          "TSLA · MBLY"
+        ],
+        "insights": [
+          "Chart unavailable: no verified returns."
+        ],
+        "note": "Candidate proxies; size and sensitivity unverified. Complete constituent prices unavailable."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Cybersecurity · Coverage expansion",
+      "title": "Okta (OKTA)",
+      "question": "Can agent governance add recurring revenue?",
+      "selfCheck": "• Known for: identity subscriptions.\n• What's new: Dec 1 current backlog grew 15%.\n• Readthrough: Microsoft identity bundling is a competitive hypothesis; dated event unverified.\n• Management: Dec 1 CEO McKinnon emphasized agent governance; score N/A.\n• Expectations: consensus and valuation unavailable.\n• Watch: Q4 backlog growth 12–13%; paid agent adoption.",
+      "prompt": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf Q4 current backlog growth guidance below Q3; free cash flow margin 27% versus 28% prior year. No agent-specific revenue verified. Score dimensions: specificity, outlook improvement, demand, commitments, confidence change (0–2 each). Four-month coverage incomplete; no defensible aggregate score or comparable trend. Research next measurable catalyst and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "slide": 1,
+      "dashboard": {
+        "basics": "Workforce and customer identity subscriptions",
+        "catalyst": "Agent governance expands the identity opportunity",
+        "metrics": [
+          {
+            "value": "$834M",
+            "label": "Q3 revenue"
+          },
+          {
+            "value": "+15%",
+            "label": "Current backlog growth",
+            "tone": "up"
+          },
+          {
+            "value": "N/A",
+            "label": "Management · insufficient evidence"
+          }
+        ],
+        "network": "Microsoft bundling risk; dated readthrough unverified",
+        "quote": "Dec 1 · CEO McKinnon emphasizes agent governance",
+        "scale": "Q4 backlog growth slows; agent revenue unquantified",
+        "target": "Q4 current backlog +12–13%; paid agent adoption",
         "heatmapTicker": "CIBR"
       }
     },
     {
       "category": "COMPANY",
       "topic": "Management conviction",
-      "title": "Cloudflare (NET)",
-      "question": "What is measurable?",
-      "selfCheck": "Dec 14 · CEO: network deployment capability · N/A · N/A · N/A\nDec 14 · CFO: expects accretive profitability · N/A · N/A · N/A",
-      "prompt": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/ https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Okta (OKTA)",
+      "question": "Four-month window · available evidence",
+      "selfCheck": "Dec 1 · CEO McKinnon: agent identities need governance · N/A · N/A · N/A",
+      "prompt": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf Q4 current backlog growth guidance below Q3; free cash flow margin 27% versus 28% prior year. No agent-specific revenue verified. Score dimensions: specificity, outlook improvement, demand, commitments, confidence change (0–2 each). Four-month coverage incomplete; no defensible aggregate score or comparable trend. Research next measurable catalyst and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "management",
         "rows": [
           [
-            "Dec 14",
-            "CEO: network deployment capability",
-            "N/A",
-            "N/A",
-            "N/A"
-          ],
-          [
-            "Dec 14",
-            "CFO: expects accretive profitability",
+            "Dec 1",
+            "CEO McKinnon: agent identities need governance",
             "N/A",
             "N/A",
             "N/A"
           ]
         ],
-        "note": "Incomplete four-month review; scores and directional comparisons unavailable. Contract acceptance and concentration risk; current-year deal contribution minimal."
+        "note": "Q4 current backlog growth guidance below Q3; free cash flow margin 27% versus 28% prior year. No agent-specific revenue verified."
       }
     },
     {
       "category": "COMPANY",
       "topic": "Investment alternatives",
-      "title": "Cloudflare (NET)",
-      "question": "Compare business exposure",
-      "selfCheck": "AKAM · FSLY\nS · RBRK · TENB\nAMZN · MSFT\nChart unavailable: complete prices not verified.",
-      "prompt": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/ https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/ Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Okta (OKTA)",
+      "question": "Two-month performance · equal starting weights",
+      "selfCheck": "S · TENB\nRBRK · VRNS · NET\nMSFT · PANW\nChart unavailable: complete prices not verified.",
+      "prompt": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf Candidate proxies only; verify listings, size and exposure before calculating equal-weight cumulative returns. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "peers",
         "peers": [
-          "AKAM · FSLY",
-          "S · RBRK · TENB",
-          "AMZN · MSFT"
+          "S · TENB",
+          "RBRK · VRNS · NET",
+          "MSFT · PANW"
         ],
-        "insights": [],
-        "note": "Candidate proxies only; size and listings not independently verified. Chart unavailable; no invented returns."
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Space · Coverage expansion",
-      "title": "Iridium (IRDM)",
-      "question": "Can aviation data improve recurring economics?",
-      "selfCheck": "• Known for: satellite communications and aviation surveillance.\n• What's new: Oct 20 results reflect Aireon acquisition.\n• Readthrough: Rocket Lab deal approved Sep 24; closing conditional.\n• Management: Oct 20 company disclosure; attributed history insufficient, N/A.\n• Expectations: consensus and valuation unavailable; EBITDA fell 1%.\n• Watch: March 2027 government contract renewal; merger approvals.",
-      "prompt": "https://investor.iridium.com/2026-10-20-Iridium-Announces-Third-Quarter-2026-Results Score unavailable: incomplete four-month evidence; do not infer missing dimensions. Research conversion, valuation and counterevidence. Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "slide": 1,
-      "dashboard": {
-        "basics": "Satellite voice · Data · Aviation",
-        "catalyst": "Aireon adds aviation surveillance revenue",
-        "metrics": [
-          {
-            "value": "$245.7M",
-            "label": "Q3 revenue"
-          },
-          {
-            "value": "$135.6M",
-            "label": "Q3 operational EBITDA"
-          },
-          {
-            "value": "N/A",
-            "label": "Management · trend N/A"
-          }
+        "insights": [
+          "Chart unavailable: no verified returns."
         ],
-        "network": "Rocket Lab acquisition · conditional",
-        "quote": "Oct 20 · company expects government renewal in 2027",
-        "scale": "$2.1B net debt · EBITDA down 1%",
-        "target": "March 2027 contract expiry",
-        "heatmapTicker": "ARKX"
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Management conviction",
-      "title": "Iridium (IRDM)",
-      "question": "What is measurable?",
-      "selfCheck": "Oct 20 · Company expects EMSS renewal in 2027; CEO/CFO attribution unavailable · N/A · N/A · N/A",
-      "prompt": "https://investor.iridium.com/2026-10-20-Iridium-Announces-Third-Quarter-2026-Results Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "detail": {
-        "kind": "management",
-        "rows": [
-          [
-            "Oct 20",
-            "Company expects EMSS renewal in 2027; CEO/CFO attribution unavailable",
-            "N/A",
-            "N/A",
-            "N/A"
-          ]
-        ],
-        "note": "Incomplete four-month review; scores and directional comparisons unavailable. Acquisition-driven revenue growth; voice and broadband declined."
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Investment alternatives",
-      "title": "Iridium (IRDM)",
-      "question": "Compare business exposure",
-      "selfCheck": "VSAT · GSAT\nASTS · SATL · BKSY\nTMUS · RKLB\nChart unavailable: complete prices not verified.",
-      "prompt": "https://investor.iridium.com/2026-10-20-Iridium-Announces-Third-Quarter-2026-Results Heatmap: Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "detail": {
-        "kind": "peers",
-        "peers": [
-          "VSAT · GSAT",
-          "ASTS · SATL · BKSY",
-          "TMUS · RKLB"
-        ],
-        "insights": [],
-        "note": "Candidate proxies only; size and listings not independently verified. Chart unavailable; no invented returns."
+        "note": "Candidate proxies; size and sensitivity unverified. Complete constituent prices unavailable."
       }
     }
   ],
@@ -218,7 +231,7 @@
       "12/10",
       "12/11"
     ],
-    "method": "Daily close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Missing closes yield null. Retained verified closes through Dec 11; Dec 14 unavailable.",
+    "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable.",
     "rows": [
       {
         "name": "Cybersecurity",
