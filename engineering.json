@@ -1,45 +1,45 @@
 {
-  "date": "Dec 15, 2026 · Week 6 / Day 1 · Strategic prioritization",
+  "date": "Dec 16, 2026 · Week 6 / Day 2 · Quantifying risk reduction",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 6 / Day 1 · Portfolio exposure",
-      "title": "Own the portfolio risk",
-      "question": "Two platforms share a marginal PCIe connector. Which investment protects both releases?",
-      "selfCheck": "Map common failure modes, release exposure and reuse potential. Name a shared risk owner and keep platform-specific acceptance criteria.",
-      "prompt": "Give me two platform schedules and connector risks; coach me to build a portfolio risk map."
+      "topic": "Week 6 / Day 2 · Common-mode exposure",
+      "title": "Count the shared risk once",
+      "question": "A PCIe connector defect could delay two platforms. How do you estimate portfolio exposure?",
+      "selfCheck": "Separate shared failure probability from platform-specific consequences. Use ranges and name the owner who will validate the assumptions.",
+      "prompt": "Give me two platform schedules and a shared connector risk; help me quantify correlated exposure without double counting."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 6 / Day 1 · Resource negotiation",
-      "title": "Agree on what loses",
-      "question": "Power and SI leads both need the same specialist this week. How do you secure a fair allocation?",
-      "selfCheck": "Agree on gate impact and alternatives before negotiating capacity. Name displaced work, its owner and a recovery date.",
-      "prompt": "Role-play two program leads; challenge my allocation and help me negotiate explicit commitments."
+      "topic": "Week 6 / Day 2 · Calibrated estimates",
+      "title": "Agree on the range",
+      "question": "Lab and EM leads estimate a TDR mismatch has a 10% versus 40% chance of forcing a respin. How do you align?",
+      "selfCheck": "Ask for evidence behind each estimate and agree on a working range. Assign a discriminating test and a date to update it.",
+      "prompt": "Role-play both leads; help me negotiate a risk range and a test that could narrow it."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 6 / Day 1 · Value of information",
-      "title": "Fund the next decision",
-      "question": "You can run a PDN resonance experiment or refine an already passing channel model. Which comes first?",
-      "selfCheck": "Compare how each result could change a decision, the cost of delay and effort. Protect mandatory signoff work regardless of ranking.",
-      "prompt": "Give me four SI/PI investments with effort and risk ranges; critique my ranked backlog."
+      "topic": "Week 6 / Day 2 · Expected risk reduction",
+      "title": "Measure the avoided loss",
+      "question": "A PDN fix cuts estimated respin risk from 30% to 10%; a respin costs 20 engineer-days. What is the expected benefit?",
+      "selfCheck": "The illustrative benefit is four engineer-days before fix cost. Test sensitivity to the estimates and protect mandatory signoff work.",
+      "prompt": "Give me three SI/PI mitigation options with probability ranges and effort; grade my sensitivity analysis and ranking."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 6 / Day 1 · Portfolio decision brief",
-      "title": "Make the cost of delay visible",
-      "question": "An EM/TDR mismatch threatens two gates; a third program wants optional optimization. Brief your director in 20 seconds.",
-      "selfCheck": "Lead with gate exposure, known evidence and uncertain impact. Recommend a capacity shift, name displaced work and request a dated decision.",
-      "prompt": "Act as my director; challenge my risk estimates and score my 20-second resource request."
+      "topic": "Week 6 / Day 2 · Forecast uncertainty",
+      "title": "Brief the range, not a promise",
+      "question": "A crosstalk ECO may avoid a one- to three-week slip, but its benefit is unverified. Give a 20-second director update.",
+      "selfCheck": "Lead with gate exposure, evidence and the conditional benefit range. Request a bounded experiment, owner and decision date.",
+      "prompt": "Act as my director; challenge my forecast and score my risk-first decision brief."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 6 / Day 1 · Weeks 1–5 spiral review",
-      "title": "Trade capacity, not rigor",
-      "question": "Three programs compete for one lab: PCIe BER, PDN droop and crosstalk. Build a one-week plan.",
-      "selfCheck": "Rank gate dependencies, risk reduction and readiness; negotiate owners and fallback slots. Never waive required evidence to improve throughput.",
-      "prompt": "Simulate a portfolio review with three program leads; grade my priorities, influence, uncertainty and hold criteria."
+      "topic": "Week 6 / Day 2 · Weeks 1–5 spiral review",
+      "title": "Rank, test, revise",
+      "question": "Two labs can reduce PCIe BER or PDN droop uncertainty before freeze. How do you allocate them and revisit the choice?",
+      "selfCheck": "Compare risk ranges, test readiness and gate dependencies with both leads. Record owners, displaced work, update triggers and nonnegotiable release criteria.",
+      "prompt": "Run a mock portfolio review; give me new test evidence halfway through and grade my reprioritization, influence and signoff judgment."
     }
   ]
 }
