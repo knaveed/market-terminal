@@ -1,220 +1,219 @@
 {
-  "date": "Dec 16, 2026",
+  "date": "Dec 17, 2026",
   "cards": [
     {
       "category": "MARKET",
       "topic": "Market drivers",
-      "title": "Inflation versus AI returns",
-      "question": "What changes the business outlook?",
-      "selfCheck": "Persistent inflation: Dec 15 producer inflation cooled but remains elevated; further rate hikes could raise funding costs. Retail sales and next Fed decision.\nAI returns: Dec 15 equities fell despite Oracle's stronger revenue forecast; financing concerns persist. Customer cash generation and binding capex.",
-      "prompt": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/ https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc Test these mechanisms against subsequent data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Chip rebound meets expensive capital",
+      "question": "What confirms the next business inflection?",
+      "selfCheck": "Chip demand: Dec 16 Apple–Micron commitment helped revive semiconductor sentiment. Watch: Micron earnings tonight and next-quarter guide.\nExport uncertainty: Dec 17 reporting points to possible easing, but export rules remain uncertain. Watch: Actual policy text and congressional testimony.\nBorrowing costs: Dec 16 ten-year yield reached 4.90%; expensive financing threatens capital-intensive projects. Watch: Jobless claims and next inflation readings.",
+      "prompt": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/ https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Test these causal hypotheses against new data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "macro",
         "items": [
           {
-            "title": "Persistent inflation",
-            "why": "Dec 15 producer inflation cooled but remains elevated; further rate hikes could raise funding costs.",
-            "watch": "Retail sales and next Fed decision."
+            "title": "Chip demand",
+            "why": "Dec 16 Apple–Micron commitment helped revive semiconductor sentiment.",
+            "watch": "Micron earnings tonight and next-quarter guide."
           },
           {
-            "title": "AI returns",
-            "why": "Dec 15 equities fell despite Oracle's stronger revenue forecast; financing concerns persist.",
-            "watch": "Customer cash generation and binding capex."
+            "title": "Export uncertainty",
+            "why": "Dec 17 reporting points to possible easing, but export rules remain uncertain.",
+            "watch": "Actual policy text and congressional testimony."
+          },
+          {
+            "title": "Borrowing costs",
+            "why": "Dec 16 ten-year yield reached 4.90%; expensive financing threatens capital-intensive projects.",
+            "watch": "Jobless claims and next inflation readings."
           }
         ],
-        "note": "Revenue growth must cover the cost of capital."
+        "note": "A rally is not proof of durable earnings."
       }
     },
     {
       "category": "MARKET",
       "topic": "Sector inflections",
-      "title": "Autonomy and identity demand",
-      "question": "What changes the business outlook?",
-      "selfCheck": "Driverless freight · emerging: Commercial miles and factory integration could expand paid freight capacity. 200 trucks by end February.\nIdentity · emerging: Agent identities may expand paid governance subscriptions. Agent-specific ARR.\nAI financing · headwind: Elevated inflation increases risk of expensive infrastructure funding. Funding costs and project delays.",
-      "prompt": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/ https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf Test these mechanisms against subsequent data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Capacity turns into commercial tests",
+      "question": "What confirms the next business inflection?",
+      "selfCheck": "Satellite services · emerging: New capacity enables more aviation connectivity sales. Watch: Jan 1 plan launch and next service revenue.\nMemory · accelerating: Customer commitments and server memory shipments support demand. Watch: Dec 17 guidance and pricing.\nAI financing · headwind: Higher yields increase the hurdle for debt-funded projects. Watch: Binding orders versus deferred capex.",
+      "prompt": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/ https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm https://www.viasat.com/news/ https://www.viasat.com/perspectives/corporate/2026/recap-of-viasat-in-2026/ https://www.viasat.com/news/latest-news/aviation/2026/viasat-simplifies-jetxp-business-aviation-service-plans-after-satellite-network-milestone/ https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Test these causal hypotheses against new data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "sectors",
         "items": [
           {
-            "title": "Driverless freight · emerging",
-            "why": "Commercial miles and factory integration could expand paid freight capacity.",
-            "clue": "Oct 28 Aurora reported 20+ trucks built.",
-            "watch": "200 trucks by end February.",
-            "tickers": "AUR",
+            "title": "Satellite services · emerging",
+            "why": "New capacity enables more aviation connectivity sales.",
+            "clue": "Oct 14 Viasat announced new JetXP plans.",
+            "watch": "Jan 1 plan launch and next service revenue.",
+            "tickers": "VSAT",
             "direction": "up"
           },
           {
-            "title": "Identity · emerging",
-            "why": "Agent identities may expand paid governance subscriptions.",
-            "clue": "Dec 1 Okta CEO identified agent governance opportunity.",
-            "watch": "Agent-specific ARR.",
-            "tickers": "OKTA",
+            "title": "Memory · accelerating",
+            "why": "Customer commitments and server memory shipments support demand.",
+            "clue": "Sep 30 Micron reported server LPDDR revenue more than doubled sequentially.",
+            "watch": "Dec 17 guidance and pricing.",
+            "tickers": "MU",
             "direction": "up"
           },
           {
             "title": "AI financing · headwind",
-            "why": "Elevated inflation increases risk of expensive infrastructure funding.",
-            "clue": "Dec 15 producer inflation and equity losses.",
-            "watch": "Funding costs and project delays.",
+            "why": "Higher yields increase the hurdle for debt-funded projects.",
+            "clue": "Dec 16 yield 4.90%.",
+            "watch": "Binding orders versus deferred capex.",
             "direction": "down"
           }
         ],
-        "note": "Separate demonstrated demand from possible revenue."
+        "note": "Capacity and price moves are not realized profits."
       }
     },
     {
       "category": "COMPANY",
-      "topic": "Autonomy · Emerging opportunity",
-      "title": "Aurora Innovation (AUR)",
-      "question": "Can driverless freight scale despite cash burn?",
-      "selfCheck": "• Known for: autonomous trucking service.\n• What's new: Oct 28 reported 20+ trucks built; February target exceeds 200.\n• Readthrough: Oct 28 Charger Logistics 500-truck nonbinding MOU; revenue conditional.\n• Management: Oct 28 CEO Urmson cited fleet ramp; CFO disclosed delay; score N/A.\n• Expectations: valuation and consensus unavailable; 2026 revenue guide $9M.\n• Watch: February fleet target; cash burn and safety.",
-      "prompt": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm Q3 operating loss $257M; Q4 expected cash use $250M. Nonbinding MOU is not an order. Score dimensions: specificity, outlook improvement, demand, commitments, confidence change (0–2 each). Four-month coverage incomplete; no defensible aggregate score or comparable trend. Research next measurable catalyst and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "topic": "Space · Emerging opportunity",
+      "title": "Viasat (VSAT)",
+      "question": "Can new satellite capacity lift cash generation over the next two quarters?",
+      "selfCheck": "• Known for: Satellite connectivity and defense technology.\n• What's new: Dec 9 Equatys award up to $2.6B; Jan 1 aviation plans.\n• Readthrough: Dec 14 Rocket Lab selected for Equatys buses; confirmed procurement, timing uncertain.\n• Management: Nov 5 shareholder letter reports positive free cash flow; CEO/CFO coverage insufficient, N/A.\n• Expectations: Consensus and valuation unavailable; Q2 loss $129M.\n• Watch: Aviation revenue, cash flow and funded contract milestones.",
+      "prompt": "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm https://www.viasat.com/news/ https://www.viasat.com/perspectives/corporate/2026/recap-of-viasat-in-2026/ https://www.viasat.com/news/latest-news/aviation/2026/viasat-simplifies-jetxp-business-aviation-service-plans-after-satellite-network-milestone/ Four-month coverage incomplete. All five dimensions unscored: specificity, outlook improvement, demand, commitments and confidence change lack sufficient attributed CEO/CFO coverage. Follow-up: Can new satellite capacity lift cash generation over the next two quarters? Test counterevidence and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "slide": 1,
       "dashboard": {
-        "basics": "Autonomous freight · Driver as a Service",
-        "catalyst": "Factory ramp could unlock paid driverless freight",
+        "basics": "Satellite connectivity · Defense technology",
+        "catalyst": "New satellite capacity and Equatys award",
         "metrics": [
           {
-            "value": "$3M",
-            "label": "Q3 revenue"
+            "value": "$1.18B",
+            "label": "Q2 revenue"
           },
           {
-            "value": "−$257M",
-            "label": "Q3 operating loss",
-            "tone": "down"
+            "value": "$370M",
+            "label": "Q2 adjusted EBITDA"
           },
           {
             "value": "N/A",
-            "label": "Management · insufficient evidence"
+            "label": "Management · insufficient · trend N/A"
           }
         ],
-        "network": "Charger Logistics: 500-truck nonbinding MOU, Oct 28",
-        "quote": "Oct 28 · CEO reports fleet ramp; CFO cites six-week delay",
-        "scale": "Cash burn · nonbinding demand · valuation unknown",
-        "target": "Over 200 trucks by end February",
-        "heatmapTicker": "DRIV"
+        "network": "Dec 14 Rocket Lab bus selection; confirmed procurement",
+        "quote": "Nov 5 · Shareholder letter reports positive free cash flow",
+        "scale": "Q2 loss $129M; contract ceiling not guaranteed sales",
+        "target": "Jan 1 aviation plans · next cash flow",
+        "heatmapTicker": "ARKX"
       }
     },
     {
       "category": "COMPANY",
       "topic": "Management conviction",
-      "title": "Aurora Innovation (AUR)",
-      "question": "Four-month window · available evidence",
-      "selfCheck": "Oct 28 · CEO Urmson: commercial driverless freight and assembly ramp · N/A · N/A · N/A\nOct 28 · CFO Maday: production six weeks behind; $9M 2026 revenue guide · N/A · N/A · N/A",
-      "prompt": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm Q3 operating loss $257M; Q4 expected cash use $250M. Nonbinding MOU is not an order. Score dimensions: specificity, outlook improvement, demand, commitments, confidence change (0–2 each). Four-month coverage incomplete; no defensible aggregate score or comparable trend. Research next measurable catalyst and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Viasat (VSAT)",
+      "question": "What supports the next 1–3 and 6–18 months?",
+      "selfCheck": "Nov 5 · Shareholder letter: positive free cash flow; two satellites entered service · N/A · N/A · N/A",
+      "prompt": "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm https://www.viasat.com/news/ https://www.viasat.com/perspectives/corporate/2026/recap-of-viasat-in-2026/ https://www.viasat.com/news/latest-news/aviation/2026/viasat-simplifies-jetxp-business-aviation-service-plans-after-satellite-network-milestone/ Four-month coverage incomplete. All five dimensions unscored: specificity, outlook improvement, demand, commitments and confidence change lack sufficient attributed CEO/CFO coverage. Follow-up: Can new satellite capacity lift cash generation over the next two quarters? Test counterevidence and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "management",
         "rows": [
           [
-            "Oct 28",
-            "CEO Urmson: commercial driverless freight and assembly ramp",
+            "Nov 5",
+            "Shareholder letter: positive free cash flow; two satellites entered service",
             "N/A",
             "N/A",
             "N/A"
+          ]
+        ],
+        "note": "Attributed CEO/CFO coverage insufficient; Q2 loss widened from $61M to $129M; no conviction arrows assigned."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Investment alternatives",
+      "title": "Viasat (VSAT)",
+      "question": "Which business exposures are comparable?",
+      "selfCheck": "IRDM · SESG\nASTS · SATL · BKSY\nAMZN · TMUS\nChart unavailable: constituent prices not verified.",
+      "prompt": "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm https://www.viasat.com/news/ https://www.viasat.com/perspectives/corporate/2026/recap-of-viasat-in-2026/ https://www.viasat.com/news/latest-news/aviation/2026/viasat-simplifies-jetxp-business-aviation-service-plans-after-satellite-network-milestone/ Candidate peers only; verify listing, size, overlap and price history. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "detail": {
+        "kind": "peers",
+        "peers": [
+          "IRDM · SESG",
+          "ASTS · SATL · BKSY",
+          "AMZN · TMUS"
+        ],
+        "insights": [],
+        "note": "Chart unavailable: complete constituent prices not retrieved. Candidate proxies; listing, size and sensitivity not fully verified."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Semiconductors · Coverage expansion",
+      "title": "Micron (MU)",
+      "question": "Can memory pricing and customer commitments sustain margins into spring?",
+      "selfCheck": "• Known for: DRAM, NAND and high-bandwidth memory.\n• What's new: Sep 30 record quarter; Dec 17 earnings test durability.\n• Readthrough: Dec 16 Apple $8.5B commitments confirmed; production starts 2028, not near-term sales.\n• Management: Sep 30 and Dec 16 CEO evidence; provisional 8/10, trend N/A.\n• Expectations: Consensus $62.3B revenue/$38.50 EPS vs guide $61.5B/$38.15; valuation unavailable.\n• Watch: Next-quarter pricing, capacity and margin; supply expansion risk.",
+      "prompt": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Four-month coverage incomplete. Aggregate provisional 8/10: specificity 2 (quantified quarterly guidance), outlook improvement 2 (FY27 stronger and sequential revenue guide), demand 2 (server LPDDR growth and customer qualifications), commitments 2 (Apple agreement), confidence change 0 (no comparable earlier attributed baseline). Individual statement scores unavailable. Follow-up: Can memory pricing and customer commitments sustain margins into spring? Test counterevidence and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "slide": 1,
+      "dashboard": {
+        "basics": "DRAM · NAND · AI memory",
+        "catalyst": "Memory earnings test pricing durability",
+        "metrics": [
+          {
+            "value": "$54.23B",
+            "label": "Q4 revenue"
+          },
+          {
+            "value": "$33.42",
+            "label": "Q4 adjusted EPS"
+          },
+          {
+            "value": "8/10",
+            "label": "Management · provisional · trend N/A"
+          }
+        ],
+        "network": "Dec 16 Apple $8.5B commitments; production 2028",
+        "quote": "Sep 30 · CEO expects stronger FY27; Dec 16 Apple agreement",
+        "scale": "New capacity could weaken pricing; valuation unavailable",
+        "target": "Dec 17 results · next-quarter margin guide",
+        "heatmapTicker": "SOXX"
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Management conviction",
+      "title": "Micron (MU)",
+      "question": "What supports the next 1–3 and 6–18 months?",
+      "selfCheck": "Sep 30 · CEO Mehrotra expects stronger FY27; customer agreements support durability · N/A · ↑ · ↑\nDec 16 · CEO Mehrotra describes Apple agreement as future collaboration framework · N/A · → · ↑",
+      "prompt": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Four-month coverage incomplete. Aggregate provisional 8/10: specificity 2 (quantified quarterly guidance), outlook improvement 2 (FY27 stronger and sequential revenue guide), demand 2 (server LPDDR growth and customer qualifications), commitments 2 (Apple agreement), confidence change 0 (no comparable earlier attributed baseline). Individual statement scores unavailable. Follow-up: Can memory pricing and customer commitments sustain margins into spring? Test counterevidence and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "detail": {
+        "kind": "management",
+        "rows": [
+          [
+            "Sep 30",
+            "CEO Mehrotra expects stronger FY27; customer agreements support durability",
+            "N/A",
+            "↑",
+            "↑"
           ],
           [
-            "Oct 28",
-            "CFO Maday: production six weeks behind; $9M 2026 revenue guide",
+            "Dec 16",
+            "CEO Mehrotra describes Apple agreement as future collaboration framework",
             "N/A",
-            "N/A",
-            "N/A"
+            "→",
+            "↑"
           ]
         ],
-        "note": "Q3 operating loss $257M; Q4 expected cash use $250M. Nonbinding MOU is not an order."
+        "note": "8/10 aggregate provisional, not per-statement scores. Apple production begins 2028; consumer NAND weakness and capacity risk. Arrows reflect potential business impact, not prior score changes."
       }
     },
     {
       "category": "COMPANY",
       "topic": "Investment alternatives",
-      "title": "Aurora Innovation (AUR)",
-      "question": "Two-month performance · equal starting weights",
-      "selfCheck": "PONY · WRD\nSERV · OUST · AEVA\nTSLA · MBLY\nChart unavailable: complete prices not verified.",
-      "prompt": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm Candidate proxies only; verify listings, size and exposure before calculating equal-weight cumulative returns. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Micron (MU)",
+      "question": "Which business exposures are comparable?",
+      "selfCheck": "SSNLF · HXSCL\nSIMO · AMBA · AIP\nAVGO · NVDA\nChart unavailable: constituent prices not verified.",
+      "prompt": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Candidate peers only; verify listing, size, overlap and price history. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "peers",
         "peers": [
-          "PONY · WRD",
-          "SERV · OUST · AEVA",
-          "TSLA · MBLY"
+          "SSNLF · HXSCL",
+          "SIMO · AMBA · AIP",
+          "AVGO · NVDA"
         ],
-        "insights": [
-          "Chart unavailable: no verified returns."
-        ],
-        "note": "Candidate proxies; size and sensitivity unverified. Complete constituent prices unavailable."
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Cybersecurity · Coverage expansion",
-      "title": "Okta (OKTA)",
-      "question": "Can agent governance add recurring revenue?",
-      "selfCheck": "• Known for: identity subscriptions.\n• What's new: Dec 1 current backlog grew 15%.\n• Readthrough: Microsoft identity bundling is a competitive hypothesis; dated event unverified.\n• Management: Dec 1 CEO McKinnon emphasized agent governance; score N/A.\n• Expectations: consensus and valuation unavailable.\n• Watch: Q4 backlog growth 12–13%; paid agent adoption.",
-      "prompt": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf Q4 current backlog growth guidance below Q3; free cash flow margin 27% versus 28% prior year. No agent-specific revenue verified. Score dimensions: specificity, outlook improvement, demand, commitments, confidence change (0–2 each). Four-month coverage incomplete; no defensible aggregate score or comparable trend. Research next measurable catalyst and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "slide": 1,
-      "dashboard": {
-        "basics": "Workforce and customer identity subscriptions",
-        "catalyst": "Agent governance expands the identity opportunity",
-        "metrics": [
-          {
-            "value": "$834M",
-            "label": "Q3 revenue"
-          },
-          {
-            "value": "+15%",
-            "label": "Current backlog growth",
-            "tone": "up"
-          },
-          {
-            "value": "N/A",
-            "label": "Management · insufficient evidence"
-          }
-        ],
-        "network": "Microsoft bundling risk; dated readthrough unverified",
-        "quote": "Dec 1 · CEO McKinnon emphasizes agent governance",
-        "scale": "Q4 backlog growth slows; agent revenue unquantified",
-        "target": "Q4 current backlog +12–13%; paid agent adoption",
-        "heatmapTicker": "CIBR"
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Management conviction",
-      "title": "Okta (OKTA)",
-      "question": "Four-month window · available evidence",
-      "selfCheck": "Dec 1 · CEO McKinnon: agent identities need governance · N/A · N/A · N/A",
-      "prompt": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf Q4 current backlog growth guidance below Q3; free cash flow margin 27% versus 28% prior year. No agent-specific revenue verified. Score dimensions: specificity, outlook improvement, demand, commitments, confidence change (0–2 each). Four-month coverage incomplete; no defensible aggregate score or comparable trend. Research next measurable catalyst and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "detail": {
-        "kind": "management",
-        "rows": [
-          [
-            "Dec 1",
-            "CEO McKinnon: agent identities need governance",
-            "N/A",
-            "N/A",
-            "N/A"
-          ]
-        ],
-        "note": "Q4 current backlog growth guidance below Q3; free cash flow margin 27% versus 28% prior year. No agent-specific revenue verified."
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Investment alternatives",
-      "title": "Okta (OKTA)",
-      "question": "Two-month performance · equal starting weights",
-      "selfCheck": "S · TENB\nRBRK · VRNS · NET\nMSFT · PANW\nChart unavailable: complete prices not verified.",
-      "prompt": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx https://s205.q4cdn.com/566291348/files/content_files/Q3-FY27-Posted-Commentary.pdf Candidate proxies only; verify listings, size and exposure before calculating equal-weight cumulative returns. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "detail": {
-        "kind": "peers",
-        "peers": [
-          "S · TENB",
-          "RBRK · VRNS · NET",
-          "MSFT · PANW"
-        ],
-        "insights": [
-          "Chart unavailable: no verified returns."
-        ],
-        "note": "Candidate proxies; size and sensitivity unverified. Complete constituent prices unavailable."
+        "insights": [],
+        "note": "Chart unavailable: complete constituent prices not retrieved. Candidate proxies; listing, size and sensitivity not fully verified."
       }
     }
   ],
@@ -231,7 +230,7 @@
       "12/10",
       "12/11"
     ],
-    "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Retained through Dec 11; Dec 14–15 unavailable.",
+    "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook.",
     "rows": [
       {
         "name": "Cybersecurity",
