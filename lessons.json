@@ -1,22 +1,22 @@
 {
-  "date": "Dec 16, 2026",
-  "selectionReason": "Dec 15 equity losses amid AI return and inflation concerns; https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/ https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc",
+  "date": "Dec 17, 2026",
+  "selectionReason": "Dec 16 chip-led rebound amid high yields; distinguish news and business milestones. https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/ https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf",
   "cards": [
     {
       "category": "LESSON",
-      "topic": "Thesis",
-      "title": "The thesis must survive daily gyrations",
-      "question": "What makes a thesis stronger than a daily price move?",
-      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
-      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
+      "topic": "Research",
+      "title": "Annotate price and volume with the news",
+      "question": "How do you separate a catalyst from noise?",
+      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
+      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
     },
     {
       "category": "LESSON",
       "topic": "Research",
-      "title": "Use both good and bad evidence",
-      "question": "What would invalidate a bullish company story?",
-      "selfCheck": "Track earnings, dilution, execution, competitive threats and demand changes alongside positive news. A thesis needs an explicit failure condition.",
-      "prompt": "Explain the investing lesson 'Use both good and bad evidence', with a practical example, limits and what evidence would falsify it."
+      "title": "Look for the next technology inflection",
+      "question": "What can make a company relevant before consensus notices?",
+      "selfCheck": "Track emerging products, industry transitions and adoption milestones. Ask which companies can capture real revenue from the shift.",
+      "prompt": "Explain the investing lesson 'Look for the next technology inflection', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
