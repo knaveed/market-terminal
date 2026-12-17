@@ -6292,6 +6292,330 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 17, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Market drivers",
+          "title": "Chip rebound meets expensive capital",
+          "question": "What confirms the next business inflection?",
+          "selfCheck": "Chip demand: Dec 16 Apple–Micron commitment helped revive semiconductor sentiment. Watch: Micron earnings tonight and next-quarter guide.\nExport uncertainty: Dec 17 reporting points to possible easing, but export rules remain uncertain. Watch: Actual policy text and congressional testimony.\nBorrowing costs: Dec 16 ten-year yield reached 4.90%; expensive financing threatens capital-intensive projects. Watch: Jobless claims and next inflation readings.",
+          "prompt": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/ https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Test these causal hypotheses against new data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "Chip demand",
+                "why": "Dec 16 Apple–Micron commitment helped revive semiconductor sentiment.",
+                "watch": "Micron earnings tonight and next-quarter guide."
+              },
+              {
+                "title": "Export uncertainty",
+                "why": "Dec 17 reporting points to possible easing, but export rules remain uncertain.",
+                "watch": "Actual policy text and congressional testimony."
+              },
+              {
+                "title": "Borrowing costs",
+                "why": "Dec 16 ten-year yield reached 4.90%; expensive financing threatens capital-intensive projects.",
+                "watch": "Jobless claims and next inflation readings."
+              }
+            ],
+            "note": "A rally is not proof of durable earnings."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Capacity turns into commercial tests",
+          "question": "What confirms the next business inflection?",
+          "selfCheck": "Satellite services · emerging: New capacity enables more aviation connectivity sales. Watch: Jan 1 plan launch and next service revenue.\nMemory · accelerating: Customer commitments and server memory shipments support demand. Watch: Dec 17 guidance and pricing.\nAI financing · headwind: Higher yields increase the hurdle for debt-funded projects. Watch: Binding orders versus deferred capex.",
+          "prompt": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/ https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm https://www.viasat.com/news/ https://www.viasat.com/perspectives/corporate/2026/recap-of-viasat-in-2026/ https://www.viasat.com/news/latest-news/aviation/2026/viasat-simplifies-jetxp-business-aviation-service-plans-after-satellite-network-milestone/ https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Test these causal hypotheses against new data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Satellite services · emerging",
+                "why": "New capacity enables more aviation connectivity sales.",
+                "clue": "Oct 14 Viasat announced new JetXP plans.",
+                "watch": "Jan 1 plan launch and next service revenue.",
+                "tickers": "VSAT",
+                "direction": "up"
+              },
+              {
+                "title": "Memory · accelerating",
+                "why": "Customer commitments and server memory shipments support demand.",
+                "clue": "Sep 30 Micron reported server LPDDR revenue more than doubled sequentially.",
+                "watch": "Dec 17 guidance and pricing.",
+                "tickers": "MU",
+                "direction": "up"
+              },
+              {
+                "title": "AI financing · headwind",
+                "why": "Higher yields increase the hurdle for debt-funded projects.",
+                "clue": "Dec 16 yield 4.90%.",
+                "watch": "Binding orders versus deferred capex.",
+                "direction": "down"
+              }
+            ],
+            "note": "Capacity and price moves are not realized profits."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Space · Emerging opportunity",
+          "title": "Viasat (VSAT)",
+          "question": "Can new satellite capacity lift cash generation over the next two quarters?",
+          "selfCheck": "• Known for: Satellite connectivity and defense technology.\n• What's new: Dec 9 Equatys award up to $2.6B; Jan 1 aviation plans.\n• Readthrough: Dec 14 Rocket Lab selected for Equatys buses; confirmed procurement, timing uncertain.\n• Management: Nov 5 shareholder letter reports positive free cash flow; CEO/CFO coverage insufficient, N/A.\n• Expectations: Consensus and valuation unavailable; Q2 loss $129M.\n• Watch: Aviation revenue, cash flow and funded contract milestones.",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm https://www.viasat.com/news/ https://www.viasat.com/perspectives/corporate/2026/recap-of-viasat-in-2026/ https://www.viasat.com/news/latest-news/aviation/2026/viasat-simplifies-jetxp-business-aviation-service-plans-after-satellite-network-milestone/ Four-month coverage incomplete. All five dimensions unscored: specificity, outlook improvement, demand, commitments and confidence change lack sufficient attributed CEO/CFO coverage. Follow-up: Can new satellite capacity lift cash generation over the next two quarters? Test counterevidence and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Satellite connectivity · Defense technology",
+            "catalyst": "New satellite capacity and Equatys award",
+            "metrics": [
+              {
+                "value": "$1.18B",
+                "label": "Q2 revenue"
+              },
+              {
+                "value": "$370M",
+                "label": "Q2 adjusted EBITDA"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · insufficient · trend N/A"
+              }
+            ],
+            "network": "Dec 14 Rocket Lab bus selection; confirmed procurement",
+            "quote": "Nov 5 · Shareholder letter reports positive free cash flow",
+            "scale": "Q2 loss $129M; contract ceiling not guaranteed sales",
+            "target": "Jan 1 aviation plans · next cash flow",
+            "heatmapTicker": "ARKX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Viasat (VSAT)",
+          "question": "What supports the next 1–3 and 6–18 months?",
+          "selfCheck": "Nov 5 · Shareholder letter: positive free cash flow; two satellites entered service · N/A · N/A · N/A",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm https://www.viasat.com/news/ https://www.viasat.com/perspectives/corporate/2026/recap-of-viasat-in-2026/ https://www.viasat.com/news/latest-news/aviation/2026/viasat-simplifies-jetxp-business-aviation-service-plans-after-satellite-network-milestone/ Four-month coverage incomplete. All five dimensions unscored: specificity, outlook improvement, demand, commitments and confidence change lack sufficient attributed CEO/CFO coverage. Follow-up: Can new satellite capacity lift cash generation over the next two quarters? Test counterevidence and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 5",
+                "Shareholder letter: positive free cash flow; two satellites entered service",
+                "N/A",
+                "N/A",
+                "N/A"
+              ]
+            ],
+            "note": "Attributed CEO/CFO coverage insufficient; Q2 loss widened from $61M to $129M; no conviction arrows assigned."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Viasat (VSAT)",
+          "question": "Which business exposures are comparable?",
+          "selfCheck": "IRDM · SESG\nASTS · SATL · BKSY\nAMZN · TMUS\nChart unavailable: constituent prices not verified.",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648dex992.htm https://www.viasat.com/news/ https://www.viasat.com/perspectives/corporate/2026/recap-of-viasat-in-2026/ https://www.viasat.com/news/latest-news/aviation/2026/viasat-simplifies-jetxp-business-aviation-service-plans-after-satellite-network-milestone/ Candidate peers only; verify listing, size, overlap and price history. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "IRDM · SESG",
+              "ASTS · SATL · BKSY",
+              "AMZN · TMUS"
+            ],
+            "insights": [],
+            "note": "Chart unavailable: complete constituent prices not retrieved. Candidate proxies; listing, size and sensitivity not fully verified."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Semiconductors · Coverage expansion",
+          "title": "Micron (MU)",
+          "question": "Can memory pricing and customer commitments sustain margins into spring?",
+          "selfCheck": "• Known for: DRAM, NAND and high-bandwidth memory.\n• What's new: Sep 30 record quarter; Dec 17 earnings test durability.\n• Readthrough: Dec 16 Apple $8.5B commitments confirmed; production starts 2028, not near-term sales.\n• Management: Sep 30 and Dec 16 CEO evidence; provisional 8/10, trend N/A.\n• Expectations: Consensus $62.3B revenue/$38.50 EPS vs guide $61.5B/$38.15; valuation unavailable.\n• Watch: Next-quarter pricing, capacity and margin; supply expansion risk.",
+          "prompt": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Four-month coverage incomplete. Aggregate provisional 8/10: specificity 2 (quantified quarterly guidance), outlook improvement 2 (FY27 stronger and sequential revenue guide), demand 2 (server LPDDR growth and customer qualifications), commitments 2 (Apple agreement), confidence change 0 (no comparable earlier attributed baseline). Individual statement scores unavailable. Follow-up: Can memory pricing and customer commitments sustain margins into spring? Test counterevidence and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "slide": 1,
+          "dashboard": {
+            "basics": "DRAM · NAND · AI memory",
+            "catalyst": "Memory earnings test pricing durability",
+            "metrics": [
+              {
+                "value": "$54.23B",
+                "label": "Q4 revenue"
+              },
+              {
+                "value": "$33.42",
+                "label": "Q4 adjusted EPS"
+              },
+              {
+                "value": "8/10",
+                "label": "Management · provisional · trend N/A"
+              }
+            ],
+            "network": "Dec 16 Apple $8.5B commitments; production 2028",
+            "quote": "Sep 30 · CEO expects stronger FY27; Dec 16 Apple agreement",
+            "scale": "New capacity could weaken pricing; valuation unavailable",
+            "target": "Dec 17 results · next-quarter margin guide",
+            "heatmapTicker": "SOXX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Micron (MU)",
+          "question": "What supports the next 1–3 and 6–18 months?",
+          "selfCheck": "Sep 30 · CEO Mehrotra expects stronger FY27; customer agreements support durability · N/A · ↑ · ↑\nDec 16 · CEO Mehrotra describes Apple agreement as future collaboration framework · N/A · → · ↑",
+          "prompt": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Four-month coverage incomplete. Aggregate provisional 8/10: specificity 2 (quantified quarterly guidance), outlook improvement 2 (FY27 stronger and sequential revenue guide), demand 2 (server LPDDR growth and customer qualifications), commitments 2 (Apple agreement), confidence change 0 (no comparable earlier attributed baseline). Individual statement scores unavailable. Follow-up: Can memory pricing and customer commitments sustain margins into spring? Test counterevidence and valuation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Sep 30",
+                "CEO Mehrotra expects stronger FY27; customer agreements support durability",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Dec 16",
+                "CEO Mehrotra describes Apple agreement as future collaboration framework",
+                "N/A",
+                "→",
+                "↑"
+              ]
+            ],
+            "note": "8/10 aggregate provisional, not per-statement scores. Apple production begins 2028; consumer NAND weakness and capacity risk. Arrows reflect potential business impact, not prior score changes."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Micron (MU)",
+          "question": "Which business exposures are comparable?",
+          "selfCheck": "SSNLF · HXSCL\nSIMO · AMBA · AIP\nAVGO · NVDA\nChart unavailable: constituent prices not verified.",
+          "prompt": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707 Candidate peers only; verify listing, size, overlap and price history. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "SSNLF · HXSCL",
+              "SIMO · AMBA · AIP",
+              "AVGO · NVDA"
+            ],
+            "insights": [],
+            "note": "Chart unavailable: complete constituent prices not retrieved. Candidate proxies; listing, size and sensitivity not fully verified."
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11"
+        ],
+        "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11; Dec 14–16 unavailable in retrieved workbook.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16,
+              -2.48,
+              4.11,
+              -2.68,
+              -0.15,
+              -0.38
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08,
+              -3.22,
+              -1.14,
+              3.46,
+              -2.09,
+              3.64
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59,
+              -1.75,
+              -0.79,
+              0.98,
+              0.09,
+              1.34
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03,
+              -2.06,
+              -1.78,
+              5.56,
+              2.29,
+              -0.9
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5,
+              -0.95,
+              0.45,
+              0.05,
+              -2.93,
+              0.25
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
