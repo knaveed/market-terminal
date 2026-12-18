@@ -1,45 +1,45 @@
 {
-  "date": "Dec 17, 2026 · Week 6 / Day 3 · Opportunity cost and resource allocation",
+  "date": "Dec 18, 2026 · Week 6 / Day 4 · High-leverage technical investments",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 6 / Day 3 · Opportunity cost",
-      "title": "Own what gets displaced",
-      "question": "A PCIe rescue needs four specialist days; a second platform loses its planned review. What must your plan include?",
-      "selfCheck": "Name both gate impacts, the displaced review owner and recovery date. Compare alternatives before committing shared capacity.",
-      "prompt": "Give me two platform schedules; challenge my opportunity-cost analysis and recovery plan."
+      "topic": "Week 6 / Day 4 · Reusable evidence",
+      "title": "Build once, qualify each use",
+      "question": "Three PCIe platforms repeat connector EM extraction. What shared investment would you sponsor?",
+      "selfCheck": "Create a versioned model library with a maintainer, correlation limits and adoption owners. Require each platform to verify applicability before signoff.",
+      "prompt": "Coach me to write a one-page connector model-library charter with reuse limits and measurable outcomes."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 6 / Day 3 · Delegation and capacity",
-      "title": "Delegate the work, retain the outcome",
-      "question": "An EM/TDR mismatch needs expert judgment, but fixture checks consume the expert's time. How do you redistribute work?",
-      "selfCheck": "Delegate repeatable checks with clear acceptance criteria and a checkpoint. Negotiate capacity with the lab lead and retain correlation accountability.",
-      "prompt": "Role-play the lab lead; help me negotiate a delegation plan with escalation triggers."
+      "topic": "Week 6 / Day 4 · Adoption and influence",
+      "title": "Make reuse worth adopting",
+      "question": "Lab and SI leads resist a common TDR correlation workflow. How do you earn their commitment?",
+      "selfCheck": "Agree on reference planes and acceptance tolerances; pilot with both leads. Measure rework and assign maintenance ownership before scaling.",
+      "prompt": "Role-play skeptical lab and SI leads; help me negotiate a pilot and adoption criteria."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 6 / Day 3 · Constrained allocation",
-      "title": "Protect the critical eight hours",
-      "question": "You have eight bench hours: mandatory BER test (5h), PDN gate test (3h), optional crosstalk sweep (4h). What gets funded?",
-      "selfCheck": "Reserve five and three hours for mandatory tests if both are ready. Defer the sweep, name its owner and agree on a fallback if readiness changes.",
-      "prompt": "Give me a bench schedule with setup dependencies; grade my allocation and explicit deferrals."
+      "topic": "Week 6 / Day 4 · Investment payback",
+      "title": "Invest in the recurring bottleneck",
+      "question": "A PDN automation pilot costs 6 engineer-days and saves 2 per release. Four releases are planned. Is it worth funding?",
+      "selfCheck": "Gross savings are 8 days, net 2 before maintenance. Check adoption uncertainty, critical-path benefit and mandatory gate capacity.",
+      "prompt": "Give me three automation investments; challenge my payback assumptions and rank them under limited capacity."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 6 / Day 3 · Decision and displacement",
-      "title": "Say what stops",
-      "question": "A director requests extra channel optimization while a PDN release risk is open. Give a 20-second response.",
-      "selfCheck": "Lead with gate exposure and confirmed evidence; state uncertain optimization value. Recommend deferral and ask for a capacity decision by a named checkpoint.",
-      "prompt": "Act as my director; challenge my refusal and score my concise, risk-first alternative."
+      "topic": "Week 6 / Day 4 · Investment decision brief",
+      "title": "Ask for a bounded bet",
+      "question": "Repeated crosstalk setup errors delay reviews. Pitch a shared validation tool to your director in 20 seconds.",
+      "selfCheck": "Lead with recurring delay and observed evidence; distinguish projected savings from measured results. Request a time-boxed pilot, owner and success metric.",
+      "prompt": "Act as my director; critique my 20-second investment pitch and ask for a stop criterion."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 6 / Day 3 · Weeks 1–5 spiral review",
-      "title": "Stop work without losing trust",
-      "question": "Three teams want the same EM specialist before freeze. Lead a decision meeting with one mandatory correlation gap and two optional studies.",
-      "selfCheck": "Agree on gate criteria, readiness and opportunity cost; secure owners and restart triggers for deferred work. Record decision authority and preserve signoff evidence.",
-      "prompt": "Run a five-minute allocation meeting; score my influence, uncertainty, bottleneck management and signoff judgment."
+      "topic": "Week 6 / Day 4 · Weeks 1–5 spiral review",
+      "title": "Scale the method, not the waiver",
+      "question": "A shared EM model passes correlation on one board but misses TDR on another. Lead an adoption decision.",
+      "selfCheck": "Bound the model's valid domain, assign gap owners and prioritize a discriminating test. Restrict reuse until criteria are met; document decision authority and gate impact.",
+      "prompt": "Run a mock methodology review; score my risk framing, influence, investment judgment and signoff discipline."
     }
   ]
 }
