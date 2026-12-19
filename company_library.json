@@ -6930,6 +6930,327 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 19, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Macro · Dec 18 close",
+          "title": "Rally meets inflation and earnings tests",
+          "question": "What could change the business outlook?",
+          "selfCheck": "Inflation: Dec 18: Fed Williams signaled potential further tightening; higher borrowing costs pressure valuations. Watch: Dec 23 core PCE versus 3.3% forecast.\nAI earnings: Micron warned of export and demand constraints despite beating estimates. Watch: Next chip order and revenue guidance.",
+          "prompt": "https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/ Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "Inflation",
+                "why": "Dec 18: Fed Williams signaled potential further tightening; higher borrowing costs pressure valuations.",
+                "watch": "Dec 23 core PCE versus 3.3% forecast."
+              },
+              {
+                "title": "AI earnings",
+                "why": "Micron warned of export and demand constraints despite beating estimates.",
+                "watch": "Next chip order and revenue guidance."
+              }
+            ],
+            "note": "A rebound is not proof of stronger earnings."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Satellite capacity and testing demand",
+          "question": "What could change the business outlook?",
+          "selfCheck": "Satellite network renewal · emerging: Replacement satellites support service reliability; next-generation capacity may expand sales. Watch: Next launch and service revenue.\nAI test demand · accelerating: More complex memory and interconnects increase test requirements. Watch: Q4 semiconductor test revenue.\nChip demand constraints: Export controls and China weakness can reduce accessible demand. Watch: Customer order revisions.",
+          "prompt": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Satellite network renewal · emerging",
+                "why": "Replacement satellites support service reliability; next-generation capacity may expand sales.",
+                "clue": "Nov 5 Globalstar disclosed launch and regulatory progress.",
+                "watch": "Next launch and service revenue.",
+                "tickers": "GSAT",
+                "direction": "up"
+              },
+              {
+                "title": "AI test demand · accelerating",
+                "why": "More complex memory and interconnects increase test requirements.",
+                "clue": "Oct 27 Teradyne reported record memory and integrated systems test revenue.",
+                "watch": "Q4 semiconductor test revenue.",
+                "tickers": "TER",
+                "direction": "up"
+              },
+              {
+                "title": "Chip demand constraints",
+                "why": "Export controls and China weakness can reduce accessible demand.",
+                "clue": "Dec 17 Micron earnings warning; earlier origin not verified.",
+                "watch": "Customer order revisions.",
+                "tickers": "MU · SOXX",
+                "direction": "down"
+              }
+            ],
+            "note": "Commercial milestones matter more than Friday's price rally."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Space · Emerging opportunity",
+          "title": "Globalstar (GSAT)",
+          "question": "Can satellite renewal and merger milestones unlock value without execution delays?",
+          "selfCheck": "• Known for: Mobile satellite services and IoT connectivity.\n• What's new: Nov 5 replacement launch and C-3 approvals.\n• Readthrough: Amazon October FCC approval confirmed; acquisition remains conditional, growth benefits inferred.\n• Management: Nov 5 Jacobs cited deployment progress; four-month coverage incomplete, N/A.\n• Expectations: Current valuation and consensus unavailable.\n• Watch: HIBLEO-4 milestones, regulatory approvals and service revenue; merger delay risk.",
+          "prompt": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results Nov 5 release confirms October FCC license-transfer approval; remaining conditions and 2027 closing are uncertain. Score N/A: specificity and commitments visible, but comparable outlook, quantified orders and confidence change not sufficiently reviewed across Aug 19–Dec 19. No prior score. Follow-up: Can satellite renewal and merger milestones unlock value without execution delays? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Satellite connectivity · Commercial IoT",
+            "catalyst": "Replacement launch advances network renewal",
+            "metrics": [
+              {
+                "value": "$70.9M",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "N/A",
+                "label": "Second financial metric unverified"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · trend N/A"
+              }
+            ],
+            "network": "Amazon · October FCC license approval; deal conditional",
+            "quote": "Nov 5 · CEO Jacobs highlighted replacement launch and regulatory progress",
+            "scale": "Merger conditions · Launch execution · Valuation unverified",
+            "target": "Next HIBLEO-4 milestone and quarterly revenue",
+            "heatmapTicker": "ARKX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Globalstar (GSAT)",
+          "question": "Four-month window · available evidence",
+          "selfCheck": "Nov 5 · CEO Jacobs: replacement launch and regulatory progress · N/A · ↑ · ↑",
+          "prompt": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results Nov 5 release confirms October FCC license-transfer approval; remaining conditions and 2027 closing are uncertain. Score N/A: specificity and commitments visible, but comparable outlook, quantified orders and confidence change not sufficiently reviewed across Aug 19–Dec 19. No prior score. Follow-up: Can satellite renewal and merger milestones unlock value without execution delays? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 5",
+                "CEO Jacobs: replacement launch and regulatory progress",
+                "N/A",
+                "↑",
+                "↑"
+              ]
+            ],
+            "note": "Impact arrows are hypotheses, not confidence trends. Remaining approvals and launch conditions; four-month coverage incomplete."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Globalstar (GSAT)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "IRDM · VSAT\nASTS · SATL · BKSY\nAMZN · TMUS\nChart unavailable: complete aligned closing prices not verified.",
+          "prompt": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results Nov 5 release confirms October FCC license-transfer approval; remaining conditions and 2027 closing are uncertain. Score N/A: specificity and commitments visible, but comparable outlook, quantified orders and confidence change not sufficiently reviewed across Aug 19–Dec 19. No prior score. Follow-up: Can satellite renewal and merger milestones unlock value without execution delays? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY Candidate proxies; verify listings, size and exposure before comparison. No quantified returns available.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "IRDM · VSAT",
+              "ASTS · SATL · BKSY",
+              "AMZN · TMUS"
+            ],
+            "insights": [],
+            "note": "Chart unavailable: complete constituent prices through Dec 18 not verified. Candidate exposure proxies; size and sensitivity unverified."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Semiconductors · Coverage expansion",
+          "title": "Teradyne (TER)",
+          "question": "Can AI memory and interconnect test sustain growth into 2027?",
+          "selfCheck": "• Known for: Semiconductor and product testing, robotics.\n• What's new: Oct 27 record memory and integrated systems test sales.\n• Readthrough: Micron Dec 17 demand warning may constrain test orders; inferred, no supplier contract verified.\n• Management: Oct 27 CEO Greg Smith cited broad AI demand; N/A, incomplete coverage.\n• Expectations: Valuation and consensus unavailable.\n• Watch: Q4 $1.25–1.35B revenue; sequential slowdown and export risk.",
+          "prompt": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 Score N/A: specificity and demand evident; outlook comparison, binding commitments and confidence change not fully verified over four months. Q4 guide midpoint below Q3; no prior score. Follow-up: Can AI memory and interconnect test sustain growth into 2027? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "slide": 1,
+          "dashboard": {
+            "basics": "Automated chip testing · Robotics",
+            "catalyst": "Record AI memory and systems test sales",
+            "metrics": [
+              {
+                "value": "$1.306B",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "+70%",
+                "label": "Revenue YoY",
+                "tone": "up"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · trend N/A"
+              }
+            ],
+            "network": "Micron Dec 17 warning → possible test-order risk (inferred)",
+            "quote": "Oct 27 · CEO Smith cited demand across AI test categories",
+            "scale": "Q4 midpoint below Q3 · Export risk · Valuation unverified",
+            "target": "Q4 revenue $1.25–1.35B and repeat memory orders",
+            "heatmapTicker": "SOXX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Teradyne (TER)",
+          "question": "Four-month window · available evidence",
+          "selfCheck": "Oct 27 · CEO Smith: broad AI demand drove results above guidance · N/A · ↑ · ↑\nOct 27 · Company guidance: Q4 revenue $1.25–1.35B · N/A · → · →",
+          "prompt": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 Score N/A: specificity and demand evident; outlook comparison, binding commitments and confidence change not fully verified over four months. Q4 guide midpoint below Q3; no prior score. Follow-up: Can AI memory and interconnect test sustain growth into 2027? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Oct 27",
+                "CEO Smith: broad AI demand drove results above guidance",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Oct 27",
+                "Company guidance: Q4 revenue $1.25–1.35B",
+                "N/A",
+                "→",
+                "→"
+              ]
+            ],
+            "note": "Impact arrows are hypotheses. Q3 revenue fell sequentially; Q4 midpoint below Q3. Four-month coverage incomplete."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Teradyne (TER)",
+          "question": "Two-month performance · equal starting weights",
+          "selfCheck": "ATEYY · COHU\nAEHR · FORM · AIP\nKEYS · CAMT\nChart unavailable: complete aligned closing prices not verified.",
+          "prompt": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 Score N/A: specificity and demand evident; outlook comparison, binding commitments and confidence change not fully verified over four months. Q4 guide midpoint below Q3; no prior score. Follow-up: Can AI memory and interconnect test sustain growth into 2027? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY Candidate proxies; verify listings, size and exposure before comparison. No quantified returns available.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "ATEYY · COHU",
+              "AEHR · FORM · AIP",
+              "KEYS · CAMT"
+            ],
+            "insights": [],
+            "note": "Chart unavailable: complete constituent prices through Dec 18 not verified. Candidate exposure proxies; size and sensitivity unverified."
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11"
+        ],
+        "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16,
+              -2.48,
+              4.11,
+              -2.68,
+              -0.15,
+              -0.38
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08,
+              -3.22,
+              -1.14,
+              3.46,
+              -2.09,
+              3.64
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59,
+              -1.75,
+              -0.79,
+              0.98,
+              0.09,
+              1.34
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03,
+              -2.06,
+              -1.78,
+              5.56,
+              2.29,
+              -0.9
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5,
+              -0.95,
+              0.45,
+              0.05,
+              -2.93,
+              0.25
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
