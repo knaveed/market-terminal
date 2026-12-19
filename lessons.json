@@ -1,34 +1,34 @@
 {
-  "date": "Dec 18, 2026",
-  "selectionReason": "Dec 17 chip-led rebound and Dec 18 inflation/AI spending uncertainty: compare peers and realized profits, not price predictions.",
+  "date": "Dec 19, 2026",
+  "selectionReason": "Dec 18 rally and record options-expiry volume: distinguish price/volume noise from business evidence. Reuters: https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1",
   "cards": [
     {
-      "id": "HL005",
+      "id": "HL003",
       "category": "LESSON",
       "topic": "Research",
-      "title": "Compare a company with its competitors",
-      "question": "Why research peers instead of one ticker in isolation?",
-      "selfCheck": "A peer comparison reveals whether the change is company-specific, sector-wide, or a market effect. Choose peers with genuinely similar economics.",
+      "title": "Annotate price and volume with the news",
+      "question": "How do you separate a catalyst from noise?",
+      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
       "conditions": [
-        "sector_rotation",
-        "earnings"
+        "news",
+        "volatility"
       ],
       "sourceFile": "20261107_135626.jpg",
-      "prompt": "Explain the investing lesson 'Compare a company with its competitors', with a practical example, limits and what evidence would falsify it."
+      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
     },
     {
-      "id": "HL024",
+      "id": "HL017",
       "category": "LESSON",
-      "topic": "Valuation",
-      "title": "Watch the gap between promise and profits",
-      "question": "What if a growth company does not deliver expected earnings?",
-      "selfCheck": "A stock priced for rapid growth can suffer multiple compression when earnings miss. Compare forward expectations with realized operating progress.",
+      "topic": "Volume",
+      "title": "Volume has more than one shape",
+      "question": "Why can high and low trading volume mean different things?",
+      "selfCheck": "Look for U-shaped or stable activity, liquidity changes, and the comparison baseline. Raw volume without context is ambiguous.",
       "conditions": [
-        "earnings",
-        "valuation"
+        "volume_shift",
+        "breakout"
       ],
-      "sourceFile": "20261107_135605.jpg",
-      "prompt": "Explain the investing lesson 'Watch the gap between promise and profits', with a practical example, limits and what evidence would falsify it."
+      "sourceFile": "20261107_135740.jpg",
+      "prompt": "Explain the investing lesson 'Volume has more than one shape', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
