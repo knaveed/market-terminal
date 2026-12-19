@@ -1,209 +1,216 @@
 {
-  "date": "Dec 18, 2026",
+  "date": "Dec 19, 2026",
   "cards": [
     {
       "category": "MARKET",
-      "topic": "Market drivers",
-      "title": "Rebound meets inflation test",
-      "question": "Which measurable signals matter next?",
-      "selfCheck": "Rates: Dec 18 Reuters: core PCE consensus 3.3% YoY; persistent inflation could raise borrowing costs. Dec 23 PCE versus consensus.\nAI earnings: Dec 17 S&P 500 +3.2%, Nasdaq +4.1%; chip-led rebound does not establish returns on AI spending. Customer capex and realized AI margins.",
-      "prompt": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/ https://sg.finance.yahoo.com/news/major-us-stock-indexes-fared-214033744.html Assess causal evidence and next confirmation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11. Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "topic": "Macro · Dec 18 close",
+      "title": "Rally meets inflation and earnings tests",
+      "question": "What could change the business outlook?",
+      "selfCheck": "Inflation: Dec 18: Fed Williams signaled potential further tightening; higher borrowing costs pressure valuations. Watch: Dec 23 core PCE versus 3.3% forecast.\nAI earnings: Micron warned of export and demand constraints despite beating estimates. Watch: Next chip order and revenue guidance.",
+      "prompt": "https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/ Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "macro",
         "items": [
           {
-            "title": "Rates",
-            "why": "Dec 18 Reuters: core PCE consensus 3.3% YoY; persistent inflation could raise borrowing costs.",
-            "watch": "Dec 23 PCE versus consensus."
+            "title": "Inflation",
+            "why": "Dec 18: Fed Williams signaled potential further tightening; higher borrowing costs pressure valuations.",
+            "watch": "Dec 23 core PCE versus 3.3% forecast."
           },
           {
             "title": "AI earnings",
-            "why": "Dec 17 S&P 500 +3.2%, Nasdaq +4.1%; chip-led rebound does not establish returns on AI spending.",
-            "watch": "Customer capex and realized AI margins."
+            "why": "Micron warned of export and demand constraints despite beating estimates.",
+            "watch": "Next chip order and revenue guidance."
           }
         ],
-        "note": "A price rebound is not proof of better cash flows."
+        "note": "A rebound is not proof of stronger earnings."
       }
     },
     {
       "category": "MARKET",
       "topic": "Sector inflections",
-      "title": "Lower costs and new security tools",
-      "question": "Which measurable signals matter next?",
-      "selfCheck": "EV cost reduction · emerging: Lower component costs could improve affordable EV unit economics. H1 2027 vehicle reveal and validated costs.\nSecurity automation · emerging: Unified agent workspace could reduce security operations workload and support product adoption. Paid deployments and billings.\nFinancing pressure: Higher borrowing costs can delay capital-heavy projects and vehicle purchases. Dec 23 PCE and financing terms.",
-      "prompt": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/ https://sg.finance.yahoo.com/news/major-us-stock-indexes-fared-214033744.html https://lucidmotors.gcs-web.com/news-releases/news-release-details/lucid-reveals-next-generation-midsize-vehicle-architecture-and https://ir.lucidmotors.com/news-releases/news-release-details/lucid-announces-third-quarter-2026-results-reduces-cash/ https://ir.lucidmotors.com/news-releases/news-release-details/lucid-receive-new-investments-pif-and-uber-uber-and-lucid-expand https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results https://www.fortinet.com/corporate/about-us/newsroom/press-releases https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors/ Assess causal evidence and next confirmation. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11. Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Satellite capacity and testing demand",
+      "question": "What could change the business outlook?",
+      "selfCheck": "Satellite network renewal · emerging: Replacement satellites support service reliability; next-generation capacity may expand sales. Watch: Next launch and service revenue.\nAI test demand · accelerating: More complex memory and interconnects increase test requirements. Watch: Q4 semiconductor test revenue.\nChip demand constraints: Export controls and China weakness can reduce accessible demand. Watch: Customer order revisions.",
+      "prompt": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "sectors",
         "items": [
           {
-            "title": "EV cost reduction · emerging",
-            "why": "Lower component costs could improve affordable EV unit economics.",
-            "clue": "Dec 8 Lucid Atlas design disclosure.",
-            "watch": "H1 2027 vehicle reveal and validated costs.",
-            "tickers": "LCID",
+            "title": "Satellite network renewal · emerging",
+            "why": "Replacement satellites support service reliability; next-generation capacity may expand sales.",
+            "clue": "Nov 5 Globalstar disclosed launch and regulatory progress.",
+            "watch": "Next launch and service revenue.",
+            "tickers": "GSAT",
             "direction": "up"
           },
           {
-            "title": "Security automation · emerging",
-            "why": "Unified agent workspace could reduce security operations workload and support product adoption.",
-            "clue": "Dec 17 FortiAgent announcement.",
-            "watch": "Paid deployments and billings.",
-            "tickers": "FTNT",
+            "title": "AI test demand · accelerating",
+            "why": "More complex memory and interconnects increase test requirements.",
+            "clue": "Oct 27 Teradyne reported record memory and integrated systems test revenue.",
+            "watch": "Q4 semiconductor test revenue.",
+            "tickers": "TER",
             "direction": "up"
           },
           {
-            "title": "Financing pressure",
-            "why": "Higher borrowing costs can delay capital-heavy projects and vehicle purchases.",
-            "clue": "Dec 9 Fed hike, reported Dec 18.",
-            "watch": "Dec 23 PCE and financing terms.",
+            "title": "Chip demand constraints",
+            "why": "Export controls and China weakness can reduce accessible demand.",
+            "clue": "Dec 17 Micron earnings warning; earlier origin not verified.",
+            "watch": "Customer order revisions.",
+            "tickers": "MU · SOXX",
             "direction": "down"
           }
         ],
-        "note": "Product announcements need commercial evidence."
+        "note": "Commercial milestones matter more than Friday's price rally."
       }
     },
     {
       "category": "COMPANY",
-      "topic": "EV / Autonomy · Emerging opportunity",
-      "title": "Lucid (LCID)",
-      "question": "Can lower-cost architecture improve the path to profitable scale?",
-      "selfCheck": "• Known for: Premium EVs and mobility partnerships.\n• What's new: Dec 8 Atlas drive unit targets 37% lower component cost.\n• Readthrough: Apr 14 Uber expanded purchase commitment to 35,000 vehicles; confirmed, revenue timing uncertain.\n• Management: Nov 9 CEO turnaround progress; N/A, incomplete coverage.\n• Expectations: Consensus and valuation unavailable.\n• Watch: H1 vehicle reveal; Q4 cash burn and early 2027 factory commissioning.",
-      "prompt": "https://lucidmotors.gcs-web.com/news-releases/news-release-details/lucid-reveals-next-generation-midsize-vehicle-architecture-and https://ir.lucidmotors.com/news-releases/news-release-details/lucid-announces-third-quarter-2026-results-reduces-cash/ https://ir.lucidmotors.com/news-releases/news-release-details/lucid-receive-new-investments-pif-and-uber-uber-and-lucid-expand No score: specificity, outlook improvement, demand, commitments and confidence change not fully assessed across Aug 18–Dec 18; cash consumption remains substantial. Dec 8 cost target is expected, not realized. Follow-up: quantify incremental earnings, customer adoption, risks and consensus. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11. Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "topic": "Space · Emerging opportunity",
+      "title": "Globalstar (GSAT)",
+      "question": "Can satellite renewal and merger milestones unlock value without execution delays?",
+      "selfCheck": "• Known for: Mobile satellite services and IoT connectivity.\n• What's new: Nov 5 replacement launch and C-3 approvals.\n• Readthrough: Amazon October FCC approval confirmed; acquisition remains conditional, growth benefits inferred.\n• Management: Nov 5 Jacobs cited deployment progress; four-month coverage incomplete, N/A.\n• Expectations: Current valuation and consensus unavailable.\n• Watch: HIBLEO-4 milestones, regulatory approvals and service revenue; merger delay risk.",
+      "prompt": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results Nov 5 release confirms October FCC license-transfer approval; remaining conditions and 2027 closing are uncertain. Score N/A: specificity and commitments visible, but comparable outlook, quantified orders and confidence change not sufficiently reviewed across Aug 19–Dec 19. No prior score. Follow-up: Can satellite renewal and merger milestones unlock value without execution delays? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "slide": 1,
       "dashboard": {
-        "basics": "Premium EVs · Mobility partnerships",
-        "catalyst": "Atlas targets 37% lower drive-unit component cost",
+        "basics": "Satellite connectivity · Commercial IoT",
+        "catalyst": "Replacement launch advances network renewal",
         "metrics": [
           {
-            "value": "$350M",
+            "value": "$70.9M",
             "label": "Q3 revenue"
-          },
-          {
-            "value": "$1.04B",
-            "label": "Q3 free cash flow consumption",
-            "tone": "down"
           },
           {
             "value": "N/A",
-            "label": "Management · insufficient evidence · trend N/A"
+            "label": "Second financial metric unverified"
+          },
+          {
+            "value": "N/A",
+            "label": "Management · trend N/A"
           }
         ],
-        "network": "Apr 14 Uber: ≥35,000 vehicle commitment; revenue timing uncertain",
-        "quote": "Nov 9 CEO Napoli: turnaround showing progress (paraphrase)",
-        "scale": "Cash burn remains high; production H2 2027; valuation unavailable",
-        "target": "H1 2027 reveal · Q4 cash burn · factory commissioning",
-        "heatmapTicker": "DRIV"
+        "network": "Amazon · October FCC license approval; deal conditional",
+        "quote": "Nov 5 · CEO Jacobs highlighted replacement launch and regulatory progress",
+        "scale": "Merger conditions · Launch execution · Valuation unverified",
+        "target": "Next HIBLEO-4 milestone and quarterly revenue",
+        "heatmapTicker": "ARKX"
       }
     },
     {
       "category": "COMPANY",
       "topic": "Management conviction",
-      "title": "Lucid (LCID)",
+      "title": "Globalstar (GSAT)",
       "question": "Four-month window · available evidence",
-      "selfCheck": "Nov 9 · CEO Napoli: turnaround progress and operating discipline · N/A · → · ↑",
-      "prompt": "https://lucidmotors.gcs-web.com/news-releases/news-release-details/lucid-reveals-next-generation-midsize-vehicle-architecture-and https://ir.lucidmotors.com/news-releases/news-release-details/lucid-announces-third-quarter-2026-results-reduces-cash/ https://ir.lucidmotors.com/news-releases/news-release-details/lucid-receive-new-investments-pif-and-uber-uber-and-lucid-expand No score: specificity, outlook improvement, demand, commitments and confidence change not fully assessed across Aug 18–Dec 18; cash consumption remains substantial. Dec 8 cost target is expected, not realized. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11. Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "selfCheck": "Nov 5 · CEO Jacobs: replacement launch and regulatory progress · N/A · ↑ · ↑",
+      "prompt": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results Nov 5 release confirms October FCC license-transfer approval; remaining conditions and 2027 closing are uncertain. Score N/A: specificity and commitments visible, but comparable outlook, quantified orders and confidence change not sufficiently reviewed across Aug 19–Dec 19. No prior score. Follow-up: Can satellite renewal and merger milestones unlock value without execution delays? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "management",
         "rows": [
           [
-            "Nov 9",
-            "CEO Napoli: turnaround progress and operating discipline",
+            "Nov 5",
+            "CEO Jacobs: replacement launch and regulatory progress",
             "N/A",
-            "→",
-            "↑"
-          ]
-        ],
-        "note": "Partial four-month coverage; arrows are inferred business impacts, not changes in management confidence. Counterevidence: Cash burn remains high; production H2 2027; valuation unavailable"
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Investment alternatives",
-      "title": "Lucid (LCID)",
-      "question": "Compare business exposure; chart unavailable",
-      "selfCheck": "RIVN · NIO\nXPEV · PSNY · AUR\nTSLA · UBER\nChart unavailable: complete current constituent prices not verified.",
-      "prompt": "https://lucidmotors.gcs-web.com/news-releases/news-release-details/lucid-reveals-next-generation-midsize-vehicle-architecture-and https://ir.lucidmotors.com/news-releases/news-release-details/lucid-announces-third-quarter-2026-results-reduces-cash/ https://ir.lucidmotors.com/news-releases/news-release-details/lucid-receive-new-investments-pif-and-uber-uber-and-lucid-expand Verify listings, comparable size and exposure; use equal initial weights and aligned daily closes. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11. Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "detail": {
-        "kind": "peers",
-        "peers": [
-          "RIVN · NIO",
-          "XPEV · PSNY · AUR",
-          "TSLA · UBER"
-        ],
-        "insights": [],
-        "note": "Chart unavailable. Candidate exposure proxies only; current listing, size and sensitivity not fully verified. No quantified returns."
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Cybersecurity · Coverage expansion",
-      "title": "Fortinet (FTNT)",
-      "question": "Can security automation and industrial security add recurring growth?",
-      "selfCheck": "• Known for: Network security appliances and services.\n• What's new: Dec 17 FortiAgent unified operations workspace.\n• Readthrough: Dec 8 announced OT webcast with customer ExxonMobil; confirmed relationship, incremental sales inferred.\n• Management: Oct 28 CEO cited broad demand and third billings raise; provisional 7/10.\n• Expectations: Consensus and valuation unavailable.\n• Watch: Q4 billings $2.775–2.925B; paid agent adoption and margins.",
-      "prompt": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results https://www.fortinet.com/corporate/about-us/newsroom/press-releases https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors/ Provisional 7/10: specificity 2 (Q4 numeric ranges), outlook improvement 2 (raised annual guide), demand 2 (billings +29%), concrete commitments 1 (announced collaborations but no quantified orders), change in confidence 0 (no comparable attributed earlier statements reviewed). Q4 adjusted margin guidance 35.5–37.5% versus Q3 38%; agent monetization unverified. Follow-up: quantify incremental earnings, customer adoption, risks and consensus. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11. Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "slide": 1,
-      "dashboard": {
-        "basics": "Network security · Industrial security · Services",
-        "catalyst": "FortiAgent unifies network and security operations",
-        "metrics": [
-          {
-            "value": "$2.08B",
-            "label": "Q3 revenue"
-          },
-          {
-            "value": "+29%",
-            "label": "Q3 billings YoY",
-            "tone": "up"
-          },
-          {
-            "value": "7/10",
-            "label": "Management · provisional · trend N/A"
-          }
-        ],
-        "network": "Dec 8 ExxonMobil customer webcast announced; expansion inferred",
-        "quote": "Oct 28 CEO Xie: broad demand; third billings guide raise (paraphrase)",
-        "scale": "Agent revenue unquantified; Q4 margin guide below Q3",
-        "target": "Q4 billings $2.775–2.925B · paid adoption",
-        "heatmapTicker": "CIBR"
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "Management conviction",
-      "title": "Fortinet (FTNT)",
-      "question": "Four-month window · available evidence",
-      "selfCheck": "Oct 28 · CEO Ken Xie: broad demand and third billings guidance increase · 7 · ↑ · ↑",
-      "prompt": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results https://www.fortinet.com/corporate/about-us/newsroom/press-releases https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors/ Provisional 7/10: specificity 2 (Q4 numeric ranges), outlook improvement 2 (raised annual guide), demand 2 (billings +29%), concrete commitments 1 (announced collaborations but no quantified orders), change in confidence 0 (no comparable attributed earlier statements reviewed). Q4 adjusted margin guidance 35.5–37.5% versus Q3 38%; agent monetization unverified. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11. Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "detail": {
-        "kind": "management",
-        "rows": [
-          [
-            "Oct 28",
-            "CEO Ken Xie: broad demand and third billings guidance increase",
-            7,
             "↑",
             "↑"
           ]
         ],
-        "note": "Partial four-month coverage; arrows are inferred business impacts, not changes in management confidence. Counterevidence: Agent revenue unquantified; Q4 margin guide below Q3"
+        "note": "Impact arrows are hypotheses, not confidence trends. Remaining approvals and launch conditions; four-month coverage incomplete."
       }
     },
     {
       "category": "COMPANY",
       "topic": "Investment alternatives",
-      "title": "Fortinet (FTNT)",
-      "question": "Compare business exposure; chart unavailable",
-      "selfCheck": "PANW · CHKP\nS · RBRK · VRNS\nMSFT · NET\nChart unavailable: complete current constituent prices not verified.",
-      "prompt": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results https://www.fortinet.com/corporate/about-us/newsroom/press-releases https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors/ Verify listings, comparable size and exposure; use equal initial weights and aligned daily closes. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11. Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Globalstar (GSAT)",
+      "question": "Two-month performance · equal starting weights",
+      "selfCheck": "IRDM · VSAT\nASTS · SATL · BKSY\nAMZN · TMUS\nChart unavailable: complete aligned closing prices not verified.",
+      "prompt": "https://investors.globalstar.com/news-releases/news-release-details/globalstar-announces-third-quarter-2026-financial-results Nov 5 release confirms October FCC license-transfer approval; remaining conditions and 2027 closing are uncertain. Score N/A: specificity and commitments visible, but comparable outlook, quantified orders and confidence change not sufficiently reviewed across Aug 19–Dec 19. No prior score. Follow-up: Can satellite renewal and merger milestones unlock value without execution delays? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY Candidate proxies; verify listings, size and exposure before comparison. No quantified returns available.",
       "detail": {
         "kind": "peers",
         "peers": [
-          "PANW · CHKP",
-          "S · RBRK · VRNS",
-          "MSFT · NET"
+          "IRDM · VSAT",
+          "ASTS · SATL · BKSY",
+          "AMZN · TMUS"
         ],
         "insights": [],
-        "note": "Chart unavailable. Candidate exposure proxies only; current listing, size and sensitivity not fully verified. No quantified returns."
+        "note": "Chart unavailable: complete constituent prices through Dec 18 not verified. Candidate exposure proxies; size and sensitivity unverified."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Semiconductors · Coverage expansion",
+      "title": "Teradyne (TER)",
+      "question": "Can AI memory and interconnect test sustain growth into 2027?",
+      "selfCheck": "• Known for: Semiconductor and product testing, robotics.\n• What's new: Oct 27 record memory and integrated systems test sales.\n• Readthrough: Micron Dec 17 demand warning may constrain test orders; inferred, no supplier contract verified.\n• Management: Oct 27 CEO Greg Smith cited broad AI demand; N/A, incomplete coverage.\n• Expectations: Valuation and consensus unavailable.\n• Watch: Q4 $1.25–1.35B revenue; sequential slowdown and export risk.",
+      "prompt": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 Score N/A: specificity and demand evident; outlook comparison, binding commitments and confidence change not fully verified over four months. Q4 guide midpoint below Q3; no prior score. Follow-up: Can AI memory and interconnect test sustain growth into 2027? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "slide": 1,
+      "dashboard": {
+        "basics": "Automated chip testing · Robotics",
+        "catalyst": "Record AI memory and systems test sales",
+        "metrics": [
+          {
+            "value": "$1.306B",
+            "label": "Q3 revenue"
+          },
+          {
+            "value": "+70%",
+            "label": "Revenue YoY",
+            "tone": "up"
+          },
+          {
+            "value": "N/A",
+            "label": "Management · trend N/A"
+          }
+        ],
+        "network": "Micron Dec 17 warning → possible test-order risk (inferred)",
+        "quote": "Oct 27 · CEO Smith cited demand across AI test categories",
+        "scale": "Q4 midpoint below Q3 · Export risk · Valuation unverified",
+        "target": "Q4 revenue $1.25–1.35B and repeat memory orders",
+        "heatmapTicker": "SOXX"
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Management conviction",
+      "title": "Teradyne (TER)",
+      "question": "Four-month window · available evidence",
+      "selfCheck": "Oct 27 · CEO Smith: broad AI demand drove results above guidance · N/A · ↑ · ↑\nOct 27 · Company guidance: Q4 revenue $1.25–1.35B · N/A · → · →",
+      "prompt": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 Score N/A: specificity and demand evident; outlook comparison, binding commitments and confidence change not fully verified over four months. Q4 guide midpoint below Q3; no prior score. Follow-up: Can AI memory and interconnect test sustain growth into 2027? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "detail": {
+        "kind": "management",
+        "rows": [
+          [
+            "Oct 27",
+            "CEO Smith: broad AI demand drove results above guidance",
+            "N/A",
+            "↑",
+            "↑"
+          ],
+          [
+            "Oct 27",
+            "Company guidance: Q4 revenue $1.25–1.35B",
+            "N/A",
+            "→",
+            "→"
+          ]
+        ],
+        "note": "Impact arrows are hypotheses. Q3 revenue fell sequentially; Q4 midpoint below Q3. Four-month coverage incomplete."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Investment alternatives",
+      "title": "Teradyne (TER)",
+      "question": "Two-month performance · equal starting weights",
+      "selfCheck": "ATEYY · COHU\nAEHR · FORM · AIP\nKEYS · CAMT\nChart unavailable: complete aligned closing prices not verified.",
+      "prompt": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results https://www.fidelity.com/news/article/us-markets/202612181643RTRSNEWSCOMBINED_L6N47T15P_1 Score N/A: specificity and demand evident; outlook comparison, binding commitments and confidence change not fully verified over four months. Q4 guide midpoint below Q3; no prior score. Follow-up: Can AI memory and interconnect test sustain growth into 2027? Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook. Dates: 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources: https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY Candidate proxies; verify listings, size and exposure before comparison. No quantified returns available.",
+      "detail": {
+        "kind": "peers",
+        "peers": [
+          "ATEYY · COHU",
+          "AEHR · FORM · AIP",
+          "KEYS · CAMT"
+        ],
+        "insights": [],
+        "note": "Chart unavailable: complete constituent prices through Dec 18 not verified. Candidate exposure proxies; size and sensitivity unverified."
       }
     }
   ],
@@ -220,7 +227,7 @@
       "12/10",
       "12/11"
     ],
-    "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–17 unavailable in retrieved workbook.",
+    "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–18 unavailable in retrieved workbook.",
     "rows": [
       {
         "name": "Cybersecurity",
