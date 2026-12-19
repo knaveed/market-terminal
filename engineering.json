@@ -1,45 +1,45 @@
 {
-  "date": "Dec 18, 2026 · Week 6 / Day 4 · High-leverage technical investments",
+  "date": "Dec 19, 2026 · Week 6 / Day 5 · Strategic technical roadmaps",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 6 / Day 4 · Reusable evidence",
-      "title": "Build once, qualify each use",
-      "question": "Three PCIe platforms repeat connector EM extraction. What shared investment would you sponsor?",
-      "selfCheck": "Create a versioned model library with a maintainer, correlation limits and adoption owners. Require each platform to verify applicability before signoff.",
-      "prompt": "Coach me to write a one-page connector model-library charter with reuse limits and measurable outcomes."
+      "topic": "Week 6 / Day 5 · Architecture capability gaps",
+      "title": "Work backward from the gate",
+      "question": "Next year's PCIe platform needs higher lane rates; current fixtures lack bandwidth. What roadmap do you own?",
+      "selfCheck": "Map future requirements to capability gaps, qualification milestones and owners. Agree on a fallback before architecture freeze.",
+      "prompt": "Coach me to build a three-milestone SI capability roadmap with dependencies and exit criteria."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 6 / Day 4 · Adoption and influence",
-      "title": "Make reuse worth adopting",
-      "question": "Lab and SI leads resist a common TDR correlation workflow. How do you earn their commitment?",
-      "selfCheck": "Agree on reference planes and acceptance tolerances; pilot with both leads. Measure rework and assign maintenance ownership before scaling.",
-      "prompt": "Role-play skeptical lab and SI leads; help me negotiate a pilot and adoption criteria."
+      "topic": "Week 6 / Day 5 · Roadmap commitments",
+      "title": "Align before budgets lock",
+      "question": "Silicon plans faster edges while PCB and lab teams have no funded upgrades. How do you influence their plans?",
+      "selfCheck": "Agree on shared system targets and evidence gaps with each lead. Secure capacity commitments or escalate the unresolved decision before budget lock.",
+      "prompt": "Role-play silicon, PCB and lab leads; challenge my roadmap commitments and negotiation."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 6 / Day 4 · Investment payback",
-      "title": "Invest in the recurring bottleneck",
-      "question": "A PDN automation pilot costs 6 engineer-days and saves 2 per release. Four releases are planned. Is it worth funding?",
-      "selfCheck": "Gross savings are 8 days, net 2 before maintenance. Check adoption uncertainty, critical-path benefit and mandatory gate capacity.",
-      "prompt": "Give me three automation investments; challenge my payback assumptions and rank them under limited capacity."
+      "topic": "Week 6 / Day 5 · Investment sequencing",
+      "title": "Fund the prerequisite",
+      "question": "A PDN model library needs 3 weeks; automation needs 2 more and depends on it. A release gate is in 4 weeks. What do you fund?",
+      "selfCheck": "Protect gate validation capacity first. Sequence library qualification before automation; set a pilot exit criterion and defer rollout if evidence is weak.",
+      "prompt": "Give me a dependency roadmap with limited specialists; grade my sequencing and explicit deferrals."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 6 / Day 4 · Investment decision brief",
-      "title": "Ask for a bounded bet",
-      "question": "Repeated crosstalk setup errors delay reviews. Pitch a shared validation tool to your director in 20 seconds.",
-      "selfCheck": "Lead with recurring delay and observed evidence; distinguish projected savings from measured results. Request a time-boxed pilot, owner and success metric.",
-      "prompt": "Act as my director; critique my 20-second investment pitch and ask for a stop criterion."
+      "topic": "Week 6 / Day 5 · Strategic decision brief",
+      "title": "Expose tomorrow's constraint",
+      "question": "A future connector may miss the PCIe loss budget; vendor data is preliminary. Give leadership a 20-second roadmap update.",
+      "selfCheck": "Lead with architecture exposure, known data and uncertain margin. Request a dated vendor characterization milestone and a decision on backup options.",
+      "prompt": "Act as my director; critique my roadmap brief and challenge my confidence and decision deadline."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 6 / Day 4 · Weeks 1–5 spiral review",
-      "title": "Scale the method, not the waiver",
-      "question": "A shared EM model passes correlation on one board but misses TDR on another. Lead an adoption decision.",
-      "selfCheck": "Bound the model's valid domain, assign gap owners and prioritize a discriminating test. Restrict reuse until criteria are met; document decision authority and gate impact.",
-      "prompt": "Run a mock methodology review; score my risk framing, influence, investment judgment and signoff discipline."
+      "topic": "Week 6 / Day 5 · Weeks 1–5 spiral review",
+      "title": "Roadmap the proof",
+      "question": "Two platforms need better EM/TDR correlation and PDN stress coverage. Lead a quarterly roadmap review with one shared lab.",
+      "selfCheck": "Rank capability gaps by gate exposure and dependencies; negotiate owners, milestones and fallback capacity. Keep platform-specific signoff criteria intact.",
+      "prompt": "Run a mock quarterly SI/PI roadmap review; score my risk visibility, tradeoffs, influence, bottleneck handling and signoff discipline."
     }
   ]
 }
