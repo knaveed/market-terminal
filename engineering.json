@@ -1,45 +1,45 @@
 {
-  "date": "Dec 19, 2026 · Week 6 / Day 5 · Strategic technical roadmaps",
+  "date": "Dec 20, 2026 · Week 6 / Day 6 · Reprioritization under uncertainty",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 6 / Day 5 · Architecture capability gaps",
-      "title": "Work backward from the gate",
-      "question": "Next year's PCIe platform needs higher lane rates; current fixtures lack bandwidth. What roadmap do you own?",
-      "selfCheck": "Map future requirements to capability gaps, qualification milestones and owners. Agree on a fallback before architecture freeze.",
-      "prompt": "Coach me to build a three-milestone SI capability roadmap with dependencies and exit criteria."
+      "topic": "Week 6 / Day 6 · Changed assumptions",
+      "title": "Replan the system, not the task",
+      "question": "A new silicon load envelope invalidates PDN margin on two boards. What changes in your plan?",
+      "selfCheck": "Identify affected gates and evidence, then name a shared risk owner. Pause invalidated work and protect unaffected validation.",
+      "prompt": "Give me two board schedules and a revised load envelope; grade my impact map and recovery plan."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 6 / Day 5 · Roadmap commitments",
-      "title": "Align before budgets lock",
-      "question": "Silicon plans faster edges while PCB and lab teams have no funded upgrades. How do you influence their plans?",
-      "selfCheck": "Agree on shared system targets and evidence gaps with each lead. Secure capacity commitments or escalate the unresolved decision before budget lock.",
-      "prompt": "Role-play silicon, PCB and lab leads; challenge my roadmap commitments and negotiation."
+      "topic": "Week 6 / Day 6 · Negotiating a pivot",
+      "title": "Bring the displaced team along",
+      "question": "A PCIe failure pulls the EM specialist off another platform. How do you secure agreement?",
+      "selfCheck": "Show both gate impacts and alternatives; negotiate a time-boxed reassignment, recovery owner and checkpoint.",
+      "prompt": "Role-play both program leads; challenge my proposed capacity shift and fallback."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 6 / Day 5 · Investment sequencing",
-      "title": "Fund the prerequisite",
-      "question": "A PDN model library needs 3 weeks; automation needs 2 more and depends on it. A release gate is in 4 weeks. What do you fund?",
-      "selfCheck": "Protect gate validation capacity first. Sequence library qualification before automation; set a pilot exit criterion and defer rollout if evidence is weak.",
-      "prompt": "Give me a dependency roadmap with limited specialists; grade my sequencing and explicit deferrals."
+      "topic": "Week 6 / Day 6 · Decision triggers",
+      "title": "Change course on evidence",
+      "question": "TDR correlation is off by 8 ohms; a fixture artifact is plausible. Do you fund a redesign or a four-hour check?",
+      "selfCheck": "Run the discriminating check first if the decision window permits. Set a result threshold and deadline for switching to redesign.",
+      "prompt": "Give me a correlation case with changing evidence; score my pivot triggers and opportunity cost."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 6 / Day 5 · Strategic decision brief",
-      "title": "Expose tomorrow's constraint",
-      "question": "A future connector may miss the PCIe loss budget; vendor data is preliminary. Give leadership a 20-second roadmap update.",
-      "selfCheck": "Lead with architecture exposure, known data and uncertain margin. Request a dated vendor characterization milestone and a decision on backup options.",
-      "prompt": "Act as my director; critique my roadmap brief and challenge my confidence and decision deadline."
+      "topic": "Week 6 / Day 6 · Risk-first reforecast",
+      "title": "Update before the plan breaks",
+      "question": "A hot-corner PCIe BER failure threatens Friday freeze. Root cause is unknown. Give a 20-second update.",
+      "selfCheck": "State gate exposure, observed failure and unproven hypotheses. Recommend a bounded triage plan and request capacity and a decision deadline.",
+      "prompt": "Act as my director; critique my 20-second reforecast and challenge my confidence."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 6 / Day 5 · Weeks 1–5 spiral review",
-      "title": "Roadmap the proof",
-      "question": "Two platforms need better EM/TDR correlation and PDN stress coverage. Lead a quarterly roadmap review with one shared lab.",
-      "selfCheck": "Rank capability gaps by gate exposure and dependencies; negotiate owners, milestones and fallback capacity. Keep platform-specific signoff criteria intact.",
-      "prompt": "Run a mock quarterly SI/PI roadmap review; score my risk visibility, tradeoffs, influence, bottleneck handling and signoff discipline."
+      "topic": "Week 6 / Day 6 · Weeks 1–6 spiral review",
+      "title": "Pivot without lowering the bar",
+      "question": "A late crosstalk failure and PDN retest compete for one bench. New evidence arrives mid-review. How do you replan?",
+      "selfCheck": "Rank mandatory evidence by dependency and readiness; negotiate owners and displaced work. Update the plan, not the acceptance criteria; record hold triggers and authority.",
+      "prompt": "Run a timed release review with a surprise test result; score my risk framing, influence, reprioritization and signoff judgment."
     }
   ]
 }
