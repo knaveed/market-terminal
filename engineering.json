@@ -1,45 +1,45 @@
 {
-  "date": "Dec 20, 2026 · Week 6 / Day 6 · Reprioritization under uncertainty",
+  "date": "Dec 21, 2026 · Week 6 / Day 7 · Strategic prioritization synthesis",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 6 / Day 6 · Changed assumptions",
-      "title": "Replan the system, not the task",
-      "question": "A new silicon load envelope invalidates PDN margin on two boards. What changes in your plan?",
-      "selfCheck": "Identify affected gates and evidence, then name a shared risk owner. Pause invalidated work and protect unaffected validation.",
-      "prompt": "Give me two board schedules and a revised load envelope; grade my impact map and recovery plan."
+      "topic": "Week 6 / Day 7 · Portfolio synthesis",
+      "title": "Optimize the portfolio",
+      "question": "Two boards share a marginal PCIe connector; one freezes this week. How do you balance shared mitigation and local validation?",
+      "selfCheck": "Map common risk once, then rank platform-specific gate exposure. Assign a shared mitigation owner and separate release evidence owners.",
+      "prompt": "Give me two platform schedules and correlated connector risks; grade my portfolio plan and ownership map."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 6 / Day 6 · Negotiating a pivot",
-      "title": "Bring the displaced team along",
-      "question": "A PCIe failure pulls the EM specialist off another platform. How do you secure agreement?",
-      "selfCheck": "Show both gate impacts and alternatives; negotiate a time-boxed reassignment, recovery owner and checkpoint.",
-      "prompt": "Role-play both program leads; challenge my proposed capacity shift and fallback."
+      "topic": "Week 6 / Day 7 · Investment alignment",
+      "title": "Earn the next commitment",
+      "question": "A TDR workflow pilot saves lab time but adds modeling effort. How do you win adoption across teams?",
+      "selfCheck": "Compare measured end-to-end savings with maintenance cost. Negotiate a pilot owner, adoption threshold and stop rule with both leads.",
+      "prompt": "Role-play lab and modeling leads; challenge my investment case and negotiate a measurable adoption agreement."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 6 / Day 6 · Decision triggers",
-      "title": "Change course on evidence",
-      "question": "TDR correlation is off by 8 ohms; a fixture artifact is plausible. Do you fund a redesign or a four-hour check?",
-      "selfCheck": "Run the discriminating check first if the decision window permits. Set a result threshold and deadline for switching to redesign.",
-      "prompt": "Give me a correlation case with changing evidence; score my pivot triggers and opportunity cost."
+      "topic": "Week 6 / Day 7 · Risk and opportunity cost",
+      "title": "Spend the last six hours",
+      "question": "A required PDN retest needs 4h; a 2h EM check may avoid 10 days of rework with 20% probability. An optional sweep needs 3h. Allocate 6h.",
+      "selfCheck": "Reserve 4h for the gate test and 2h for the EM check if ready. Its estimated avoided loss is 2 days; defer the sweep and name a restart trigger.",
+      "prompt": "Challenge my six-hour allocation with uncertain estimates and a delayed fixture; grade my revised plan."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 6 / Day 6 · Risk-first reforecast",
-      "title": "Update before the plan breaks",
-      "question": "A hot-corner PCIe BER failure threatens Friday freeze. Root cause is unknown. Give a 20-second update.",
-      "selfCheck": "State gate exposure, observed failure and unproven hypotheses. Recommend a bounded triage plan and request capacity and a decision deadline.",
-      "prompt": "Act as my director; critique my 20-second reforecast and challenge my confidence."
+      "topic": "Week 6 / Day 7 · Strategic decision brief",
+      "title": "Make the pivot defensible",
+      "question": "New hot-corner BER failures threaten freeze and a roadmap pilot needs the same expert. Give a 20-second leadership update.",
+      "selfCheck": "Lead with gate exposure, observed failure and unknown cause. Recommend a time-boxed capacity shift, displaced milestone and next decision time.",
+      "prompt": "Act as my director; score my 20-second brief for evidence, uncertainty, opportunity cost and decision clarity."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 6 / Day 6 · Weeks 1–6 spiral review",
-      "title": "Pivot without lowering the bar",
-      "question": "A late crosstalk failure and PDN retest compete for one bench. New evidence arrives mid-review. How do you replan?",
-      "selfCheck": "Rank mandatory evidence by dependency and readiness; negotiate owners and displaced work. Update the plan, not the acceptance criteria; record hold triggers and authority.",
-      "prompt": "Run a timed release review with a surprise test result; score my risk framing, influence, reprioritization and signoff judgment."
+      "topic": "Week 6 / Day 7 · Weeks 1–6 weekly synthesis",
+      "title": "Defend the whole plan",
+      "question": "Lead a portfolio review: PCIe margin is low, PDN evidence is pending and a shared model library needs funding. What do you approve, defer or hold?",
+      "selfCheck": "Rank gate dependencies and investment value, negotiate owners and fallback capacity. Record residual risk, pivot triggers and authorized signoff; never substitute savings for required evidence.",
+      "prompt": "Run a five-minute portfolio board with a surprise crosstalk failure. Score me 0–2 each on risk, tradeoffs, influence, flow and signoff; prescribe one drill."
     }
   ]
 }
