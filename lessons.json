@@ -1,34 +1,34 @@
 {
-  "date": "Dec 20, 2026",
-  "selectionReason": "Dec 18 broad rebound alongside Micron demand warning: separate price recovery from earnings evidence. https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+  "date": "Dec 22, 2026",
+  "selectionReason": "Dec 21 rally and Dec 22 export-control risk: distinguish valuation expectations and dated catalysts. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/ https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
   "cards": [
     {
-      "id": "HL001",
-      "category": "LESSON",
-      "topic": "Thesis",
-      "title": "The thesis must survive daily gyrations",
-      "question": "What makes a thesis stronger than a daily price move?",
-      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
-      "conditions": [
-        "volatility",
-        "selloff"
-      ],
-      "sourceFile": "20261107_135626.jpg",
-      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
-    },
-    {
-      "id": "HL015",
+      "id": "HL003",
       "category": "LESSON",
       "topic": "Research",
-      "title": "Use both good and bad evidence",
-      "question": "What would invalidate a bullish company story?",
-      "selfCheck": "Track earnings, dilution, execution, competitive threats and demand changes alongside positive news. A thesis needs an explicit failure condition.",
+      "title": "Annotate price and volume with the news",
+      "question": "How do you separate a catalyst from noise?",
+      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
       "conditions": [
-        "earnings",
-        "negative_news"
+        "news",
+        "volatility"
       ],
-      "sourceFile": "20261107_135719.jpg",
-      "prompt": "Explain the investing lesson 'Use both good and bad evidence', with a practical example, limits and what evidence would falsify it."
+      "sourceFile": "20261107_135626.jpg",
+      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
+    },
+    {
+      "id": "HL006",
+      "category": "LESSON",
+      "topic": "Valuation",
+      "title": "A high P/E needs a growth explanation",
+      "question": "What could make a high multiple fragile?",
+      "selfCheck": "Test growth durability and the implied expectations. If earnings disappoint, the valuation can compress even when the company remains profitable.",
+      "conditions": [
+        "valuation",
+        "earnings"
+      ],
+      "sourceFile": "20261107_135605.jpg",
+      "prompt": "Explain the investing lesson 'A high P/E needs a growth explanation', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
