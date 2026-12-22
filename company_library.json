@@ -7554,6 +7554,323 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 22, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Market drivers",
+          "title": "Rally meets policy risk",
+          "question": "What could reverse the rebound?",
+          "selfCheck": "Dec 22: House passed tighter chip export legislation; potential lost China sales.\nDec 21: 10-year yield reached 5.02%; higher financing costs pressure valuations.\nDec 21: Brent reached $90.71 amid supply concerns; higher energy costs threaten inflation.",
+          "prompt": "Verify causal evidence and next signals. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/ https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/ Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "Export controls",
+                "why": "Dec 22: House passed tighter chip export legislation; potential lost China sales.",
+                "watch": "Senate and presidential action; license rules."
+              },
+              {
+                "title": "Rates and inflation",
+                "why": "Dec 21: 10-year yield reached 5.02%; higher financing costs pressure valuations.",
+                "watch": "Dec 23 core PCE versus 0.2% monthly forecast."
+              },
+              {
+                "title": "Oil supply risk",
+                "why": "Dec 21: Brent reached $90.71 amid supply concerns; higher energy costs threaten inflation.",
+                "watch": "Brent and shipping disruptions."
+              }
+            ],
+            "note": "Dec 21 S&P 500 +0.66%; a rally does not remove policy risk."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Edge AI versus memory constraints",
+          "question": "Where can adoption turn into sales?",
+          "selfCheck": "Local inference can expand chip content per device.\nOpen rack architectures may expand network hardware demand.\nCostlier memory reduces device customers' planned purchases.\nTighter licenses may shrink chip addressable markets.",
+          "prompt": "Verify causal evidence and next signals. https://investor.ambarella.com/node/17476/pdf https://investor.ambarella.com/press-releases https://investor.ambarella.com/static-files/e59ca9a8-5d39-4471-ac74-baa3b2f41217 https://www.arista.com/company/news/press-release/25025-pr-20261103 https://www.arista.com/en/company/news/press-release/arista-networks-to-announce-q3-2026-financial-results-on-tuesday-november-3-2026 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/ https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/ Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Edge AI deployment",
+                "why": "Local inference can expand chip content per device.",
+                "clue": "Sep 15 AMBA X7 launch; OEM designs underway.",
+                "watch": "Production orders and design conversion.",
+                "tickers": "AMBA",
+                "direction": "up"
+              },
+              {
+                "title": "Open Ethernet",
+                "why": "Open rack architectures may expand network hardware demand.",
+                "clue": "Oct 7 Arista rack-scale announcement.",
+                "watch": "Customer deployments and revenue.",
+                "tickers": "ANET",
+                "direction": "up"
+              },
+              {
+                "title": "Memory scarcity",
+                "why": "Costlier memory reduces device customers' planned purchases.",
+                "clue": "Nov 24 AMBA cut near-term outlook.",
+                "watch": "Memory availability and Q4 sales.",
+                "tickers": "AMBA",
+                "direction": "down"
+              },
+              {
+                "title": "Export restrictions",
+                "why": "Tighter licenses may shrink chip addressable markets.",
+                "clue": "Dec 22 House passage reported.",
+                "watch": "Final legislation and guidance.",
+                "tickers": "NVDA · AMD",
+                "direction": "down"
+              }
+            ],
+            "note": "Emerging adoption, but timing and revenue conversion uncertain."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "EV / Autonomy · Emerging opportunity",
+          "title": "Ambarella (AMBA)",
+          "question": "Can physical AI design wins offset the memory-driven demand shock?",
+          "selfCheck": "Known for: Low-power edge vision and inference chips\nWhat's new: Nov 24: record edge AI sales, but Q4 outlook cut\nReadthrough: Sep 15: Google Cloud developer integration confirmed; incremental chip sales inferred.\nManagement: N/A; Nov 24 CEO Fermi Wang expects FY28 growth despite memory constraints.\nExpectations: Nov 22 Q4 consensus $112.3M vs guidance $70–75M; current valuation unavailable.\nWatch: Jan-quarter sales $70–75M; track X7 production orders.",
+          "prompt": "https://investor.ambarella.com/node/17476/pdf https://investor.ambarella.com/press-releases https://investor.ambarella.com/static-files/e59ca9a8-5d39-4471-ac74-baa3b2f41217 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand. Follow up: Can physical AI design wins offset the memory-driven demand shock? Verify valuation and comparable statements. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "dashboard": {
+            "basics": "Low-power edge vision and inference chips",
+            "catalyst": "Nov 24: record edge AI sales, but Q4 outlook cut",
+            "metrics": [
+              {
+                "value": "$115.2M",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "57.8%",
+                "label": "GAAP gross margin"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · insufficient evidence · trend N/A"
+              }
+            ],
+            "network": "Sep 15: Google Cloud developer integration confirmed; incremental chip sales inferred.",
+            "quote": "Nov 24 CEO Fermi Wang expects FY28 growth despite memory constraints.",
+            "scale": "Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand",
+            "target": "Jan-quarter sales $70–75M; track X7 production orders.",
+            "heatmapTicker": "DRIV"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "EV / Autonomy · Emerging opportunity · Management",
+          "title": "Ambarella (AMBA)",
+          "question": "What has management committed to?",
+          "selfCheck": "Nov 24 CEO Fermi Wang expects FY28 growth despite memory constraints.\nQ3 GAAP loss $12.7M; memory scarcity and weaker IoT demand",
+          "prompt": "https://investor.ambarella.com/node/17476/pdf https://investor.ambarella.com/press-releases https://investor.ambarella.com/static-files/e59ca9a8-5d39-4471-ac74-baa3b2f41217 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand. Follow up: Can physical AI design wins offset the memory-driven demand shock? Verify valuation and comparable statements. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "management",
+            "rows": [],
+            "note": "Nov 24 CEO Fermi Wang expects FY28 growth despite memory constraints.; score and arrows N/A. Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "EV / Autonomy · Emerging opportunity · Baskets",
+          "title": "Ambarella (AMBA)",
+          "question": "Which peers test the thesis?",
+          "selfCheck": "MBLY · QCOM\nINDI · HSAI · OUST\nNVDA · NXPI",
+          "prompt": "https://investor.ambarella.com/node/17476/pdf https://investor.ambarella.com/press-releases https://investor.ambarella.com/static-files/e59ca9a8-5d39-4471-ac74-baa3b2f41217 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand. Follow up: Can physical AI design wins offset the memory-driven demand shock? Verify valuation and comparable statements. Candidate proxies; verify listings, size and overlap. Equal initial weights; no complete aligned price data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "MBLY · QCOM",
+              "INDI · HSAI · OUST",
+              "NVDA · NXPI"
+            ],
+            "insights": [
+              "Historical performance unavailable.",
+              "Peer size and listing checks incomplete.",
+              "No quantified relative-return claim."
+            ],
+            "note": "Chart unavailable: complete aligned closes through Dec 21 not verified. Provisional exposure proxies."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "AI infrastructure · Coverage expansion",
+          "title": "Arista Networks (ANET)",
+          "question": "Can open Ethernet rack systems sustain growth beyond current AI builds?",
+          "selfCheck": "Known for: Cloud and AI data-center networking\nWhat's new: Nov 3: Q3 revenue exceeded $3.3B guidance\nReadthrough: Oct 7: AMD and Microsoft rack collaboration confirmed; future orders inferred.\nManagement: N/A; Nov 3 CEO Jayshree Ullal reported record profitability and unusually strong growth.\nExpectations: Current valuation and consensus unavailable.\nWatch: Next quarterly revenue and rack deployment disclosures.",
+          "prompt": "https://www.arista.com/company/news/press-release/25025-pr-20261103 https://www.arista.com/en/company/news/press-release/arista-networks-to-announce-q3-2026-financial-results-on-tuesday-november-3-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Customer concentration and AI capex slowdown risk; incremental rack sales unquantified. Follow up: Can open Ethernet rack systems sustain growth beyond current AI builds? Verify valuation and comparable statements. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "dashboard": {
+            "basics": "Cloud and AI data-center networking",
+            "catalyst": "Nov 3: Q3 revenue exceeded $3.3B guidance",
+            "metrics": [
+              {
+                "value": "$3.66B",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "+58.5%",
+                "label": "Revenue YoY",
+                "tone": "up"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · insufficient evidence · trend N/A"
+              }
+            ],
+            "network": "Oct 7: AMD and Microsoft rack collaboration confirmed; future orders inferred.",
+            "quote": "Nov 3 CEO Jayshree Ullal reported record profitability and unusually strong growth.",
+            "scale": "Customer concentration and AI capex slowdown risk; incremental rack sales unquantified",
+            "target": "Next quarterly revenue and rack deployment disclosures.",
+            "heatmapTicker": "SOXX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "AI infrastructure · Coverage expansion · Management",
+          "title": "Arista Networks (ANET)",
+          "question": "What has management committed to?",
+          "selfCheck": "Nov 3 CEO Jayshree Ullal reported record profitability and unusually strong growth.\nCustomer concentration and AI capex slowdown risk; incremental rack sales unquantified",
+          "prompt": "https://www.arista.com/company/news/press-release/25025-pr-20261103 https://www.arista.com/en/company/news/press-release/arista-networks-to-announce-q3-2026-financial-results-on-tuesday-november-3-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Customer concentration and AI capex slowdown risk; incremental rack sales unquantified. Follow up: Can open Ethernet rack systems sustain growth beyond current AI builds? Verify valuation and comparable statements. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "management",
+            "rows": [],
+            "note": "Nov 3 CEO Jayshree Ullal reported record profitability and unusually strong growth.; score and arrows N/A. Customer concentration and AI capex slowdown risk; incremental rack sales unquantified"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "AI infrastructure · Coverage expansion · Baskets",
+          "title": "Arista Networks (ANET)",
+          "question": "Which peers test the thesis?",
+          "selfCheck": "CSCO · HPE\nCRDO · ALAB · LITE\nNVDA · AVGO",
+          "prompt": "https://www.arista.com/company/news/press-release/25025-pr-20261103 https://www.arista.com/en/company/news/press-release/arista-networks-to-announce-q3-2026-financial-results-on-tuesday-november-3-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Customer concentration and AI capex slowdown risk; incremental rack sales unquantified. Follow up: Can open Ethernet rack systems sustain growth beyond current AI builds? Verify valuation and comparable statements. Candidate proxies; verify listings, size and overlap. Equal initial weights; no complete aligned price data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "CSCO · HPE",
+              "CRDO · ALAB · LITE",
+              "NVDA · AVGO"
+            ],
+            "insights": [
+              "Historical performance unavailable.",
+              "Peer size and listing checks incomplete.",
+              "No quantified relative-return claim."
+            ],
+            "note": "Chart unavailable: complete aligned closes through Dec 21 not verified. Provisional exposure proxies."
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11"
+        ],
+        "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16,
+              -2.48,
+              4.11,
+              -2.68,
+              -0.15,
+              -0.38
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08,
+              -3.22,
+              -1.14,
+              3.46,
+              -2.09,
+              3.64
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59,
+              -1.75,
+              -0.79,
+              0.98,
+              0.09,
+              1.34
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03,
+              -2.06,
+              -1.78,
+              5.56,
+              2.29,
+              -0.9
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5,
+              -0.95,
+              0.45,
+              0.05,
+              -2.93,
+              0.25
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
