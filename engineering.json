@@ -1,45 +1,45 @@
 {
-  "date": "Dec 21, 2026 · Week 6 / Day 7 · Strategic prioritization synthesis",
+  "date": "Dec 22, 2026 · Week 7 / Day 1 · Evidence-based release readiness",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 6 / Day 7 · Portfolio synthesis",
-      "title": "Optimize the portfolio",
-      "question": "Two boards share a marginal PCIe connector; one freezes this week. How do you balance shared mitigation and local validation?",
-      "selfCheck": "Map common risk once, then rank platform-specific gate exposure. Assign a shared mitigation owner and separate release evidence owners.",
-      "prompt": "Give me two platform schedules and correlated connector risks; grade my portfolio plan and ownership map."
+      "topic": "Week 7 / Day 1 · Evidence baseline",
+      "title": "Prove the released configuration",
+      "question": "PCIe BER passes on Rev B, but Rev C changes the connector. Can you sign off Rev C?",
+      "selfCheck": "Map the change to affected requirements and evidence. Assign a closure owner; reuse Rev B results only where applicability is demonstrated.",
+      "prompt": "Give me a revision-change case; grade my evidence applicability matrix and release recommendation."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 6 / Day 7 · Investment alignment",
-      "title": "Earn the next commitment",
-      "question": "A TDR workflow pilot saves lab time but adds modeling effort. How do you win adoption across teams?",
-      "selfCheck": "Compare measured end-to-end savings with maintenance cost. Negotiate a pilot owner, adoption threshold and stop rule with both leads.",
-      "prompt": "Role-play lab and modeling leads; challenge my investment case and negotiate a measurable adoption agreement."
+      "topic": "Week 7 / Day 1 · Acceptance criteria",
+      "title": "Agree before the test",
+      "question": "Lab and design leads disagree on acceptable PDN droop just before validation. How do you align them?",
+      "selfCheck": "Trace limits to approved system requirements and agree on measurement conditions. Escalate unresolved criteria to the authorized owner before testing.",
+      "prompt": "Role-play lab and design leads; coach me to secure a written acceptance agreement without authority."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 6 / Day 7 · Risk and opportunity cost",
-      "title": "Spend the last six hours",
-      "question": "A required PDN retest needs 4h; a 2h EM check may avoid 10 days of rework with 20% probability. An optional sweep needs 3h. Allocate 6h.",
-      "selfCheck": "Reserve 4h for the gate test and 2h for the EM check if ready. Its estimated avoided loss is 2 days; defer the sweep and name a restart trigger.",
-      "prompt": "Challenge my six-hour allocation with uncertain estimates and a delayed fixture; grade my revised plan."
+      "topic": "Week 7 / Day 1 · Evidence gaps",
+      "title": "Close the decisive gap",
+      "question": "A required hot-corner BER test and optional crosstalk sweep compete for one bench. What gets priority?",
+      "selfCheck": "Reserve capacity for required evidence if ready; assign a fallback and defer the optional sweep. A nominal pass cannot replace missing corner coverage.",
+      "prompt": "Give me a release evidence matrix and six bench hours; challenge my allocation and hold triggers."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 6 / Day 7 · Strategic decision brief",
-      "title": "Make the pivot defensible",
-      "question": "New hot-corner BER failures threaten freeze and a roadmap pilot needs the same expert. Give a 20-second leadership update.",
-      "selfCheck": "Lead with gate exposure, observed failure and unknown cause. Recommend a time-boxed capacity shift, displaced milestone and next decision time.",
-      "prompt": "Act as my director; score my 20-second brief for evidence, uncertainty, opportunity cost and decision clarity."
+      "topic": "Week 7 / Day 1 · Readiness brief",
+      "title": "Unknown is not pass",
+      "question": "EM predicts 2 dB margin, but TDR correlation is unresolved. Give a 20-second gate update.",
+      "selfCheck": "Lead with release exposure; distinguish predicted margin from measured evidence. Recommend holding affected signoff pending a bounded correlation check and dated decision.",
+      "prompt": "Act as my director; score my risk-first brief and challenge my confidence and requested decision."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 6 / Day 7 · Weeks 1–6 weekly synthesis",
-      "title": "Defend the whole plan",
-      "question": "Lead a portfolio review: PCIe margin is low, PDN evidence is pending and a shared model library needs funding. What do you approve, defer or hold?",
-      "selfCheck": "Rank gate dependencies and investment value, negotiate owners and fallback capacity. Record residual risk, pivot triggers and authorized signoff; never substitute savings for required evidence.",
-      "prompt": "Run a five-minute portfolio board with a surprise crosstalk failure. Score me 0–2 each on risk, tradeoffs, influence, flow and signoff; prescribe one drill."
+      "topic": "Week 7 / Day 1 · Weeks 1–6 spiral review",
+      "title": "Separate ready from approved",
+      "question": "PDN impedance passes, but combined SI/PI stress evidence is missing. Lead a five-minute release review.",
+      "selfCheck": "Identify missing mandatory evidence, negotiate owners and capacity, and document hold criteria. Separate technical recommendation from authorized release approval.",
+      "prompt": "Run a mock release board; score my evidence mapping, early risk communication, influence, prioritization and decision authority."
     }
   ]
 }
