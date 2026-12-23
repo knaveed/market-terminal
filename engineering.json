@@ -1,45 +1,45 @@
 {
-  "date": "Dec 22, 2026 · Week 7 / Day 1 · Evidence-based release readiness",
+  "date": "Dec 23, 2026 · Week 7 / Day 2 · Residual risk and calibrated confidence",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 7 / Day 1 · Evidence baseline",
-      "title": "Prove the released configuration",
-      "question": "PCIe BER passes on Rev B, but Rev C changes the connector. Can you sign off Rev C?",
-      "selfCheck": "Map the change to affected requirements and evidence. Assign a closure owner; reuse Rev B results only where applicability is demonstrated.",
-      "prompt": "Give me a revision-change case; grade my evidence applicability matrix and release recommendation."
+      "topic": "Week 7 / Day 2 · Residual risk boundary",
+      "title": "Own the tail risk",
+      "question": "PCIe BER passes at tested corners, but connector lot variation is poorly characterized. What risk remains?",
+      "selfCheck": "Separate demonstrated coverage from extrapolation. Assign a system risk owner, bound affected lots and define monitoring or additional qualification.",
+      "prompt": "Give me a connector lot-variation case; grade my residual-risk register and release recommendation."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 7 / Day 1 · Acceptance criteria",
-      "title": "Agree before the test",
-      "question": "Lab and design leads disagree on acceptable PDN droop just before validation. How do you align them?",
-      "selfCheck": "Trace limits to approved system requirements and agree on measurement conditions. Escalate unresolved criteria to the authorized owner before testing.",
-      "prompt": "Role-play lab and design leads; coach me to secure a written acceptance agreement without authority."
+      "topic": "Week 7 / Day 2 · Confidence calibration",
+      "title": "Agree on what we know",
+      "question": "EM predicts adequate margin, but lab uncertainty overlaps the limit. How do you align both leads?",
+      "selfCheck": "Agree on uncertainty sources and a decision rule tied to approved requirements. Record dissent and assign a joint correlation checkpoint.",
+      "prompt": "Role-play lab and EM leads; challenge my confidence statement and negotiate a shared decision rule."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 7 / Day 1 · Evidence gaps",
-      "title": "Close the decisive gap",
-      "question": "A required hot-corner BER test and optional crosstalk sweep compete for one bench. What gets priority?",
-      "selfCheck": "Reserve capacity for required evidence if ready; assign a fallback and defer the optional sweep. A nominal pass cannot replace missing corner coverage.",
-      "prompt": "Give me a release evidence matrix and six bench hours; challenge my allocation and hold triggers."
+      "topic": "Week 7 / Day 2 · Uncertainty reduction",
+      "title": "Test what changes the verdict",
+      "question": "PDN resonance is near the limit. One bench slot allows either a repeat nominal test or a required worst-load test. Which first?",
+      "selfCheck": "Prioritize the required worst-load evidence if ready; resolve setup blockers and reserve a fallback. Do not infer a pass from nominal repeats.",
+      "prompt": "Give me three PDN tests with different readiness and uncertainty; grade my allocation and hold criteria."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 7 / Day 1 · Readiness brief",
-      "title": "Unknown is not pass",
-      "question": "EM predicts 2 dB margin, but TDR correlation is unresolved. Give a 20-second gate update.",
-      "selfCheck": "Lead with release exposure; distinguish predicted margin from measured evidence. Recommend holding affected signoff pending a bounded correlation check and dated decision.",
-      "prompt": "Act as my director; score my risk-first brief and challenge my confidence and requested decision."
+      "topic": "Week 7 / Day 2 · Residual risk brief",
+      "title": "Confidence is not certainty",
+      "question": "Measured PCIe loss margin is 0.6 dB with uncertainty of ±0.8 dB. Brief your director in 20 seconds.",
+      "selfCheck": "Lead with the unresolved gate exposure: the uncertainty interval crosses the limit. Request a bounded measurement check and dated decision; avoid claiming a failure probability.",
+      "prompt": "Act as my director; critique my 20-second brief for calibrated uncertainty, recommendation and decision request."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 7 / Day 1 · Weeks 1–6 spiral review",
-      "title": "Separate ready from approved",
-      "question": "PDN impedance passes, but combined SI/PI stress evidence is missing. Lead a five-minute release review.",
-      "selfCheck": "Identify missing mandatory evidence, negotiate owners and capacity, and document hold criteria. Separate technical recommendation from authorized release approval.",
-      "prompt": "Run a mock release board; score my evidence mapping, early risk communication, influence, prioritization and decision authority."
+      "topic": "Week 7 / Day 2 · Weeks 1–6 spiral review",
+      "title": "Defend the remaining risk",
+      "question": "A crosstalk ECO passes nominal tests, but required hot-corner coverage is pending and the lab is booked. Lead a gate review.",
+      "selfCheck": "Separate known results, unknowns and residual risk; negotiate capacity, owners and closure dates. Recommend holding affected signoff until required evidence or a permitted authorized exception exists.",
+      "prompt": "Run a mock gate review with schedule pressure; score my risk framing, influence, bottleneck plan and signoff judgment."
     }
   ]
 }
