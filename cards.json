@@ -1,164 +1,85 @@
 {
-  "date": "Dec 22, 2026",
+  "date": "Dec 25, 2026",
   "cards": [
     {
       "category": "MARKET",
       "topic": "Market drivers",
-      "title": "Rally meets policy risk",
-      "question": "What could reverse the rebound?",
-      "selfCheck": "Dec 22: House passed tighter chip export legislation; potential lost China sales.\nDec 21: 10-year yield reached 5.02%; higher financing costs pressure valuations.\nDec 21: Brent reached $90.71 amid supply concerns; higher energy costs threaten inflation.",
-      "prompt": "Verify causal evidence and next signals. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/ https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/ Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Holiday rally, unresolved risks",
+      "question": "What survives the holiday?",
+      "selfCheck": "Dec 24: six-month US-China truce extension eased trade uncertainty.\nDec 23 PCE report showed broad price pressure; rate relief remains uncertain.",
+      "prompt": "https://www.schwab.com/learn/story/stock-market-update-open?msockid=065dacc3411c603217ebbb30409c6126 https://apnews.com/article/dcbd87ad2f33878336d558458af1d023 https://www.streetinsider.com/Reuters/US%2Bstock%2Bfutures%2Bedge%2Bhigher%2Bas%2BUS-China%2Btrade%2Btruce%2Blifts%2Bsentiment/27514280.html Verify next signals and distinguish inference from fact. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "macro",
         "items": [
           {
-            "title": "Export controls",
-            "why": "Dec 22: House passed tighter chip export legislation; potential lost China sales.",
-            "watch": "Senate and presidential action; license rules."
+            "title": "Trade truce",
+            "why": "Dec 24: six-month US-China truce extension eased trade uncertainty.",
+            "watch": "Implementation and chip license rules."
           },
           {
-            "title": "Rates and inflation",
-            "why": "Dec 21: 10-year yield reached 5.02%; higher financing costs pressure valuations.",
-            "watch": "Dec 23 core PCE versus 0.2% monthly forecast."
-          },
-          {
-            "title": "Oil supply risk",
-            "why": "Dec 21: Brent reached $90.71 amid supply concerns; higher energy costs threaten inflation.",
-            "watch": "Brent and shipping disruptions."
+            "title": "Sticky inflation",
+            "why": "Dec 23 PCE report showed broad price pressure; rate relief remains uncertain.",
+            "watch": "Dec 30 FOMC minutes."
           }
         ],
-        "note": "Dec 21 S&P 500 +0.66%; a rally does not remove policy risk."
+        "note": "Dec 24 S&P 500 +0.7%; quiet shortened session. Closed Dec 25."
       }
     },
     {
       "category": "MARKET",
       "topic": "Sector inflections",
-      "title": "Edge AI versus memory constraints",
-      "question": "Where can adoption turn into sales?",
-      "selfCheck": "Local inference can expand chip content per device.\nOpen rack architectures may expand network hardware demand.\nCostlier memory reduces device customers' planned purchases.\nTighter licenses may shrink chip addressable markets.",
-      "prompt": "Verify causal evidence and next signals. https://investor.ambarella.com/node/17476/pdf https://investor.ambarella.com/press-releases https://investor.ambarella.com/static-files/e59ca9a8-5d39-4471-ac74-baa3b2f41217 https://www.arista.com/company/news/press-release/25025-pr-20261103 https://www.arista.com/en/company/news/press-release/arista-networks-to-announce-q3-2026-financial-results-on-tuesday-november-3-2026 https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/ https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/ Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Sensors and proactive security",
+      "question": "Where is demand converting?",
+      "selfCheck": "Industrial automation raises demand for sensors.\nAutomated remediation may expand security platform usage.\nRestrictions may limit addressable markets despite trade truce.",
+      "prompt": "https://www.schwab.com/learn/story/stock-market-update-open?msockid=065dacc3411c603217ebbb30409c6126 https://apnews.com/article/dcbd87ad2f33878336d558458af1d023 https://www.streetinsider.com/Reuters/US%2Bstock%2Bfutures%2Bedge%2Bhigher%2Bas%2BUS-China%2Btrade%2Btruce%2Blifts%2Bsentiment/27514280.html https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026 https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results Verify next signals and distinguish inference from fact. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "sectors",
         "items": [
           {
-            "title": "Edge AI deployment",
-            "why": "Local inference can expand chip content per device.",
-            "clue": "Sep 15 AMBA X7 launch; OEM designs underway.",
-            "watch": "Production orders and design conversion.",
-            "tickers": "AMBA",
+            "title": "Robotics sensing",
+            "why": "Industrial automation raises demand for sensors.",
+            "clue": "Nov 3 Ouster reported higher industrial and robotics product sales.",
+            "watch": "Q4 revenue and Rev8 deliveries.",
+            "tickers": "OUST",
             "direction": "up"
           },
           {
-            "title": "Open Ethernet",
-            "why": "Open rack architectures may expand network hardware demand.",
-            "clue": "Oct 7 Arista rack-scale announcement.",
-            "watch": "Customer deployments and revenue.",
-            "tickers": "ANET",
+            "title": "Proactive security",
+            "why": "Automated remediation may expand security platform usage.",
+            "clue": "Nov 9 Qualys reported rising adoption.",
+            "watch": "Q4 revenue and paid adoption.",
+            "tickers": "QLYS",
             "direction": "up"
           },
           {
-            "title": "Memory scarcity",
-            "why": "Costlier memory reduces device customers' planned purchases.",
-            "clue": "Nov 24 AMBA cut near-term outlook.",
-            "watch": "Memory availability and Q4 sales.",
-            "tickers": "AMBA",
-            "direction": "down"
-          },
-          {
-            "title": "Export restrictions",
-            "why": "Tighter licenses may shrink chip addressable markets.",
-            "clue": "Dec 22 House passage reported.",
-            "watch": "Final legislation and guidance.",
+            "title": "Chip export uncertainty",
+            "why": "Restrictions may limit addressable markets despite trade truce.",
+            "clue": "Dec 24 Reuters reported unresolved advanced-chip friction.",
+            "watch": "Licensing and retaliation.",
             "tickers": "NVDA · AMD",
             "direction": "down"
           }
         ],
-        "note": "Emerging adoption, but timing and revenue conversion uncertain."
+        "note": "Adoption signals are emerging; revenue conversion matters."
       }
     },
     {
       "category": "COMPANY",
       "topic": "EV / Autonomy · Emerging opportunity",
-      "title": "Ambarella (AMBA)",
-      "question": "Can physical AI design wins offset the memory-driven demand shock?",
-      "selfCheck": "Known for: Low-power edge vision and inference chips\nWhat's new: Nov 24: record edge AI sales, but Q4 outlook cut\nReadthrough: Sep 15: Google Cloud developer integration confirmed; incremental chip sales inferred.\nManagement: N/A; Nov 24 CEO Fermi Wang expects FY28 growth despite memory constraints.\nExpectations: Nov 22 Q4 consensus $112.3M vs guidance $70–75M; current valuation unavailable.\nWatch: Jan-quarter sales $70–75M; track X7 production orders.",
-      "prompt": "https://investor.ambarella.com/node/17476/pdf https://investor.ambarella.com/press-releases https://investor.ambarella.com/static-files/e59ca9a8-5d39-4471-ac74-baa3b2f41217 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand. Follow up: Can physical AI design wins offset the memory-driven demand shock? Verify valuation and comparable statements. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "title": "Ouster (OUST)",
+      "question": "Can Rev8 production scale without margin erosion?",
+      "selfCheck": "Known for: Lidar, cameras and perception software\nWhat's new: Nov 3: Rev8 demand and production ramp\nReadthrough: Nov 3: Stereolabs camera shipments reached a record; consolidated revenue link confirmed.\nManagement: N/A; Nov 3 CEO Angus Pacala expects faster deliveries into 2027.\nExpectations: Current valuation and consensus unavailable.\nWatch: Q4 revenue $61–64M; Rev8 delivery pace.",
+      "prompt": "https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q3 GAAP loss $14M; gross margin 43%, down sequentially. Follow up: Can Rev8 production scale without margin erosion? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "dashboard": {
-        "basics": "Low-power edge vision and inference chips",
-        "catalyst": "Nov 24: record edge AI sales, but Q4 outlook cut",
+        "basics": "Lidar, cameras and perception software",
+        "catalyst": "Nov 3: Rev8 demand and production ramp",
         "metrics": [
           {
-            "value": "$115.2M",
+            "value": "$59M",
             "label": "Q3 revenue"
           },
           {
-            "value": "57.8%",
-            "label": "GAAP gross margin"
-          },
-          {
-            "value": "N/A",
-            "label": "Management · insufficient evidence · trend N/A"
-          }
-        ],
-        "network": "Sep 15: Google Cloud developer integration confirmed; incremental chip sales inferred.",
-        "quote": "Nov 24 CEO Fermi Wang expects FY28 growth despite memory constraints.",
-        "scale": "Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand",
-        "target": "Jan-quarter sales $70–75M; track X7 production orders.",
-        "heatmapTicker": "DRIV"
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "EV / Autonomy · Emerging opportunity · Management",
-      "title": "Ambarella (AMBA)",
-      "question": "What has management committed to?",
-      "selfCheck": "Nov 24 CEO Fermi Wang expects FY28 growth despite memory constraints.\nQ3 GAAP loss $12.7M; memory scarcity and weaker IoT demand",
-      "prompt": "https://investor.ambarella.com/node/17476/pdf https://investor.ambarella.com/press-releases https://investor.ambarella.com/static-files/e59ca9a8-5d39-4471-ac74-baa3b2f41217 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand. Follow up: Can physical AI design wins offset the memory-driven demand shock? Verify valuation and comparable statements. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "detail": {
-        "kind": "management",
-        "rows": [],
-        "note": "Nov 24 CEO Fermi Wang expects FY28 growth despite memory constraints.; score and arrows N/A. Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand"
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "EV / Autonomy · Emerging opportunity · Baskets",
-      "title": "Ambarella (AMBA)",
-      "question": "Which peers test the thesis?",
-      "selfCheck": "MBLY · QCOM\nINDI · HSAI · OUST\nNVDA · NXPI",
-      "prompt": "https://investor.ambarella.com/node/17476/pdf https://investor.ambarella.com/press-releases https://investor.ambarella.com/static-files/e59ca9a8-5d39-4471-ac74-baa3b2f41217 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Q3 GAAP loss $12.7M; memory scarcity and weaker IoT demand. Follow up: Can physical AI design wins offset the memory-driven demand shock? Verify valuation and comparable statements. Candidate proxies; verify listings, size and overlap. Equal initial weights; no complete aligned price data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "detail": {
-        "kind": "peers",
-        "peers": [
-          "MBLY · QCOM",
-          "INDI · HSAI · OUST",
-          "NVDA · NXPI"
-        ],
-        "insights": [
-          "Historical performance unavailable.",
-          "Peer size and listing checks incomplete.",
-          "No quantified relative-return claim."
-        ],
-        "note": "Chart unavailable: complete aligned closes through Dec 21 not verified. Provisional exposure proxies."
-      }
-    },
-    {
-      "category": "COMPANY",
-      "topic": "AI infrastructure · Coverage expansion",
-      "title": "Arista Networks (ANET)",
-      "question": "Can open Ethernet rack systems sustain growth beyond current AI builds?",
-      "selfCheck": "Known for: Cloud and AI data-center networking\nWhat's new: Nov 3: Q3 revenue exceeded $3.3B guidance\nReadthrough: Oct 7: AMD and Microsoft rack collaboration confirmed; future orders inferred.\nManagement: N/A; Nov 3 CEO Jayshree Ullal reported record profitability and unusually strong growth.\nExpectations: Current valuation and consensus unavailable.\nWatch: Next quarterly revenue and rack deployment disclosures.",
-      "prompt": "https://www.arista.com/company/news/press-release/25025-pr-20261103 https://www.arista.com/en/company/news/press-release/arista-networks-to-announce-q3-2026-financial-results-on-tuesday-november-3-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Customer concentration and AI capex slowdown risk; incremental rack sales unquantified. Follow up: Can open Ethernet rack systems sustain growth beyond current AI builds? Verify valuation and comparable statements. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
-      "dashboard": {
-        "basics": "Cloud and AI data-center networking",
-        "catalyst": "Nov 3: Q3 revenue exceeded $3.3B guidance",
-        "metrics": [
-          {
-            "value": "$3.66B",
-            "label": "Q3 revenue"
-          },
-          {
-            "value": "+58.5%",
+            "value": "+50%",
             "label": "Revenue YoY",
             "tone": "up"
           },
@@ -167,46 +88,112 @@
             "label": "Management · insufficient evidence · trend N/A"
           }
         ],
-        "network": "Oct 7: AMD and Microsoft rack collaboration confirmed; future orders inferred.",
-        "quote": "Nov 3 CEO Jayshree Ullal reported record profitability and unusually strong growth.",
-        "scale": "Customer concentration and AI capex slowdown risk; incremental rack sales unquantified",
-        "target": "Next quarterly revenue and rack deployment disclosures.",
-        "heatmapTicker": "SOXX"
+        "network": "Nov 3: Stereolabs camera shipments reached a record; consolidated revenue link confirmed.",
+        "quote": "Nov 3 CEO Angus Pacala expects faster deliveries into 2027.",
+        "scale": "Q3 GAAP loss $14M; gross margin 43%, down sequentially",
+        "target": "Q4 revenue $61–64M; Rev8 delivery pace.",
+        "heatmapTicker": "DRIV"
       }
     },
     {
       "category": "COMPANY",
-      "topic": "AI infrastructure · Coverage expansion · Management",
-      "title": "Arista Networks (ANET)",
+      "topic": "EV / Autonomy · Emerging opportunity · Management",
+      "title": "Ouster (OUST)",
       "question": "What has management committed to?",
-      "selfCheck": "Nov 3 CEO Jayshree Ullal reported record profitability and unusually strong growth.\nCustomer concentration and AI capex slowdown risk; incremental rack sales unquantified",
-      "prompt": "https://www.arista.com/company/news/press-release/25025-pr-20261103 https://www.arista.com/en/company/news/press-release/arista-networks-to-announce-q3-2026-financial-results-on-tuesday-november-3-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Customer concentration and AI capex slowdown risk; incremental rack sales unquantified. Follow up: Can open Ethernet rack systems sustain growth beyond current AI builds? Verify valuation and comparable statements. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "selfCheck": "Nov 3 CEO Angus Pacala expects faster deliveries into 2027.\nQ3 GAAP loss $14M; gross margin 43%, down sequentially",
+      "prompt": "https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q3 GAAP loss $14M; gross margin 43%, down sequentially. Follow up: Can Rev8 production scale without margin erosion? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
       "detail": {
         "kind": "management",
         "rows": [],
-        "note": "Nov 3 CEO Jayshree Ullal reported record profitability and unusually strong growth.; score and arrows N/A. Customer concentration and AI capex slowdown risk; incremental rack sales unquantified"
+        "note": "Nov 3 CEO Angus Pacala expects faster deliveries into 2027. Score and arrows N/A; incomplete coverage. Q3 GAAP loss $14M; gross margin 43%, down sequentially"
       }
     },
     {
       "category": "COMPANY",
-      "topic": "AI infrastructure · Coverage expansion · Baskets",
-      "title": "Arista Networks (ANET)",
+      "topic": "EV / Autonomy · Emerging opportunity · Baskets",
+      "title": "Ouster (OUST)",
       "question": "Which peers test the thesis?",
-      "selfCheck": "CSCO · HPE\nCRDO · ALAB · LITE\nNVDA · AVGO",
-      "prompt": "https://www.arista.com/company/news/press-release/25025-pr-20261103 https://www.arista.com/en/company/news/press-release/arista-networks-to-announce-q3-2026-financial-results-on-tuesday-november-3-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate N/A, trend N/A. Counterevidence: Customer concentration and AI capex slowdown risk; incremental rack sales unquantified. Follow up: Can open Ethernet rack systems sustain growth beyond current AI builds? Verify valuation and comparable statements. Candidate proxies; verify listings, size and overlap. Equal initial weights; no complete aligned price data. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "selfCheck": "HSAI · INVZ\nAEVA · LIDR · INDI\nMBLY · AMBA",
+      "prompt": "https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q3 GAAP loss $14M; gross margin 43%, down sequentially. Follow up: Can Rev8 production scale without margin erosion? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY Candidate exposure proxies; verify listings, size and overlap. Fixed equal initial weights; chart unavailable.",
       "detail": {
         "kind": "peers",
         "peers": [
-          "CSCO · HPE",
-          "CRDO · ALAB · LITE",
-          "NVDA · AVGO"
+          "HSAI · INVZ",
+          "AEVA · LIDR · INDI",
+          "MBLY · AMBA"
         ],
         "insights": [
           "Historical performance unavailable.",
-          "Peer size and listing checks incomplete.",
+          "Peer classifications provisional.",
           "No quantified relative-return claim."
         ],
-        "note": "Chart unavailable: complete aligned closes through Dec 21 not verified. Provisional exposure proxies."
+        "note": "Chart unavailable: complete aligned closes through Dec 24 not verified."
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Cybersecurity · Coverage expansion",
+      "title": "Qualys (QLYS)",
+      "question": "Can automated remediation sustain double-digit growth?",
+      "selfCheck": "Known for: Cloud cyber risk management subscriptions\nWhat's new: Nov 9: annual revenue and EPS outlook raised\nReadthrough: Named external partner revenue link not verified.\nManagement: N/A; Nov 9 CEO Sumedh Thakar reported increasing risk-platform adoption.\nExpectations: Current valuation and consensus unavailable.\nWatch: Q4 revenue $191–193M; paid remediation adoption.",
+      "prompt": "https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified. Follow up: Can automated remediation sustain double-digit growth? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "dashboard": {
+        "basics": "Cloud cyber risk management subscriptions",
+        "catalyst": "Nov 9: annual revenue and EPS outlook raised",
+        "metrics": [
+          {
+            "value": "$188M",
+            "label": "Q3 revenue"
+          },
+          {
+            "value": "$57.2M",
+            "label": "GAAP net income"
+          },
+          {
+            "value": "N/A",
+            "label": "Management · insufficient evidence · trend N/A"
+          }
+        ],
+        "network": "Named external partner revenue link not verified.",
+        "quote": "Nov 9 CEO Sumedh Thakar reported increasing risk-platform adoption.",
+        "scale": "Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified",
+        "target": "Q4 revenue $191–193M; paid remediation adoption.",
+        "heatmapTicker": "CIBR"
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Cybersecurity · Coverage expansion · Management",
+      "title": "Qualys (QLYS)",
+      "question": "What has management committed to?",
+      "selfCheck": "Nov 9 CEO Sumedh Thakar reported increasing risk-platform adoption.\nQ4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified",
+      "prompt": "https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified. Follow up: Can automated remediation sustain double-digit growth? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+      "detail": {
+        "kind": "management",
+        "rows": [],
+        "note": "Nov 9 CEO Sumedh Thakar reported increasing risk-platform adoption. Score and arrows N/A; incomplete coverage. Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified"
+      }
+    },
+    {
+      "category": "COMPANY",
+      "topic": "Cybersecurity · Coverage expansion · Baskets",
+      "title": "Qualys (QLYS)",
+      "question": "Which peers test the thesis?",
+      "selfCheck": "TENB · RPD\nS · RBRK · VRNS\nMSFT · PANW",
+      "prompt": "https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified. Follow up: Can automated remediation sustain double-digit growth? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY Candidate exposure proxies; verify listings, size and overlap. Fixed equal initial weights; chart unavailable.",
+      "detail": {
+        "kind": "peers",
+        "peers": [
+          "TENB · RPD",
+          "S · RBRK · VRNS",
+          "MSFT · PANW"
+        ],
+        "insights": [
+          "Historical performance unavailable.",
+          "Peer classifications provisional.",
+          "No quantified relative-return claim."
+        ],
+        "note": "Chart unavailable: complete aligned closes through Dec 24 not verified."
       }
     }
   ],
@@ -223,7 +210,7 @@
       "12/10",
       "12/11"
     ],
-    "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stale through Dec 11, 2026; Dec 14–21 not verified.",
+    "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified.",
     "rows": [
       {
         "name": "Cybersecurity",
