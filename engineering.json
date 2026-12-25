@@ -1,45 +1,45 @@
 {
-  "date": "Dec 24, 2026 · Week 7 / Day 3 · Exceptions, waivers and decision authority",
+  "date": "Dec 25, 2026 · Week 7 / Day 4 · Conflicting simulation and measurement evidence",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 7 / Day 3 · Exception boundaries",
-      "title": "Bound the exception",
-      "question": "A PCIe channel misses an internal guardband but meets the required limit. What must a deviation cover?",
-      "selfCheck": "Verify which criterion is waivable. Bound revisions, lots and operating conditions; name a risk owner, expiry and closure evidence.",
-      "prompt": "Give me a PCIe guardband deviation; grade my exception scope and risk ownership."
+      "topic": "Week 7 / Day 4 · Evidence reconciliation",
+      "title": "Own the discrepancy",
+      "question": "EM predicts 3 dB PCIe margin, but TDR shows an unexpected impedance step. What do you own?",
+      "selfCheck": "Map the discrepancy to affected channels and release criteria. Assign joint correlation ownership and hold affected signoff until evidence is reconciled.",
+      "prompt": "Give me an EM/TDR mismatch; grade my system impact map and closure plan."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 7 / Day 3 · Decision authority",
-      "title": "Find the actual approver",
-      "question": "A program lead asks you to waive a PDN resonance limit. Who can decide?",
-      "selfCheck": "Trace the limit to its requirement owner and formal exception policy. Seek documented concurrence from affected teams; hold if no permitted approval path exists.",
-      "prompt": "Role-play program, power and quality leads; challenge my authority map and negotiation."
+      "topic": "Week 7 / Day 4 · Constructive challenge",
+      "title": "Challenge the setup, not the team",
+      "question": "Lab blames the model; modeling blames de-embedding. How do you lead the review?",
+      "selfCheck": "Agree on reference planes, revision and uncertainty before debating causes. Ask both leads to commit to a shared discriminating experiment.",
+      "prompt": "Role-play opposing lab and EM leads; grade my neutral facilitation and decision agreement."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 7 / Day 3 · Closure versus waiver",
-      "title": "Buy evidence, not permission",
-      "question": "A TDR mismatch needs a four-hour fixture check; a waiver review takes two hours. Which path do you pursue?",
-      "selfCheck": "Prioritize the check if it can resolve the gate uncertainty in time. Reserve a decision checkpoint and do not treat a waiver as a substitute for nonwaivable evidence.",
-      "prompt": "Give me a constrained lab schedule and three closure options; grade my tradeoffs and fallback."
+      "topic": "Week 7 / Day 4 · Discriminating experiments",
+      "title": "Spend the bench hour wisely",
+      "question": "A PDN resonance differs from simulation. One bench hour remains: repeat the sweep or check fixture sensitivity?",
+      "selfCheck": "Choose the check that best separates plausible causes, given existing repeatability evidence. Set a result threshold, owner and next decision time.",
+      "prompt": "Give me competing PDN hypotheses and test costs; challenge my experiment choice and fallback."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 7 / Day 3 · Exception decision brief",
-      "title": "Ask for a decision, not cover",
-      "question": "A crosstalk limit is missed and customer impact is uncertain. Give a 20-second director update.",
-      "selfCheck": "Lead with the failed criterion and exposed release; separate measured facts from unknown impact. Recommend hold or a policy-permitted exception review with named authority and deadline.",
-      "prompt": "Act as my director; critique my 20-second brief and push back on my hold recommendation."
+      "topic": "Week 7 / Day 4 · Conflicting evidence brief",
+      "title": "Report the conflict early",
+      "question": "Measured crosstalk exceeds the limit while simulation passes. Give a 20-second gate update.",
+      "selfCheck": "State the measured failure, model disagreement and unknown cause. Recommend holding affected signoff; request a joint correlation checkpoint and capacity.",
+      "prompt": "Act as my director; score my risk-first brief and challenge my confidence without letting me cherry-pick evidence."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 7 / Day 3 · Weeks 1–6 spiral review",
-      "title": "No silent waivers",
-      "question": "A release board wants to ship with pending hot-corner BER and a proposed PDN deviation. Lead the decision.",
-      "selfCheck": "Separate mandatory evidence from waivable criteria; negotiate lab capacity and closure owners. Record dissent, authorized disposition, expiry and hold triggers.",
-      "prompt": "Run a mock release board; score my risk visibility, influence, prioritization and exception discipline."
+      "topic": "Week 7 / Day 4 · Weeks 1–7 spiral review",
+      "title": "Reconcile before release",
+      "question": "PCIe EM/TDR mismatch and PDN resonance disagreement compete for one specialist before freeze. Lead the gate review.",
+      "selfCheck": "Rank gaps by mandatory evidence and system exposure; negotiate owners, test order and fallback. Record dissent and hold criteria; use only authorized exceptions.",
+      "prompt": "Run a timed release board with conflicting evidence; score my risk visibility, tradeoffs, influence, bottleneck management and signoff judgment."
     }
   ]
 }
