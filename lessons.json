@@ -1,34 +1,34 @@
 {
-  "date": "Dec 22, 2026",
-  "selectionReason": "Dec 21 rally and Dec 22 export-control risk: distinguish valuation expectations and dated catalysts. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/ https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+  "date": "Dec 25, 2026",
+  "selectionReason": "Dec 24 quiet shortened session and trade-truce news: separate temporary price moves from durable thesis and changing policy. https://www.schwab.com/learn/story/stock-market-update-open?msockid=065dacc3411c603217ebbb30409c6126 https://apnews.com/article/dcbd87ad2f33878336d558458af1d023 https://www.streetinsider.com/Reuters/US%2Bstock%2Bfutures%2Bedge%2Bhigher%2Bas%2BUS-China%2Btrade%2Btruce%2Blifts%2Bsentiment/27514280.html",
   "cards": [
     {
-      "id": "HL003",
+      "id": "HL001",
       "category": "LESSON",
-      "topic": "Research",
-      "title": "Annotate price and volume with the news",
-      "question": "How do you separate a catalyst from noise?",
-      "selfCheck": "Mark dated headlines against price and volume, then compare similar companies. Look for repeatable cause-and-effect, not one coincidental spike.",
+      "topic": "Thesis",
+      "title": "The thesis must survive daily gyrations",
+      "question": "What makes a thesis stronger than a daily price move?",
+      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
       "conditions": [
-        "news",
-        "volatility"
+        "volatility",
+        "selloff"
       ],
       "sourceFile": "20261107_135626.jpg",
-      "prompt": "Explain the investing lesson 'Annotate price and volume with the news', with a practical example, limits and what evidence would falsify it."
+      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
     },
     {
-      "id": "HL006",
+      "id": "HL023",
       "category": "LESSON",
-      "topic": "Valuation",
-      "title": "A high P/E needs a growth explanation",
-      "question": "What could make a high multiple fragile?",
-      "selfCheck": "Test growth durability and the implied expectations. If earnings disappoint, the valuation can compress even when the company remains profitable.",
+      "topic": "Macro",
+      "title": "Narratives change as incentives change",
+      "question": "Why should investors revisit an old macro story?",
+      "selfCheck": "Follow changes in policy, borrowing costs, supply and household behavior. Identify which earlier assumptions no longer hold.",
       "conditions": [
-        "valuation",
-        "earnings"
+        "macro",
+        "rates"
       ],
-      "sourceFile": "20261107_135605.jpg",
-      "prompt": "Explain the investing lesson 'A high P/E needs a growth explanation', with a practical example, limits and what evidence would falsify it."
+      "sourceFile": "20261107_135932.jpg",
+      "prompt": "Explain the investing lesson 'Narratives change as incentives change', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
