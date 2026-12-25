@@ -7871,6 +7871,310 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 25, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Market drivers",
+          "title": "Holiday rally, unresolved risks",
+          "question": "What survives the holiday?",
+          "selfCheck": "Dec 24: six-month US-China truce extension eased trade uncertainty.\nDec 23 PCE report showed broad price pressure; rate relief remains uncertain.",
+          "prompt": "https://www.schwab.com/learn/story/stock-market-update-open?msockid=065dacc3411c603217ebbb30409c6126 https://apnews.com/article/dcbd87ad2f33878336d558458af1d023 https://www.streetinsider.com/Reuters/US%2Bstock%2Bfutures%2Bedge%2Bhigher%2Bas%2BUS-China%2Btrade%2Btruce%2Blifts%2Bsentiment/27514280.html Verify next signals and distinguish inference from fact. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "Trade truce",
+                "why": "Dec 24: six-month US-China truce extension eased trade uncertainty.",
+                "watch": "Implementation and chip license rules."
+              },
+              {
+                "title": "Sticky inflation",
+                "why": "Dec 23 PCE report showed broad price pressure; rate relief remains uncertain.",
+                "watch": "Dec 30 FOMC minutes."
+              }
+            ],
+            "note": "Dec 24 S&P 500 +0.7%; quiet shortened session. Closed Dec 25."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Sensors and proactive security",
+          "question": "Where is demand converting?",
+          "selfCheck": "Industrial automation raises demand for sensors.\nAutomated remediation may expand security platform usage.\nRestrictions may limit addressable markets despite trade truce.",
+          "prompt": "https://www.schwab.com/learn/story/stock-market-update-open?msockid=065dacc3411c603217ebbb30409c6126 https://apnews.com/article/dcbd87ad2f33878336d558458af1d023 https://www.streetinsider.com/Reuters/US%2Bstock%2Bfutures%2Bedge%2Bhigher%2Bas%2BUS-China%2Btrade%2Btruce%2Blifts%2Bsentiment/27514280.html https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026 https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results Verify next signals and distinguish inference from fact. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Robotics sensing",
+                "why": "Industrial automation raises demand for sensors.",
+                "clue": "Nov 3 Ouster reported higher industrial and robotics product sales.",
+                "watch": "Q4 revenue and Rev8 deliveries.",
+                "tickers": "OUST",
+                "direction": "up"
+              },
+              {
+                "title": "Proactive security",
+                "why": "Automated remediation may expand security platform usage.",
+                "clue": "Nov 9 Qualys reported rising adoption.",
+                "watch": "Q4 revenue and paid adoption.",
+                "tickers": "QLYS",
+                "direction": "up"
+              },
+              {
+                "title": "Chip export uncertainty",
+                "why": "Restrictions may limit addressable markets despite trade truce.",
+                "clue": "Dec 24 Reuters reported unresolved advanced-chip friction.",
+                "watch": "Licensing and retaliation.",
+                "tickers": "NVDA · AMD",
+                "direction": "down"
+              }
+            ],
+            "note": "Adoption signals are emerging; revenue conversion matters."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "EV / Autonomy · Emerging opportunity",
+          "title": "Ouster (OUST)",
+          "question": "Can Rev8 production scale without margin erosion?",
+          "selfCheck": "Known for: Lidar, cameras and perception software\nWhat's new: Nov 3: Rev8 demand and production ramp\nReadthrough: Nov 3: Stereolabs camera shipments reached a record; consolidated revenue link confirmed.\nManagement: N/A; Nov 3 CEO Angus Pacala expects faster deliveries into 2027.\nExpectations: Current valuation and consensus unavailable.\nWatch: Q4 revenue $61–64M; Rev8 delivery pace.",
+          "prompt": "https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q3 GAAP loss $14M; gross margin 43%, down sequentially. Follow up: Can Rev8 production scale without margin erosion? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "dashboard": {
+            "basics": "Lidar, cameras and perception software",
+            "catalyst": "Nov 3: Rev8 demand and production ramp",
+            "metrics": [
+              {
+                "value": "$59M",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "+50%",
+                "label": "Revenue YoY",
+                "tone": "up"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · insufficient evidence · trend N/A"
+              }
+            ],
+            "network": "Nov 3: Stereolabs camera shipments reached a record; consolidated revenue link confirmed.",
+            "quote": "Nov 3 CEO Angus Pacala expects faster deliveries into 2027.",
+            "scale": "Q3 GAAP loss $14M; gross margin 43%, down sequentially",
+            "target": "Q4 revenue $61–64M; Rev8 delivery pace.",
+            "heatmapTicker": "DRIV"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "EV / Autonomy · Emerging opportunity · Management",
+          "title": "Ouster (OUST)",
+          "question": "What has management committed to?",
+          "selfCheck": "Nov 3 CEO Angus Pacala expects faster deliveries into 2027.\nQ3 GAAP loss $14M; gross margin 43%, down sequentially",
+          "prompt": "https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q3 GAAP loss $14M; gross margin 43%, down sequentially. Follow up: Can Rev8 production scale without margin erosion? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "management",
+            "rows": [],
+            "note": "Nov 3 CEO Angus Pacala expects faster deliveries into 2027. Score and arrows N/A; incomplete coverage. Q3 GAAP loss $14M; gross margin 43%, down sequentially"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "EV / Autonomy · Emerging opportunity · Baskets",
+          "title": "Ouster (OUST)",
+          "question": "Which peers test the thesis?",
+          "selfCheck": "HSAI · INVZ\nAEVA · LIDR · INDI\nMBLY · AMBA",
+          "prompt": "https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026 Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q3 GAAP loss $14M; gross margin 43%, down sequentially. Follow up: Can Rev8 production scale without margin erosion? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY Candidate exposure proxies; verify listings, size and overlap. Fixed equal initial weights; chart unavailable.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "HSAI · INVZ",
+              "AEVA · LIDR · INDI",
+              "MBLY · AMBA"
+            ],
+            "insights": [
+              "Historical performance unavailable.",
+              "Peer classifications provisional.",
+              "No quantified relative-return claim."
+            ],
+            "note": "Chart unavailable: complete aligned closes through Dec 24 not verified."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Cybersecurity · Coverage expansion",
+          "title": "Qualys (QLYS)",
+          "question": "Can automated remediation sustain double-digit growth?",
+          "selfCheck": "Known for: Cloud cyber risk management subscriptions\nWhat's new: Nov 9: annual revenue and EPS outlook raised\nReadthrough: Named external partner revenue link not verified.\nManagement: N/A; Nov 9 CEO Sumedh Thakar reported increasing risk-platform adoption.\nExpectations: Current valuation and consensus unavailable.\nWatch: Q4 revenue $191–193M; paid remediation adoption.",
+          "prompt": "https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified. Follow up: Can automated remediation sustain double-digit growth? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "dashboard": {
+            "basics": "Cloud cyber risk management subscriptions",
+            "catalyst": "Nov 9: annual revenue and EPS outlook raised",
+            "metrics": [
+              {
+                "value": "$188M",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "$57.2M",
+                "label": "GAAP net income"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · insufficient evidence · trend N/A"
+              }
+            ],
+            "network": "Named external partner revenue link not verified.",
+            "quote": "Nov 9 CEO Sumedh Thakar reported increasing risk-platform adoption.",
+            "scale": "Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified",
+            "target": "Q4 revenue $191–193M; paid remediation adoption.",
+            "heatmapTicker": "CIBR"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Cybersecurity · Coverage expansion · Management",
+          "title": "Qualys (QLYS)",
+          "question": "What has management committed to?",
+          "selfCheck": "Nov 9 CEO Sumedh Thakar reported increasing risk-platform adoption.\nQ4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified",
+          "prompt": "https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified. Follow up: Can automated remediation sustain double-digit growth? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "management",
+            "rows": [],
+            "note": "Nov 9 CEO Sumedh Thakar reported increasing risk-platform adoption. Score and arrows N/A; incomplete coverage. Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Cybersecurity · Coverage expansion · Baskets",
+          "title": "Qualys (QLYS)",
+          "question": "Which peers test the thesis?",
+          "selfCheck": "TENB · RPD\nS · RBRK · VRNS\nMSFT · PANW",
+          "prompt": "https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results Four-month CEO/CFO coverage incomplete. Specificity, outlook improvement, demand/orders, commitments and confidence change each require 0–2 evidence; aggregate and trend N/A. Counterevidence: Q4 growth guidance 9–10% versus Q3 11%; adoption economics unquantified. Follow up: Can automated remediation sustain double-digit growth? Verify valuation, prior statements and named external readthrough. Heatmap: Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified. Dates 11/30, 12/01, 12/02, 12/03, 12/04, 12/07, 12/08, 12/09, 12/10, 12/11 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY Candidate exposure proxies; verify listings, size and overlap. Fixed equal initial weights; chart unavailable.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "TENB · RPD",
+              "S · RBRK · VRNS",
+              "MSFT · PANW"
+            ],
+            "insights": [
+              "Historical performance unavailable.",
+              "Peer classifications provisional.",
+              "No quantified relative-return claim."
+            ],
+            "note": "Chart unavailable: complete aligned closes through Dec 24 not verified."
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11"
+        ],
+        "method": "Daily ETF close return minus SPY (percentage points); SPY absolute return. Price proxy, not flows. Stored data stale through Dec 11, 2026; Dec 14–24 not verified.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              3.07,
+              -0.73,
+              0.92,
+              8.29,
+              2.16,
+              -2.48,
+              4.11,
+              -2.68,
+              -0.15,
+              -0.38
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              1.94,
+              4.2,
+              -2.53,
+              4.31,
+              -5.08,
+              -3.22,
+              -1.14,
+              3.46,
+              -2.09,
+              3.64
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              1.25,
+              1.14,
+              -1.45,
+              1.45,
+              -1.59,
+              -1.75,
+              -0.79,
+              0.98,
+              0.09,
+              1.34
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              0.98,
+              2.23,
+              0.24,
+              2.29,
+              -2.03,
+              -2.06,
+              -1.78,
+              5.56,
+              2.29,
+              -0.9
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              0.58,
+              0.84,
+              -0.03,
+              0.04,
+              -1.5,
+              -0.95,
+              0.45,
+              0.05,
+              -2.93,
+              0.25
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
