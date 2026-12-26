@@ -1,45 +1,45 @@
 {
-  "date": "Dec 25, 2026 · Week 7 / Day 4 · Conflicting simulation and measurement evidence",
+  "date": "Dec 26, 2026 · Week 7 / Day 5 · Release pressure and technical integrity",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 7 / Day 4 · Evidence reconciliation",
-      "title": "Own the discrepancy",
-      "question": "EM predicts 3 dB PCIe margin, but TDR shows an unexpected impedance step. What do you own?",
-      "selfCheck": "Map the discrepancy to affected channels and release criteria. Assign joint correlation ownership and hold affected signoff until evidence is reconciled.",
-      "prompt": "Give me an EM/TDR mismatch; grade my system impact map and closure plan."
+      "topic": "Week 7 / Day 5 · Release boundary",
+      "title": "Protect the actual release",
+      "question": "Hot-corner PCIe BER fails on one SKU. Can unaffected SKUs proceed without it?",
+      "selfCheck": "Map shared silicon, channel and firmware dependencies. Recommend a scoped release only if independent evidence and approved gate rules support it.",
+      "prompt": "Give me three SKUs with shared dependencies; grade my release boundary and hold recommendation."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 7 / Day 4 · Constructive challenge",
-      "title": "Challenge the setup, not the team",
-      "question": "Lab blames the model; modeling blames de-embedding. How do you lead the review?",
-      "selfCheck": "Agree on reference planes, revision and uncertainty before debating causes. Ask both leads to commit to a shared discriminating experiment.",
-      "prompt": "Role-play opposing lab and EM leads; grade my neutral facilitation and decision agreement."
+      "topic": "Week 7 / Day 5 · Pressure and dissent",
+      "title": "Disagree with a recovery plan",
+      "question": "Program wants a PDN waiver to meet shipment; power and quality disagree. How do you lead?",
+      "selfCheck": "Acknowledge schedule cost, surface the failed criterion and negotiate recovery options. Record dissent and route any permitted exception to the authorized approver.",
+      "prompt": "Role-play a pressured program lead and quality lead; grade my influence and escalation."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 7 / Day 4 · Discriminating experiments",
-      "title": "Spend the bench hour wisely",
-      "question": "A PDN resonance differs from simulation. One bench hour remains: repeat the sweep or check fixture sensitivity?",
-      "selfCheck": "Choose the check that best separates plausible causes, given existing repeatability evidence. Set a result threshold, owner and next decision time.",
-      "prompt": "Give me competing PDN hypotheses and test costs; challenge my experiment choice and fallback."
+      "topic": "Week 7 / Day 5 · Recovery bottleneck",
+      "title": "Protect the critical test",
+      "question": "A required crosstalk retest needs 6h; only 4h remain before freeze. What do you change?",
+      "selfCheck": "Secure a qualified alternate bench or move the gate; parallelize setup where valid. Do not shorten required coverage to fit the calendar.",
+      "prompt": "Give me a constrained lab schedule; score my recovery options, owners and decision deadline."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 7 / Day 4 · Conflicting evidence brief",
-      "title": "Report the conflict early",
-      "question": "Measured crosstalk exceeds the limit while simulation passes. Give a 20-second gate update.",
-      "selfCheck": "State the measured failure, model disagreement and unknown cause. Recommend holding affected signoff; request a joint correlation checkpoint and capacity.",
-      "prompt": "Act as my director; score my risk-first brief and challenge my confidence without letting me cherry-pick evidence."
+      "topic": "Week 7 / Day 5 · Executive decision update",
+      "title": "Say hold with a path",
+      "question": "A director asks for green status despite unresolved EM/TDR correlation affecting PCIe signoff. Give a 20-second reply.",
+      "selfCheck": "State the affected gate, evidence conflict and unknown impact. Recommend hold, name the next discriminating check and request a dated recovery decision.",
+      "prompt": "Act as my director under shipment pressure; critique my 20-second update and challenge my recommendation."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 7 / Day 4 · Weeks 1–7 spiral review",
-      "title": "Reconcile before release",
-      "question": "PCIe EM/TDR mismatch and PDN resonance disagreement compete for one specialist before freeze. Lead the gate review.",
-      "selfCheck": "Rank gaps by mandatory evidence and system exposure; negotiate owners, test order and fallback. Record dissent and hold criteria; use only authorized exceptions.",
-      "prompt": "Run a timed release board with conflicting evidence; score my risk visibility, tradeoffs, influence, bottleneck management and signoff judgment."
+      "topic": "Week 7 / Day 5 · Weeks 1–7 spiral review",
+      "title": "Defend the gate under pressure",
+      "question": "A PDN limit fails, PCIe corner data is missing and a customer demo is tomorrow. Lead a five-minute release board.",
+      "selfCheck": "Separate demo authorization from production release; rank evidence gaps and negotiate capacity. Document residual risk, decision authority and hold triggers.",
+      "prompt": "Run a mock executive release board; score risk visibility, tradeoffs, influence, bottlenecks and signoff discipline."
     }
   ]
 }
