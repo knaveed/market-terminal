@@ -1,45 +1,45 @@
 {
-  "date": "Dec 26, 2026 · Week 7 / Day 5 · Release pressure and technical integrity",
+  "date": "Dec 27, 2026 · Week 7 / Day 6 · Cross-functional signoff accountability",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 7 / Day 5 · Release boundary",
-      "title": "Protect the actual release",
-      "question": "Hot-corner PCIe BER fails on one SKU. Can unaffected SKUs proceed without it?",
-      "selfCheck": "Map shared silicon, channel and firmware dependencies. Recommend a scoped release only if independent evidence and approved gate rules support it.",
-      "prompt": "Give me three SKUs with shared dependencies; grade my release boundary and hold recommendation."
+      "topic": "Week 7 / Day 6 · Interface accountability",
+      "title": "Own the seams",
+      "question": "Silicon and PCB each sign off PCIe, but the combined channel with production firmware is untested. Who owns closure?",
+      "selfCheck": "Assign a system integration owner and map interface evidence to the released configuration. Keep the gate open until required end-to-end evidence is accepted.",
+      "prompt": "Give me a silicon-PCB-firmware interface matrix; grade my ownership assignments and release criteria."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 7 / Day 5 · Pressure and dissent",
-      "title": "Disagree with a recovery plan",
-      "question": "Program wants a PDN waiver to meet shipment; power and quality disagree. How do you lead?",
-      "selfCheck": "Acknowledge schedule cost, surface the failed criterion and negotiate recovery options. Record dissent and route any permitted exception to the authorized approver.",
-      "prompt": "Role-play a pressured program lead and quality lead; grade my influence and escalation."
+      "topic": "Week 7 / Day 6 · Approval boundaries",
+      "title": "One gate, clear signatures",
+      "question": "Power approves PDN impedance; firmware changes the load profile after approval. How do you align the teams?",
+      "selfCheck": "Agree on change triggers and evidence owners with power, firmware and quality. Reopen affected approvals and identify the authorized release decision maker.",
+      "prompt": "Role-play power, firmware and quality leads; challenge my signoff responsibility matrix."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 7 / Day 5 · Recovery bottleneck",
-      "title": "Protect the critical test",
-      "question": "A required crosstalk retest needs 6h; only 4h remain before freeze. What do you change?",
-      "selfCheck": "Secure a qualified alternate bench or move the gate; parallelize setup where valid. Do not shorten required coverage to fit the calendar.",
-      "prompt": "Give me a constrained lab schedule; score my recovery options, owners and decision deadline."
+      "topic": "Week 7 / Day 6 · Handoff bottlenecks",
+      "title": "Unblock the evidence chain",
+      "question": "A lab BER test awaits firmware and a calibrated fixture; both teams promise Friday. How do you protect the gate?",
+      "selfCheck": "Map dependencies, readiness checks and latest safe handoff times. Negotiate named owners and fallback capacity; escalate before the critical path slips.",
+      "prompt": "Give me a dependency schedule with two late handoffs; grade my recovery plan and escalation triggers."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 7 / Day 5 · Executive decision update",
-      "title": "Say hold with a path",
-      "question": "A director asks for green status despite unresolved EM/TDR correlation affecting PCIe signoff. Give a 20-second reply.",
-      "selfCheck": "State the affected gate, evidence conflict and unknown impact. Recommend hold, name the next discriminating check and request a dated recovery decision.",
-      "prompt": "Act as my director under shipment pressure; critique my 20-second update and challenge my recommendation."
+      "topic": "Week 7 / Day 6 · Integrated gate brief",
+      "title": "Green teams, amber system",
+      "question": "All teams report green, but combined SI/PI stress coverage is missing. Give leadership a 20-second update.",
+      "selfCheck": "Lead with the system evidence gap, not team status. State what is proven, recommend holding affected signoff and request a named integration owner and decision time.",
+      "prompt": "Act as my director; critique my 20-second update and challenge my proposed accountability."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 7 / Day 5 · Weeks 1–7 spiral review",
-      "title": "Defend the gate under pressure",
-      "question": "A PDN limit fails, PCIe corner data is missing and a customer demo is tomorrow. Lead a five-minute release board.",
-      "selfCheck": "Separate demo authorization from production release; rank evidence gaps and negotiate capacity. Document residual risk, decision authority and hold triggers.",
-      "prompt": "Run a mock executive release board; score risk visibility, tradeoffs, influence, bottlenecks and signoff discipline."
+      "topic": "Week 7 / Day 6 · Weeks 1–7 spiral review",
+      "title": "Close the ownership gaps",
+      "question": "A connector ECO, PDN resonance and firmware change intersect before release. Lead a cross-functional gate review.",
+      "selfCheck": "Map shared risks, required evidence, dependencies and accountable owners. Negotiate capacity, record dissent and route residual risk to authorized decision makers.",
+      "prompt": "Run a mock silicon, PCB, firmware, lab and quality review; score my ownership, influence, risk brief, bottleneck plan and signoff judgment."
     }
   ]
 }
