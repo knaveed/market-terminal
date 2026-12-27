@@ -1,34 +1,34 @@
 {
-  "date": "Dec 25, 2026",
-  "selectionReason": "Dec 24 quiet shortened session and trade-truce news: separate temporary price moves from durable thesis and changing policy. https://www.schwab.com/learn/story/stock-market-update-open?msockid=065dacc3411c603217ebbb30409c6126 https://apnews.com/article/dcbd87ad2f33878336d558458af1d023 https://www.streetinsider.com/Reuters/US%2Bstock%2Bfutures%2Bedge%2Bhigher%2Bas%2BUS-China%2Btrade%2Btruce%2Blifts%2Bsentiment/27514280.html",
+  "date": "Dec 27, 2026",
+  "selectionReason": "Dec 24 abbreviated holiday trading and chip-policy uncertainty: distinguish low-volume moves from durable business evidence. https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/ https://apnews.com/article/dcbd87ad2f33878336d558458af1d023 https://www.schwab.com/learn/story/stock-market-update-open?msockid=065dacc3411c603217ebbb30409c6126",
   "cards": [
     {
-      "id": "HL001",
+      "id": "HL012",
       "category": "LESSON",
-      "topic": "Thesis",
-      "title": "The thesis must survive daily gyrations",
-      "question": "What makes a thesis stronger than a daily price move?",
-      "selfCheck": "Write both buy and avoid cases, with milestones and disconfirming evidence. A thesis should survive ordinary volatility unless its underlying assumptions change.",
+      "topic": "Research",
+      "title": "Use multiple independent research channels",
+      "question": "How can you reduce single-source bias?",
+      "selfCheck": "Cross-check primary company materials, credible analysis, and industry discussion. Keep facts separate from speculation.",
       "conditions": [
-        "volatility",
-        "selloff"
+        "rumors",
+        "news"
       ],
-      "sourceFile": "20261107_135626.jpg",
-      "prompt": "Explain the investing lesson 'The thesis must survive daily gyrations', with a practical example, limits and what evidence would falsify it."
+      "sourceFile": "20261107_135711.jpg",
+      "prompt": "Explain the investing lesson 'Use multiple independent research channels', with a practical example, limits and what evidence would falsify it."
     },
     {
-      "id": "HL023",
+      "id": "HL017",
       "category": "LESSON",
-      "topic": "Macro",
-      "title": "Narratives change as incentives change",
-      "question": "Why should investors revisit an old macro story?",
-      "selfCheck": "Follow changes in policy, borrowing costs, supply and household behavior. Identify which earlier assumptions no longer hold.",
+      "topic": "Volume",
+      "title": "Volume has more than one shape",
+      "question": "Why can high and low trading volume mean different things?",
+      "selfCheck": "Look for U-shaped or stable activity, liquidity changes, and the comparison baseline. Raw volume without context is ambiguous.",
       "conditions": [
-        "macro",
-        "rates"
+        "volume_shift",
+        "breakout"
       ],
-      "sourceFile": "20261107_135932.jpg",
-      "prompt": "Explain the investing lesson 'Narratives change as incentives change', with a practical example, limits and what evidence would falsify it."
+      "sourceFile": "20261107_135740.jpg",
+      "prompt": "Explain the investing lesson 'Volume has more than one shape', with a practical example, limits and what evidence would falsify it."
     }
   ]
 }
