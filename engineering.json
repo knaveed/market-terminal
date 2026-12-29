@@ -1,45 +1,45 @@
 {
-  "date": "Dec 28, 2026 · Week 7 / Day 7 · Integrated release board assessment",
+  "date": "Dec 29, 2026 · Week 8 / Day 1 · System-level technical strategy",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 7 / Day 7 · Evidence audit",
-      "title": "Audit the whole release",
-      "question": "PCIe passes on Rev B; Rev C changes the connector and firmware. Build a release evidence matrix.",
-      "selfCheck": "Map each requirement to configuration, corner, evidence and owner. Reopen affected approvals; distinguish missing evidence from failed evidence.",
-      "prompt": "Give me a mixed-revision PCIe evidence matrix; grade my release scope and closure ownership."
+      "topic": "Week 8 / Day 1 · Architecture strategy",
+      "title": "Own the system budget",
+      "question": "Next-gen PCIe and higher rail current compete for PCB layers. What system strategy do you propose?",
+      "selfCheck": "Allocate channel and PDN budgets across interfaces; compare stackup options against cost and qualification risk. Name owners and architecture-freeze exit criteria.",
+      "prompt": "Coach me to write a one-page SI/PI architecture strategy with budgets, alternatives and validation milestones."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 7 / Day 7 · Dissent and authority",
-      "title": "Make dissent actionable",
-      "question": "EM predicts a pass, TDR disagrees and quality rejects a PDN waiver. How do you chair the decision?",
-      "selfCheck": "Agree on a discriminating check and record dissent. Identify permitted exceptions and authorized approvers; never treat consensus as compliance.",
-      "prompt": "Role-play EM, lab, quality and program leads; challenge my decision record and influence without authority."
+      "topic": "Week 8 / Day 1 · Shared technical direction",
+      "title": "Align before design lock",
+      "question": "Silicon favors faster edges; PCB favors cheaper material. How do you secure a shared direction without authority?",
+      "selfCheck": "Translate both positions into system margin, cost and schedule consequences. Agree on a joint experiment and decision owner before stackup lock.",
+      "prompt": "Role-play silicon, PCB and sourcing leads; challenge my negotiation and shared decision criteria."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 7 / Day 7 · Gate recovery",
-      "title": "Allocate the last eight hours",
-      "question": "Required BER needs 5h, a decisive fixture check 3h and an optional sweep 4h. One bench has 8h. Allocate it.",
-      "selfCheck": "Protect mandatory coverage and the decisive check if ready; defer the sweep. Confirm handoffs, fallback capacity and the trigger to move the gate.",
-      "prompt": "Give me a bench schedule with a late fixture; grade my allocation, opportunity cost and recovery triggers."
+      "topic": "Week 8 / Day 1 · Capability portfolio",
+      "title": "Invest across products",
+      "question": "Two platforms need EM/TDR correlation; one also needs PDN load models. One specialist is available. What do you fund first?",
+      "selfCheck": "Protect mandatory gate work, then rank reusable capability by exposure reduced and dependency readiness. Time-box the pilot and name deferred work.",
+      "prompt": "Give me two platform roadmaps and limited expert capacity; grade my investment sequence and fallback."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 7 / Day 7 · Executive verdict",
-      "title": "Deliver the decision",
-      "question": "PCIe margin is 0.6 dB with ±0.8 dB uncertainty; required PDN stress data is pending. Give a 20-second gate brief.",
-      "selfCheck": "Lead with gate exposure and distinguish measured margin from unresolved compliance. Recommend hold, name closure owners and request a dated recovery decision.",
-      "prompt": "Act as my VP; challenge my hold recommendation and score my concise risk-first update."
+      "topic": "Week 8 / Day 1 · Strategic executive brief",
+      "title": "Make the future risk visible",
+      "question": "Preliminary models show next-gen PCIe margin may be inadequate. Give a 20-second architecture decision brief.",
+      "selfCheck": "Lead with architecture-lock exposure and distinguish predictions from validated evidence. Recommend a bounded feasibility study and request capacity and a dated decision.",
+      "prompt": "Act as my VP; critique my 20-second brief for uncertainty, business impact and decision clarity."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 7 / Day 7 · Weeks 1–7 synthesis",
-      "title": "Chair the release board",
-      "question": "A connector ECO, PDN resonance and late firmware change threaten shipment. Chair a five-minute release board.",
-      "selfCheck": "Rank system risks, reconcile evidence, negotiate capacity and assign interface owners. Record disposition, dissent, authority and hold triggers; protect mandatory criteria.",
-      "prompt": "Run a mock release board with a surprise BER failure. Score me 0–2 each on evidence, uncertainty, influence, prioritization and signoff; prescribe one drill."
+      "topic": "Week 8 / Day 1 · Weeks 1–7 spiral review",
+      "title": "Strategy with proof",
+      "question": "A cheaper stackup raises crosstalk risk while a new PDN resonance threatens validation. Chair an architecture review.",
+      "selfCheck": "Compare options against system requirements, evidence gaps and shared capacity; secure owners and pivot triggers. Preserve approved signoff criteria and authority.",
+      "prompt": "Run a five-minute architecture board; score my strategy, early risk, influence, resource allocation and signoff discipline."
     }
   ]
 }
