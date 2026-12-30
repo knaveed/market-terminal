@@ -1,45 +1,45 @@
 {
-  "date": "Dec 29, 2026 · Week 8 / Day 1 · System-level technical strategy",
+  "date": "Dec 30, 2026 · Week 8 / Day 2 · Influence across organizational boundaries",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 8 / Day 1 · Architecture strategy",
-      "title": "Own the system budget",
-      "question": "Next-gen PCIe and higher rail current compete for PCB layers. What system strategy do you propose?",
-      "selfCheck": "Allocate channel and PDN budgets across interfaces; compare stackup options against cost and qualification risk. Name owners and architecture-freeze exit criteria.",
-      "prompt": "Coach me to write a one-page SI/PI architecture strategy with budgets, alternatives and validation milestones."
+      "topic": "Week 8 / Day 2 · Shared interface contract",
+      "title": "Own the cross-team seam",
+      "question": "A supplier changes connector plating; two platforms reuse its PCIe model. How do you coordinate the response?",
+      "selfCheck": "Map affected configurations and model validity; recruit platform and supplier owners. Agree on evidence and change-control triggers before either release.",
+      "prompt": "Give me a supplier change scenario; grade my cross-platform ownership map and closure criteria."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 8 / Day 1 · Shared technical direction",
-      "title": "Align before design lock",
-      "question": "Silicon favors faster edges; PCB favors cheaper material. How do you secure a shared direction without authority?",
-      "selfCheck": "Translate both positions into system margin, cost and schedule consequences. Agree on a joint experiment and decision owner before stackup lock.",
-      "prompt": "Role-play silicon, PCB and sourcing leads; challenge my negotiation and shared decision criteria."
+      "topic": "Week 8 / Day 2 · Coalition building",
+      "title": "Make allies before the gate",
+      "question": "Firmware wants aggressive power states; PI needs a bounded load profile. Neither reports to you. How do you win agreement?",
+      "selfCheck": "Meet each lead to uncover incentives, then propose a shared reliability goal and joint test. Secure explicit commitments, not silent assent.",
+      "prompt": "Role-play firmware, PI and product leads with competing incentives; coach my negotiation."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 8 / Day 1 · Capability portfolio",
-      "title": "Invest across products",
-      "question": "Two platforms need EM/TDR correlation; one also needs PDN load models. One specialist is available. What do you fund first?",
-      "selfCheck": "Protect mandatory gate work, then rank reusable capability by exposure reduced and dependency readiness. Time-box the pilot and name deferred work.",
-      "prompt": "Give me two platform roadmaps and limited expert capacity; grade my investment sequence and fallback."
+      "topic": "Week 8 / Day 2 · Shared capacity negotiation",
+      "title": "Trade capacity, not favors",
+      "question": "Two business units need the same EM specialist before design lock. How do you negotiate a fair allocation?",
+      "selfCheck": "Compare irreversible milestones, risk exposure and readiness. Protect mandatory work, propose time-boxed slots and agree on escalation if assumptions change.",
+      "prompt": "Give me competing platform deadlines and specialist capacity; grade my allocation and negotiation."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 8 / Day 1 · Strategic executive brief",
-      "title": "Make the future risk visible",
-      "question": "Preliminary models show next-gen PCIe margin may be inadequate. Give a 20-second architecture decision brief.",
-      "selfCheck": "Lead with architecture-lock exposure and distinguish predictions from validated evidence. Recommend a bounded feasibility study and request capacity and a dated decision.",
-      "prompt": "Act as my VP; critique my 20-second brief for uncertainty, business impact and decision clarity."
+      "topic": "Week 8 / Day 2 · Cross-org decision brief",
+      "title": "Escalate the decision, not the feud",
+      "question": "Lab and modeling directors disagree on TDR correlation ownership. Deliver a 20-second executive ask.",
+      "selfCheck": "State the shared release risk, known evidence and unresolved cause. Recommend a joint owner pair, test deadline and decision sponsor without assigning blame.",
+      "prompt": "Act as both directors; challenge my concise risk-first brief and proposed commitment."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 8 / Day 1 · Weeks 1–7 spiral review",
-      "title": "Strategy with proof",
-      "question": "A cheaper stackup raises crosstalk risk while a new PDN resonance threatens validation. Chair an architecture review.",
-      "selfCheck": "Compare options against system requirements, evidence gaps and shared capacity; secure owners and pivot triggers. Preserve approved signoff criteria and authority.",
-      "prompt": "Run a five-minute architecture board; score my strategy, early risk, influence, resource allocation and signoff discipline."
+      "topic": "Week 8 / Day 2 · Weeks 1–7 spiral review",
+      "title": "Build a coalition that delivers",
+      "question": "A shared PDN resonance and PCIe crosstalk risk threaten two product launches. Lead a cross-org alignment meeting.",
+      "selfCheck": "Agree on system criteria, owners, capacity and checkpoints; document uncertainty and dissent. Preserve independent release gates and authorized signoff.",
+      "prompt": "Simulate a five-minute multi-org review; score my coalition, risk communication, tradeoffs and signoff integrity."
     }
   ]
 }
