@@ -8791,6 +8791,351 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 30, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Macro · Dec 29 close",
+          "title": "Higher yields pressure technology",
+          "question": "What changes the rate outlook?",
+          "selfCheck": "Fed minutes today: 10-year yield near 5.1%; higher rates raise earnings hurdle.\nExport uncertainty: New China chip restrictions threaten addressable sales.\nThin year-end selling: Dec 29 Nasdaq −0.6%, S&P −0.3%.",
+          "prompt": "https://apnews.com/article/a258be904578b15928e8122c9aebd531 https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "Fed minutes today",
+                "why": "10-year yield near 5.1%; higher rates raise earnings hurdle.",
+                "watch": "11 AM Pacific minutes; Treasury yield reaction."
+              },
+              {
+                "title": "Export uncertainty",
+                "why": "New China chip restrictions threaten addressable sales.",
+                "watch": "Final rules and company revenue exposure."
+              },
+              {
+                "title": "Thin year-end selling",
+                "why": "Dec 29 Nasdaq −0.6%, S&P −0.3%.",
+                "watch": "Breadth after holiday trading ends."
+              }
+            ],
+            "note": "Distinguish temporary price pressure from lost revenue."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Optical demand versus policy risk",
+          "question": "Where is business evidence improving?",
+          "selfCheck": "Optical connectivity · accelerating: Coherent reported 50% sales growth as AI links shift toward optics.\nSecurity subscriptions · emerging: Check Point subscription sales grew 11% despite total sales decline.\nSemiconductors · policy headwind: Export restrictions could reduce China sales.",
+          "prompt": "https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-first-quarter-fiscal-2027-results https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/ https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Optical connectivity · accelerating",
+                "direction": "up",
+                "why": "Coherent reported 50% sales growth as AI links shift toward optics.",
+                "clue": "Nov 4 earnings; earlier seed not verified.",
+                "watch": "Optical shipments and margins.",
+                "tickers": "COHR · LITE"
+              },
+              {
+                "title": "Security subscriptions · emerging",
+                "direction": "up",
+                "why": "Check Point subscription sales grew 11% despite total sales decline.",
+                "clue": "Nov 2 earnings.",
+                "watch": "Subscription growth translating to total revenue.",
+                "tickers": "CHKP · CIBR"
+              },
+              {
+                "title": "Semiconductors · policy headwind",
+                "direction": "down",
+                "why": "Export restrictions could reduce China sales.",
+                "clue": "Dec 29 reported export-control developments.",
+                "watch": "Scope and effective dates.",
+                "tickers": "SOXX"
+              }
+            ],
+            "note": "Business signals, not confirmed fund flows."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Optical infrastructure · Emerging opportunity",
+          "title": "Coherent (COHR)",
+          "question": "Copper-to-optical transition expands AI network demand",
+          "selfCheck": "Photonics · Optical transceivers · Lasers\nCopper-to-optical transition expands AI network demand\nLumentum is an optical peer; shared demand exposure inferred, not a confirmed order.\nNov 4 CEO: new growth businesses beginning to scale\nValuation unverified; manufacturing ramp risk\nFY27 pro forma growth above 60% · gross margin",
+          "prompt": "https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-first-quarter-fiscal-2027-results; four-month coverage incomplete; no numerical score or valuation conclusion. Investigate next catalyst.",
+          "dashboard": {
+            "basics": "Photonics · Optical transceivers · Lasers",
+            "catalyst": "Copper-to-optical transition expands AI network demand",
+            "metrics": [
+              {
+                "value": "+50%",
+                "label": "Q1 revenue growth",
+                "tone": "up"
+              },
+              {
+                "value": ">60%",
+                "label": "FY27 pro forma growth outlook"
+              },
+              {
+                "value": "N/A",
+                "label": "Management score · incomplete"
+              }
+            ],
+            "network": "Lumentum is an optical peer; shared demand exposure inferred, not a confirmed order.",
+            "quote": "Nov 4 CEO: new growth businesses beginning to scale",
+            "scale": "Valuation unverified; manufacturing ramp risk",
+            "target": "FY27 pro forma growth above 60% · gross margin",
+            "heatmapTicker": "SOXX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Coherent (COHR)",
+          "question": "Available evidence",
+          "selfCheck": "Nov 4 · CEO: pro forma sales rose 56%; adjusted EPS rose 80% · N/A · ↑ · ↑\nNov 4 · CEO: optical transition increases bandwidth and efficiency needs · N/A · ↑ · ↑↑\nNov 4 · CEO: FY27 pro forma sales growth expected above 60% · N/A · ↑ · ↑",
+          "prompt": "https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-first-quarter-fiscal-2027-results",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 4",
+                "CEO: pro forma sales rose 56%; adjusted EPS rose 80%",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Nov 4",
+                "CEO: optical transition increases bandwidth and efficiency needs",
+                "N/A",
+                "↑",
+                "↑↑"
+              ],
+              [
+                "Nov 4",
+                "CEO: FY27 pro forma sales growth expected above 60%",
+                "N/A",
+                "↑",
+                "↑"
+              ]
+            ],
+            "note": "Paraphrases from one dated release; four-month coverage incomplete; scores withheld."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Coherent (COHR)",
+          "question": "Equal starting weights",
+          "selfCheck": "LITE · CIEN\nAAOI · POET · CRDO\nAVGO · MRVL\n",
+          "prompt": "https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-first-quarter-fiscal-2027-results; Google Finance closes.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "LITE · CIEN",
+              "AAOI · POET · CRDO",
+              "AVGO · MRVL"
+            ],
+            "note": "Candidate exposure proxies; comparable size and displacement not verified. Chart unavailable: incomplete aligned prices."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Cybersecurity · Coverage expansion",
+          "title": "Check Point (CHKP)",
+          "question": "Subscription growth may lead a broader revenue recovery",
+          "selfCheck": "Network security · Cloud and email protection\nSubscription growth may lead a broader revenue recovery\nFortinet competes for network security budgets; no confirmed customer transfer.\nNov 2 CEO: recovery slower than expected, Q3 may be trough\nRecovery not yet proven; valuation unavailable\nQ4 sequential revenue improvement · RPO growth",
+          "prompt": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/; four-month coverage incomplete; no numerical score or valuation conclusion. Investigate next catalyst.",
+          "dashboard": {
+            "basics": "Network security · Cloud and email protection",
+            "catalyst": "Subscription growth may lead a broader revenue recovery",
+            "metrics": [
+              {
+                "value": "+11%",
+                "label": "Security subscription growth",
+                "tone": "up"
+              },
+              {
+                "value": "−1%",
+                "label": "Total revenue growth",
+                "tone": "down"
+              },
+              {
+                "value": "N/A",
+                "label": "Management score · incomplete"
+              }
+            ],
+            "network": "Fortinet competes for network security budgets; no confirmed customer transfer.",
+            "quote": "Nov 2 CEO: recovery slower than expected, Q3 may be trough",
+            "scale": "Recovery not yet proven; valuation unavailable",
+            "target": "Q4 sequential revenue improvement · RPO growth",
+            "heatmapTicker": "CIBR"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Management conviction",
+          "title": "Check Point (CHKP)",
+          "question": "Available evidence",
+          "selfCheck": "Nov 2 · CEO: demand for email, exposure management and AI security supported subscriptions · N/A · ↑ · ↑\nNov 2 · CEO: expects gradual improvement from Q4 · N/A · ↑ · ↑\nNov 2 · CEO: recovery taking longer than anticipated · N/A · ↓ · →",
+          "prompt": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 2",
+                "CEO: demand for email, exposure management and AI security supported subscriptions",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Nov 2",
+                "CEO: expects gradual improvement from Q4",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Nov 2",
+                "CEO: recovery taking longer than anticipated",
+                "N/A",
+                "↓",
+                "→"
+              ]
+            ],
+            "note": "Paraphrases from one dated release; four-month coverage incomplete; scores withheld."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "topic": "Investment alternatives",
+          "title": "Check Point (CHKP)",
+          "question": "Equal starting weights",
+          "selfCheck": "FTNT · PANW\nS · TENB · RBRK\nNET · CRWD\n",
+          "prompt": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/; Google Finance closes.",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "FTNT · PANW",
+              "S · TENB · RBRK",
+              "NET · CRWD"
+            ],
+            "note": "Candidate exposure proxies; comparable size and displacement not verified. Chart unavailable: incomplete aligned prices."
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "12/15",
+          "12/16",
+          "12/17",
+          "12/18",
+          "12/21",
+          "12/22",
+          "12/23",
+          "12/24",
+          "12/28",
+          "12/29"
+        ],
+        "method": "Daily ETF return minus SPY (pp); SPY absolute. Price proxy only.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              2.95,
+              0.53,
+              -0.45,
+              3.12,
+              0.85,
+              -0.52,
+              0.3,
+              0.05,
+              0.08,
+              1.67
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              0.53,
+              5.47,
+              5.42,
+              -1.17,
+              -1.38,
+              -4.3,
+              1,
+              -1.75,
+              0.82,
+              -1.54
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              0.69,
+              0.46,
+              0.34,
+              0,
+              1.12,
+              -0.95,
+              0.16,
+              -0.32,
+              -1.18,
+              -0.05
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              1.06,
+              -5.4,
+              2.54,
+              0.55,
+              2.15,
+              -1.86,
+              0.88,
+              -0.17,
+              null,
+              null
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              -1.27,
+              1.1,
+              3.3,
+              1.15,
+              0.56,
+              -0.38,
+              0.79,
+              0.79,
+              -0.22,
+              -0.31
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
