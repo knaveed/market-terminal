@@ -1,45 +1,45 @@
 {
-  "date": "Dec 30, 2026 · Week 8 / Day 2 · Influence across organizational boundaries",
+  "date": "Dec 31, 2026 · Week 8 / Day 3 · Executive decisions under ambiguity",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 8 / Day 2 · Shared interface contract",
-      "title": "Own the cross-team seam",
-      "question": "A supplier changes connector plating; two platforms reuse its PCIe model. How do you coordinate the response?",
-      "selfCheck": "Map affected configurations and model validity; recruit platform and supplier owners. Agree on evidence and change-control triggers before either release.",
-      "prompt": "Give me a supplier change scenario; grade my cross-platform ownership map and closure criteria."
+      "topic": "Week 8 / Day 3 · Reversible architecture choices",
+      "title": "Buy options before lock",
+      "question": "PCIe margin models disagree before stackup freeze. Which decisions can proceed?",
+      "selfCheck": "Separate reversible layout work from irreversible material commitments. Define a correlation threshold, accountable owner and last safe decision date.",
+      "prompt": "Give me three stackup options with uncertain margin and lead times; grade my staged commitment plan."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 8 / Day 2 · Coalition building",
-      "title": "Make allies before the gate",
-      "question": "Firmware wants aggressive power states; PI needs a bounded load profile. Neither reports to you. How do you win agreement?",
-      "selfCheck": "Meet each lead to uncover incentives, then propose a shared reliability goal and joint test. Secure explicit commitments, not silent assent.",
-      "prompt": "Role-play firmware, PI and product leads with competing incentives; coach my negotiation."
+      "topic": "Week 8 / Day 3 · Decision thresholds",
+      "title": "Agree before results arrive",
+      "question": "Power and firmware disagree on acceptable PDN transient risk. How do you prevent a moving target?",
+      "selfCheck": "Agree on approved limits, workload coverage and evidence quality before testing. Record who decides and what result triggers redesign or hold.",
+      "prompt": "Role-play power, firmware and quality leads; challenge my proposed decision thresholds."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 8 / Day 2 · Shared capacity negotiation",
-      "title": "Trade capacity, not favors",
-      "question": "Two business units need the same EM specialist before design lock. How do you negotiate a fair allocation?",
-      "selfCheck": "Compare irreversible milestones, risk exposure and readiness. Protect mandatory work, propose time-boxed slots and agree on escalation if assumptions change.",
-      "prompt": "Give me competing platform deadlines and specialist capacity; grade my allocation and negotiation."
+      "topic": "Week 8 / Day 3 · Value of information",
+      "title": "Test what changes the choice",
+      "question": "One lab slot remains: repeat TDR or test hot-corner BER. Which gets priority?",
+      "selfCheck": "Protect mandatory gate evidence first; otherwise favor the test most likely to change the decision. Confirm readiness, opportunity cost and fallback.",
+      "prompt": "Give me uncertain hypotheses, test costs and gate requirements; score my allocation and reasoning."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 8 / Day 2 · Cross-org decision brief",
-      "title": "Escalate the decision, not the feud",
-      "question": "Lab and modeling directors disagree on TDR correlation ownership. Deliver a 20-second executive ask.",
-      "selfCheck": "State the shared release risk, known evidence and unresolved cause. Recommend a joint owner pair, test deadline and decision sponsor without assigning blame.",
-      "prompt": "Act as both directors; challenge my concise risk-first brief and proposed commitment."
+      "topic": "Week 8 / Day 3 · Calibrated executive ask",
+      "title": "Decide without pretending certainty",
+      "question": "EM predicts 1 dB PCIe margin, but correlation uncertainty is ±1.5 dB. Give a 20-second VP brief.",
+      "selfCheck": "Lead with architecture-lock risk; distinguish prediction from verified margin. Recommend a bounded next step, decision deadline and explicit resource ask.",
+      "prompt": "Act as my VP; challenge my confidence, recommendation and 20-second decision brief."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 8 / Day 2 · Weeks 1–7 spiral review",
-      "title": "Build a coalition that delivers",
-      "question": "A shared PDN resonance and PCIe crosstalk risk threaten two product launches. Lead a cross-org alignment meeting.",
-      "selfCheck": "Agree on system criteria, owners, capacity and checkpoints; document uncertainty and dissent. Preserve independent release gates and authorized signoff.",
-      "prompt": "Simulate a five-minute multi-org review; score my coalition, risk communication, tradeoffs and signoff integrity."
+      "topic": "Week 8 / Day 3 · Weeks 1–7 spiral review",
+      "title": "Lead through ambiguity",
+      "question": "Two platforms face crosstalk risk and an unverified PDN fix. Chair a five-minute investment and release review.",
+      "selfCheck": "Separate reversible investments from mandatory release evidence; negotiate owners and scarce capacity. Record confidence, dissent, pivot triggers and authorized disposition.",
+      "prompt": "Run a mock executive board with changing evidence; score my risk visibility, influence, prioritization, uncertainty and signoff judgment."
     }
   ]
 }
