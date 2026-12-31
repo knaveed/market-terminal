@@ -9136,6 +9136,340 @@
           "https://www.google.com/finance/quote/SPY"
         ]
       }
+    },
+    {
+      "date": "Dec 31, 2026",
+      "cards": [
+        {
+          "category": "MARKET",
+          "topic": "Macro",
+          "title": "Oil and rates challenge year-end risk",
+          "question": "What could change the inflation outlook?",
+          "selfCheck": "Oil supply risk: Dec 31 reports of possible escalation near Hormuz lifted crude; higher energy costs could prolong inflation.\nJobs versus inflation: November payrolls fell 6,000; further weakness could complicate tightening.",
+          "prompt": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2 https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/ Verify next signals. ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified. Dates 12/16, 12/17, 12/18, 12/21, 12/22, 12/23, 12/24, 12/28, 12/29, 12/30 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "macro",
+            "items": [
+              {
+                "title": "Oil supply risk",
+                "why": "Dec 31 reports of possible escalation near Hormuz lifted crude; higher energy costs could prolong inflation.",
+                "watch": "Brent and shipping disruptions."
+              },
+              {
+                "title": "Jobs versus inflation",
+                "why": "November payrolls fell 6,000; further weakness could complicate tightening.",
+                "watch": "Jan 8 payrolls; Jan 13 CPI."
+              }
+            ],
+            "note": "Energy costs and jobs can pull policy in opposite directions."
+          }
+        },
+        {
+          "category": "MARKET",
+          "topic": "Sector inflections",
+          "title": "Orders versus input costs",
+          "question": "Which business signals can persist?",
+          "selfCheck": "Space hardware orders: Redwire backlog rose nearly 75% year over year.\nAutomotive chips: NXP reported accelerating automotive and industrial growth.\nCopper cost risk: Reported refined copper tariffs could raise hardware input costs.",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000139/exhibit991redwire09302026e.htm https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-reports-third-quarter-2026-results/ https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2 Verify next signals. ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified. Dates 12/16, 12/17, 12/18, 12/21, 12/22, 12/23, 12/24, 12/28, 12/29, 12/30 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "detail": {
+            "kind": "sectors",
+            "items": [
+              {
+                "title": "Space hardware orders",
+                "why": "Redwire backlog rose nearly 75% year over year.",
+                "clue": "Nov 4 results; earlier seed unverified.",
+                "watch": "Backlog conversion and margins.",
+                "tickers": "RDW",
+                "direction": "up"
+              },
+              {
+                "title": "Automotive chips",
+                "why": "NXP reported accelerating automotive and industrial growth.",
+                "clue": "Aug 4 BMW deployment announcement; Oct 27 results.",
+                "watch": "Next vehicle program shipments.",
+                "tickers": "NXPI",
+                "direction": "up"
+              },
+              {
+                "title": "Copper cost risk",
+                "why": "Reported refined copper tariffs could raise hardware input costs.",
+                "clue": "Dec 31 AP report; 15% tariff starting January.",
+                "watch": "Supplier pricing and gross margins.",
+                "direction": "down"
+              }
+            ],
+            "note": "Business evidence, not fund flows; tariff impact inferred."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "title": "Redwire (RDW)",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000139/exhibit991redwire09302026e.htm Specificity: quantified backlog and margin; outlook: guidance reaffirmed, not raised; demand: $188.7M awards; commitments: Axiom follow-on; confidence change: prior comparable statements unavailable. Four-month coverage incomplete; aggregate score and trend N/A. Follow-up: Can record backlog convert into profitable deliveries? ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified. Dates 12/16, 12/17, 12/18, 12/21, 12/22, 12/23, 12/24, 12/28, 12/29, 12/30 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "topic": "Space / Defense · Emerging opportunity",
+          "question": "Can record backlog convert into profitable deliveries?",
+          "selfCheck": "Known for: Space hardware and defense technology\nWhat's new: Nov 4: backlog $619.7M, up nearly 75%\nReadthrough: Nov 4: Axiom Space follow-on solar array contract confirmed; revenue timing unknown.\nManagement: Nov 4 CEO Cannito cited strong orders but uneven revenue timing. Score N/A.\nExpectations: Valuation unavailable; adjusted EBITDA loss $5.3M.\nWatch: FY26 sales $450–500M; delivery timing risk.",
+          "dashboard": {
+            "basics": "Space hardware and defense technology",
+            "catalyst": "Nov 4: backlog $619.7M, up nearly 75%",
+            "metrics": [
+              {
+                "value": "$109M",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "32.3%",
+                "label": "Gross margin",
+                "tone": "up"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · insufficient evidence · trend N/A"
+              }
+            ],
+            "network": "Nov 4: Axiom Space follow-on solar array contract confirmed; revenue timing unknown.",
+            "quote": "Nov 4 CEO Cannito cited strong orders but uneven revenue timing.",
+            "scale": "Valuation unavailable; adjusted EBITDA loss $5.3M.",
+            "target": "FY26 sales $450–500M; delivery timing risk.",
+            "heatmapTicker": "ARKX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "title": "Redwire (RDW)",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000139/exhibit991redwire09302026e.htm Specificity: quantified backlog and margin; outlook: guidance reaffirmed, not raised; demand: $188.7M awards; commitments: Axiom follow-on; confidence change: prior comparable statements unavailable. Four-month coverage incomplete; aggregate score and trend N/A. Follow-up: Can record backlog convert into profitable deliveries? ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified. Dates 12/16, 12/17, 12/18, 12/21, 12/22, 12/23, 12/24, 12/28, 12/29, 12/30 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "topic": "Space / Defense · Emerging opportunity · Management",
+          "question": "What evidence supports the outlook?",
+          "selfCheck": "Nov 4 CEO Cannito cited strong orders but uneven revenue timing.\nAdjusted EBITDA declined $2.7M YoY.",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Nov 4",
+                "CEO: backlog growth signals demand; revenue timing uneven",
+                "N/A",
+                "→",
+                "↑"
+              ],
+              [
+                "Nov 4",
+                "CFO: reaffirmed FY26 revenue range",
+                "N/A",
+                "→",
+                "→"
+              ]
+            ],
+            "note": "Paraphrases; incomplete four-month coverage. Scores and directional comparisons withheld. Adjusted EBITDA declined $2.7M YoY."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "title": "Redwire (RDW)",
+          "prompt": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000139/exhibit991redwire09302026e.htm Specificity: quantified backlog and margin; outlook: guidance reaffirmed, not raised; demand: $188.7M awards; commitments: Axiom follow-on; confidence change: prior comparable statements unavailable. Four-month coverage incomplete; aggregate score and trend N/A. Follow-up: Can record backlog convert into profitable deliveries? ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified. Dates 12/16, 12/17, 12/18, 12/21, 12/22, 12/23, 12/24, 12/28, 12/29, 12/30 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "topic": "Space / Defense · Emerging opportunity · Baskets",
+          "question": "Which alternatives test the thesis?",
+          "selfCheck": "RKLB · AVAV\nBKSY · LUNR · ASTS\nPL · KTOS",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "RKLB · AVAV",
+              "BKSY · LUNR · ASTS",
+              "PL · KTOS"
+            ],
+            "insights": [
+              "Relative returns unavailable.",
+              "Peer classifications provisional.",
+              "No quantified performance claim."
+            ],
+            "note": "Chart unavailable: complete aligned constituent closes not verified. Candidate exposure proxies; size and displacement not fully verified."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "title": "NXP Semiconductors (NXPI)",
+          "prompt": "https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-reports-third-quarter-2026-results/ https://www.wsj.com/business/earnings/nxp-semiconductors-profit-jumps-on-automotive-industrial-growth-590e0491 Specificity: revenue and EPS; outlook improvement: comparable guidance unavailable; demand: automotive growth; commitments: BMW deployment and fab opening; confidence change: prior comparable statements unavailable. Q4 revenue midpoint implies modest sequential growth. Four-month coverage incomplete; aggregate score and trend N/A. Follow-up: Can software-defined vehicle demand sustain chip growth? ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified. Dates 12/16, 12/17, 12/18, 12/21, 12/22, 12/23, 12/24, 12/28, 12/29, 12/30 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "topic": "Automotive semiconductors · Coverage expansion",
+          "question": "Can software-defined vehicle demand sustain chip growth?",
+          "selfCheck": "Known for: Automotive and industrial embedded chips\nWhat's new: Oct 27: Q3 revenue grew 19% YoY\nReadthrough: Aug 4: BMW fleet UWB deployment confirmed; unit revenue undisclosed.\nManagement: Oct 27 CEO Sotomayor cited automotive, industrial and data-center growth. Score N/A.\nExpectations: Current valuation unavailable; cyclical demand risk.\nWatch: Q4 sales $3.75–3.95B; watch auto shipments.",
+          "dashboard": {
+            "basics": "Automotive and industrial embedded chips",
+            "catalyst": "Oct 27: Q3 revenue grew 19% YoY",
+            "metrics": [
+              {
+                "value": "$3.79B",
+                "label": "Q3 revenue"
+              },
+              {
+                "value": "$4.20",
+                "label": "Adjusted EPS",
+                "tone": "up"
+              },
+              {
+                "value": "N/A",
+                "label": "Management · insufficient evidence · trend N/A"
+              }
+            ],
+            "network": "Aug 4: BMW fleet UWB deployment confirmed; unit revenue undisclosed.",
+            "quote": "Oct 27 CEO Sotomayor cited automotive, industrial and data-center growth.",
+            "scale": "Current valuation unavailable; cyclical demand risk.",
+            "target": "Q4 sales $3.75–3.95B; watch auto shipments.",
+            "heatmapTicker": "SOXX"
+          }
+        },
+        {
+          "category": "COMPANY",
+          "title": "NXP Semiconductors (NXPI)",
+          "prompt": "https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-reports-third-quarter-2026-results/ https://www.wsj.com/business/earnings/nxp-semiconductors-profit-jumps-on-automotive-industrial-growth-590e0491 Specificity: revenue and EPS; outlook improvement: comparable guidance unavailable; demand: automotive growth; commitments: BMW deployment and fab opening; confidence change: prior comparable statements unavailable. Q4 revenue midpoint implies modest sequential growth. Four-month coverage incomplete; aggregate score and trend N/A. Follow-up: Can software-defined vehicle demand sustain chip growth? ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified. Dates 12/16, 12/17, 12/18, 12/21, 12/22, 12/23, 12/24, 12/28, 12/29, 12/30 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "topic": "Automotive semiconductors · Coverage expansion · Management",
+          "question": "What evidence supports the outlook?",
+          "selfCheck": "Oct 27 CEO Sotomayor cited automotive, industrial and data-center growth.\nQ4 GAAP EPS guidance $3.36–3.79 versus $3.77 consensus at Oct 27.",
+          "detail": {
+            "kind": "management",
+            "rows": [
+              [
+                "Oct 27",
+                "CEO: automotive and industrial growth accelerated",
+                "N/A",
+                "↑",
+                "↑"
+              ],
+              [
+                "Oct 27",
+                "CEO: software-defined vehicles offer future growth",
+                "N/A",
+                "→",
+                "↑"
+              ]
+            ],
+            "note": "Paraphrases; incomplete four-month coverage. Scores and directional comparisons withheld. Q4 GAAP EPS guidance $3.36–3.79 versus $3.77 consensus at Oct 27."
+          }
+        },
+        {
+          "category": "COMPANY",
+          "title": "NXP Semiconductors (NXPI)",
+          "prompt": "https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-reports-third-quarter-2026-results/ https://www.wsj.com/business/earnings/nxp-semiconductors-profit-jumps-on-automotive-industrial-growth-590e0491 Specificity: revenue and EPS; outlook improvement: comparable guidance unavailable; demand: automotive growth; commitments: BMW deployment and fab opening; confidence change: prior comparable statements unavailable. Q4 revenue midpoint implies modest sequential growth. Four-month coverage incomplete; aggregate score and trend N/A. Follow-up: Can software-defined vehicle demand sustain chip growth? ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified. Dates 12/16, 12/17, 12/18, 12/21, 12/22, 12/23, 12/24, 12/28, 12/29, 12/30 Sources https://www.google.com/finance/quote/CIBR https://www.google.com/finance/quote/SOXX https://www.google.com/finance/quote/DRIV https://www.google.com/finance/quote/ARKX https://www.google.com/finance/quote/SPY",
+          "topic": "Automotive semiconductors · Coverage expansion · Baskets",
+          "question": "Which alternatives test the thesis?",
+          "selfCheck": "STM · ON\nAMBA · AEVA · INVZ\nQCOM · MBLY",
+          "detail": {
+            "kind": "peers",
+            "peers": [
+              "STM · ON",
+              "AMBA · AEVA · INVZ",
+              "QCOM · MBLY"
+            ],
+            "insights": [
+              "Relative returns unavailable.",
+              "Peer classifications provisional.",
+              "No quantified performance claim."
+            ],
+            "note": "Chart unavailable: complete aligned constituent closes not verified. Candidate exposure proxies; size and displacement not fully verified."
+          }
+        }
+      ],
+      "heatmap": {
+        "dates": [
+          "12/16",
+          "12/17",
+          "12/18",
+          "12/21",
+          "12/22",
+          "12/23",
+          "12/24",
+          "12/28",
+          "12/29",
+          "12/30"
+        ],
+        "method": "ETF daily close return minus SPY in percentage points; SPY absolute. Price proxy, not flows. All cells unavailable: aligned closes through Dec 30 not verified.",
+        "rows": [
+          {
+            "name": "Cybersecurity",
+            "ticker": "CIBR",
+            "values": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "name": "Semiconductors",
+            "ticker": "SOXX",
+            "values": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "name": "EV / Autonomy",
+            "ticker": "DRIV",
+            "values": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "name": "Space / Defense",
+            "ticker": "ARKX",
+            "values": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "name": "Broad market",
+            "ticker": "SPY",
+            "values": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        "sources": [
+          "https://www.google.com/finance/quote/CIBR",
+          "https://www.google.com/finance/quote/SOXX",
+          "https://www.google.com/finance/quote/DRIV",
+          "https://www.google.com/finance/quote/ARKX",
+          "https://www.google.com/finance/quote/SPY"
+        ]
+      }
     }
   ]
 }
