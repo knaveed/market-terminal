@@ -1,45 +1,45 @@
 {
-  "date": "Dec 31, 2026 · Week 8 / Day 3 · Executive decisions under ambiguity",
+  "date": "Jan 1, 2027 · Week 8 / Day 4 · Scaling expertise and mentoring",
   "cards": [
     {
       "category": "OWN",
-      "topic": "Week 8 / Day 3 · Reversible architecture choices",
-      "title": "Buy options before lock",
-      "question": "PCIe margin models disagree before stackup freeze. Which decisions can proceed?",
-      "selfCheck": "Separate reversible layout work from irreversible material commitments. Define a correlation threshold, accountable owner and last safe decision date.",
-      "prompt": "Give me three stackup options with uncertain margin and lead times; grade my staged commitment plan."
+      "topic": "Week 8 / Day 4 · Delegated judgment",
+      "title": "Delegate the decision, not just the task",
+      "question": "A senior engineer owns PCIe correlation but asks you to approve every model change. How do you delegate?",
+      "selfCheck": "Define decision rights, evidence thresholds and escalation triggers. Retain system accountability while letting the engineer own the closure plan.",
+      "prompt": "Role-play my mentee; grade my delegation contract and escalation boundaries."
     },
     {
       "category": "ALIGN",
-      "topic": "Week 8 / Day 3 · Decision thresholds",
-      "title": "Agree before results arrive",
-      "question": "Power and firmware disagree on acceptable PDN transient risk. How do you prevent a moving target?",
-      "selfCheck": "Agree on approved limits, workload coverage and evidence quality before testing. Record who decides and what result triggers redesign or hold.",
-      "prompt": "Role-play power, firmware and quality leads; challenge my proposed decision thresholds."
+      "topic": "Week 8 / Day 4 · Coaching through disagreement",
+      "title": "Coach the reasoning",
+      "question": "A junior PI lead proposes extra decaps without checking resonance. How do you challenge the plan without taking over?",
+      "selfCheck": "Ask for hypotheses, alternatives and a discriminating test. Agree with the lead on acceptance criteria and let them present the recommendation.",
+      "prompt": "Role-play a PI engineer defending a decap fix; critique my coaching questions and feedback."
     },
     {
       "category": "PRIORITIZE",
-      "topic": "Week 8 / Day 3 · Value of information",
-      "title": "Test what changes the choice",
-      "question": "One lab slot remains: repeat TDR or test hot-corner BER. Which gets priority?",
-      "selfCheck": "Protect mandatory gate evidence first; otherwise favor the test most likely to change the decision. Confirm readiness, opportunity cost and fallback.",
-      "prompt": "Give me uncertain hypotheses, test costs and gate requirements; score my allocation and reasoning."
+      "topic": "Week 8 / Day 4 · Expert bottleneck",
+      "title": "Build a second expert",
+      "question": "Only one specialist can resolve EM/TDR mismatch across three platforms. How do you reduce dependency?",
+      "selfCheck": "Protect critical gate work; pair a trainee on a bounded correlation task with reviewed outputs. Track independent closure rate and expert review time.",
+      "prompt": "Give me a two-week capacity plan; grade my pairing strategy and risk controls."
     },
     {
       "category": "COMMUNICATE",
-      "topic": "Week 8 / Day 3 · Calibrated executive ask",
-      "title": "Decide without pretending certainty",
-      "question": "EM predicts 1 dB PCIe margin, but correlation uncertainty is ±1.5 dB. Give a 20-second VP brief.",
-      "selfCheck": "Lead with architecture-lock risk; distinguish prediction from verified margin. Recommend a bounded next step, decision deadline and explicit resource ask.",
-      "prompt": "Act as my VP; challenge my confidence, recommendation and 20-second decision brief."
+      "topic": "Week 8 / Day 4 · Mentoring risk visibility",
+      "title": "Teach the 20-second brief",
+      "question": "Your mentee reports crosstalk plots but omits release exposure. How do you coach their director update?",
+      "selfCheck": "Have them lead with gate risk, evidence, uncertainty and recommendation. Rehearse a specific decision ask and give feedback without speaking for them.",
+      "prompt": "Give me a weak SI status update; let me coach it into a 20-second decision brief and score my feedback."
     },
     {
       "category": "PRACTICE",
-      "topic": "Week 8 / Day 3 · Weeks 1–7 spiral review",
-      "title": "Lead through ambiguity",
-      "question": "Two platforms face crosstalk risk and an unverified PDN fix. Chair a five-minute investment and release review.",
-      "selfCheck": "Separate reversible investments from mandatory release evidence; negotiate owners and scarce capacity. Record confidence, dissent, pivot triggers and authorized disposition.",
-      "prompt": "Run a mock executive board with changing evidence; score my risk visibility, influence, prioritization, uncertainty and signoff judgment."
+      "topic": "Week 8 / Day 4 · Weeks 1–8 spiral review",
+      "title": "Make the team stronger than you",
+      "question": "A PDN failure and PCIe margin gap need parallel closure while you are unavailable. Design the handoff.",
+      "selfCheck": "Assign capable owners, decision boundaries and review checkpoints; negotiate lab capacity and escalation triggers. Preserve mandatory evidence and authorized signoff.",
+      "prompt": "Simulate my absence during a release gate; score delegation, coaching, risk visibility, capacity and signoff discipline."
     }
   ]
 }
